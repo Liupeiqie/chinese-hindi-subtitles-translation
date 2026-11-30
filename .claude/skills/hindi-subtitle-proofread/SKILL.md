@@ -1,6 +1,6 @@
 ---
 name: hindi-subtitle-proofread
-description: 校对本仓库「待校对翻译初稿」下的印地语—中文双语 SRT：重点查佛法法义及增译、漏译、错译，先出可编辑校对报告（不改字幕），用户填写校对意见后再按意见修改、存档报告与修改结果、核验并推送。用户说“校对××字幕”“对待校对翻译初稿进行校对”“按校对报告修改字幕”“继续校对××课”时使用。
+description: 校对本仓库「待校对翻译初稿」（或已校对过的「已校对」）下的印地语—中文双语 SRT：重点查佛法法义及增译、漏译、错译，先出可编辑校对报告（不改字幕），用户填写校对意见后再按意见修改、存档报告与修改结果、核验并推送。用户说“校对××字幕”“对待校对翻译初稿进行校对”“按校对报告修改字幕”“继续校对××课”时使用。
 ---
 
 # 印地语双语字幕校对
@@ -11,8 +11,8 @@ description: 校对本仓库「待校对翻译初稿」下的印地语—中文�
 
 ## 阶段一：校对出报告
 
-1. **同步与定位**：`git fetch origin` 后把 `origin/main` 合并进当前开发分支，新项目常在远端。在 `待校对翻译初稿/` 找到项目名；用户没指定时列出候选并询问。
-2. **版本核对**：交付副本 `待校对翻译初稿/<项目>/hi-zh.srt`、工作稿 `projects/<项目>/drafts/hi-zh.srt`、`verification.json` 的 `candidate_sha256` 三者必须一致；再跑 `python tools/subtitles.py check projects/<项目>`。若交付副本被人工改过，先按 `prompts/proofread.md` 同步回工作稿。只为核对而跑的 `check` 只会改 `checked_at`，用 `git checkout --` 还原该文件，不留无关改动。
+1. **同步与定位**：`git fetch origin` 后把 `origin/main` 合并进当前开发分支，新项目常在远端。在 `待校对翻译初稿/`（未校对过）或 `已校对/`（已校对过、再次校对）找到项目名；下文“交付目录”指项目当前所在的那个目录。用户没指定时列出候选并询问。
+2. **版本核对**：交付目录中的字幕（`hi-zh.srt` 或 `<原文件名>_hi-zh_v<N>.srt`）、工作稿 `projects/<项目>/drafts/hi-zh.srt`、`verification.json` 的 `candidate_sha256` 三者必须一致；再跑 `python tools/subtitles.py check projects/<项目>`。若交付副本被人工改过，先按 `prompts/proofread.md` 同步回工作稿。只为核对而跑的 `check` 只会改 `checked_at`，用 `git checkout --` 还原该文件，不留无关改动。
 3. **完整阅读依据**：`AGENTS.md`、`prompts/proofread.md`、项目 `reviews/translation-notes.md`、交付目录的翻译报告、最新 `review-v*.json`、项目术语快照 `glossary/glossary.csv`、`terminology/proposals.csv` 中本项目的候选，以及 manifest 登记的全部 REF 资料。
    - 用户指定 buli.page 讲记网站（例如 `https://www.buli.page/learn/lesson/...`）可作校对参考。本环境可能无法访问，被拦截时不绕过权限，请用户粘贴原文或代查，并在报告里说明。
 4. **逐条通读全部字幕**，不抽查。重点看：
@@ -38,7 +38,7 @@ description: 校对本仓库「待校对翻译初稿」下的印地语—中文�
    - “如果有可靠出处再改”：若报告里已给出具体出处（如某论某品），先问用户是否认可该出处；认可后可改，但要记录“出处为校对者所知，未在项目资料中逐字核对”。
    - 用户说“以讲记为准”时，译文可依讲记，中文字幕照旧，并在记录中写明中印两行不一致。
    - 用户要求换算单位、改用全名等，照做；全名优先用术语表已有译名，例如“法王如意宝→धर्मराज चिन्तामणि जिग्मे फुन्त्सोक”。
-2. **备份旧交付**：把交付目录现有的字幕文件（`hi-zh.srt` 或上一版 `<原文件名>_hi-zh_v<N>.srt`）、`verification.json`、`translation-notes.md` 及翻译报告复制到 `待校对翻译初稿/<项目>/history/v<该旧版版本号>-<日期>/`。确定新版本号：初稿为 v1，每交付一次加 1；可从 history 里已有的版本推算。
+2. **备份旧交付**：把交付目录现有的字幕文件（`hi-zh.srt` 或上一版 `<原文件名>_hi-zh_v<N>.srt`）、`verification.json`、`translation-notes.md` 及翻译报告复制到交付目录的 `history/v<该旧版版本号>-<日期>/`。若项目还在 `待校对翻译初稿/`，备份后用 `git mv 待校对翻译初稿/<项目> 已校对/<项目>` 把整个目录移到 `已校对/`，此后各步的交付目录都指 `已校对/<项目>/`。确定新版本号：初稿为 v1，每交付一次加 1；可从 history 里已有的版本推算。
 3. **术语维护**（有新增或改动时）：
    - 改主表前先列出拟新增、改动或删除的词条，用 AskUserQuestion 请用户确认；用户同意改字幕译文不等于同意入表。未确认的只记入 proposals.csv（status 为 proposed），不改主表。
    - 依次处理 `terminology/proposals.csv`（新增行、改 status、补 reason）、`terminology/glossary.csv`（仅用户明确同意入表的条目）、`terminology/CHANGELOG.md`。用 csv 模块写，保留原换行符。
@@ -67,8 +67,8 @@ description: 校对本仓库「待校对翻译初稿」下的印地语—中文�
 8. **更新记录与交付**：
    - 在 `reviews/translation-notes.md` 末尾追加「第N版修订」一节：依据、改了哪些字幕、未改项、核验结果。在交付目录的翻译报告末尾注明新版本和 history 位置。
    - **按版本命名交付字幕**：原字幕文件名以 `translation-notes.md` 记录的输入文件为准（查不到就问用户），去掉 `.srt` 及其前的视频扩展名（`.mp4` 等），加 `_hi-zh_v<新版本号>.srt`，例如 `金刚经13-原画.mp4.srt` → `金刚经13-原画_hi-zh_v3.srt`。用 `git mv` 把交付目录里的 `hi-zh.srt` 或上一版文件改成新名，再用工作稿覆盖它。交付目录根下只能有这一个 `.srt`。项目内工作稿仍叫 `drafts/hi-zh.srt`。
-   - 把 `verification.json`、`translation-notes.md` 复制到交付目录；记录和翻译报告里提到交付文件的地方写新文件名。
-   - 运行 `python -B $S/delivery_verify.py projects/<项目> 待校对翻译初稿/<项目> reviews/review-v<N+1>.json --note "<版本说明>"`，必须 passed。
+   - 把 `verification.json`、`translation-notes.md` 和本轮 `reviews/proofreading-report-v<轮次>.md` 复制到交付目录（旧轮次的校对报告保留）；记录和翻译报告里提到交付文件的地方写新文件名和新位置。
+   - 运行 `python -B $S/delivery_verify.py projects/<项目> 已校对/<项目> reviews/review-v<N+1>.json --note "<版本说明>"`，必须 passed；它也核对交付目录中的校对报告与项目正本逐字相同。
    - 复制后若再跑过 `check`，要重新复制 `verification.json`。
 9. **提交推送一次**：
    - `git add -A` 前检查 `git status`，不夹带无关改动。
@@ -80,6 +80,7 @@ description: 校对本仓库「待校对翻译初稿」下的印地语—中文�
 
 - 报告必须可编辑；确认之前不存入项目目录；修改后把校对报告和逐条修改结果一并写入项目 `reviews/`。
 - 校对完成后的交付字幕要在原字幕文件名上体现语种和版本号（`<原名>_hi-zh_v<N>.srt`），交付目录只留当前版本。
+- 校对修订后的项目放在 `已校对/<项目>/`，并附校对报告副本；`待校对翻译初稿/` 只放尚未校对的初稿（2026-11-30 用户要求）。
 - 条目编号用字母加数字，并在表格中留空白的「校对意见」栏；印地语后括号注中文含义。
 - 人名身份按中文称谓推断时（如“某某氏”为已婚女性），提出并让用户确认，确认后连带改印地语动词的性别变化。
 - 中国传统单位：用户倾向换算为印度读者熟悉的单位，并注明换算依据（例如清代 1 寸约 3.2 厘米）。

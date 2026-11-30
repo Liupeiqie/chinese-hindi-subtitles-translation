@@ -1,6 +1,8 @@
 """核对交付副本与项目工作稿、核验报告、校对单是否一致，写 reviews/delivery-verification.json。
 
 交付目录根下必须恰好有一个 .srt：初稿 hi-zh.srt，或校对修订后的 <原文件名>_hi-zh_v<N>.srt。
+交付目录中若有 proofreading-report-v*.md，必须与项目 reviews/ 中的同名正本逐字相同；
+已校对/ 下的项目必须至少有一份校对报告副本。
 
 用法：python delivery_verify.py <项目目录> <交付目录> <reviews/review-vN.json> [--note 说明] [--stdout]
 任一项为 false 时退出码为 1，此时不得推送。
@@ -40,6 +42,11 @@ if os.path.exists(P("source/original.srt")):
     out["raw_input_unchanged"] = subprocess.run(["git", "diff", "--quiet", "HEAD", "--", P("source/original.srt")]).returncode == 0
 if os.path.exists(P("reviews/readability.json")):
     out["current_readability_report_bound"] = json.load(open(P("reviews/readability.json"), encoding="utf-8")).get("candidate_sha256") == cand
+reports = sorted(os.path.basename(f) for f in glob.glob(D("proofreading-report-v*.md")))
+if reports or os.path.basename(os.path.dirname(os.path.abspath(delivery))) == "已校对":
+    out["proofreading_reports"] = reports
+    out["proofreading_report_copies_identical"] = bool(reports) and all(
+        os.path.exists(P(f"reviews/{f}")) and h(P(f"reviews/{f}")) == h(D(f)) for f in reports)
 if note:
     out["note"] = note
 out["passed"] = all(val for val in out.values() if isinstance(val, bool))
