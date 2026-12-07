@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-07T21:25:13+08:00",
+  "passed": true,
+  "delivery_file": "苦乐道用_第03课_hi-zh_v1.srt",
+  "source_cues": 1365,
+  "candidate_cues": 1365,
+  "candidate_sha256": "7c0883a2d3067a24b86dff8450cead0ab7f62a69b3fd5a591fde0258671081c7",
+  "verification_sha256": "9077b935892ff897bb5602e8ef96b2612f5bd0642ee3252713c6a45b91018cbd",
+  "checks": {
+    "project_check_passed": true,
+    "source_bytes_match_external": true,
+    "delivery_matches_working_copy": true,
+    "report_identical": true,
+    "notes_identical": true,
+    "all_indices_identical": true,
+    "all_timing_lines_identical": true,
+    "all_chinese_joined_with_one_space": true,
+    "two_body_lines_every_cue": true,
+    "no_todo_or_empty_hi": true,
+    "hi_script_and_punctuation": true,
+    "only_one_delivery_srt": true,
+    "central_glossary_unchanged": true,
+    "review_bound_to_current_version": true
+  },
+  "release_status": "draft-pending-proofread"
+}
