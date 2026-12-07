@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-07T21:32:27+08:00",
+  "source_sha256": "ef26b9b132d1c5d30b7f59f6141e909d65e445ec87fedcd8cbcda4f3ed8e49f2",
+  "glossary_sha256": "6c320930a7c80c4219af6b1721d580c7504e9dfac4d96d26c933256c9a94da84",
+  "candidate_sha256": "b7867aa0ba50f30da0ed2da5d00d646eeece588e47aa279e3d0569c4f3ff33c8",
+  "context_sha256": "0626dadae47303186cc4324ad4e94dae370fb59519aeed974c41c54953867c69",
+  "reviewer": "",
+  "reviewed_at": "",
+  "checks": {
+    "meaning": false,
+    "terminology": false,
+    "reference_consistency": false,
+    "hindi_language": false,
+    "numbers_and_names": false,
+    "readability": false,
+    "source_integrity": false
+  },
+  "issues": [
+    {
+      "cue": "3、64、241–263、451",
+      "description": "复核人名、书名及新增术语候选的天城文表达。",
+      "status": "open"
+    },
+    {
+      "cue": "243、248、254、257–258",
+      "description": "核对道、文的并列关系与两套般若分类的语境。",
+      "status": "open"
+    },
+    {
+      "cue": "402",
+      "description": "口述“六种微尘”及是否须明确六方。",
+      "status": "open"
+    },
+    {
+      "cue": "442–444、456",
+      "description": "结合陈雄注及行愿品前后句复核口述异文和微尘刹土的断读。",
+      "status": "open"
+    },
+    {
+      "cue": "283、352、433",
+      "description": "结合播放检查高词速及一秒以内短句。",
+      "status": "open"
+    }
+  ],
+  "notes": "第15课待校对初稿。可参阅同目录 translation-notes.md 和 translation-report-v1.md。"
+}

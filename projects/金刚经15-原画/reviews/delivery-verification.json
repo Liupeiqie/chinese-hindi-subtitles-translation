@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-07T21:38:42+08:00",
+  "output": "待校对翻译初稿/金刚经15-原画",
+  "delivered_file": "hi-zh.srt",
+  "raw_cues": 496,
+  "source_cues": 489,
+  "candidate_cues": 489,
+  "source_sha256": "ef26b9b132d1c5d30b7f59f6141e909d65e445ec87fedcd8cbcda4f3ed8e49f2",
+  "candidate_sha256": "b7867aa0ba50f30da0ed2da5d00d646eeece588e47aa279e3d0569c4f3ff33c8",
+  "draft_and_delivery_identical": true,
+  "report_candidate_matches": true,
+  "reference_and_glossary_snapshots_match_manifest": true,
+  "report_and_notes_copies_identical": true,
+  "raw_input_unchanged": true,
+  "original_gap_milliseconds": [
+    40,
+    40
+  ],
+  "checklist_bound": true,
+  "stage": "待校对初稿 v1"
+}

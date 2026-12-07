@@ -1,0 +1,59 @@
+{
+  "input": "G:\\金刚经2026新\\金刚经15-原画.mp4.srt",
+  "original_sha256": "a7baf4d097f6a795fcd16feaab1348b60eeca7d261c10bff6cebf660bdad8bf0",
+  "processed_sha256": "ef26b9b132d1c5d30b7f59f6141e909d65e445ec87fedcd8cbcda4f3ed8e49f2",
+  "original_count": 496,
+  "processed_count": 489,
+  "multiline_original_indices": [],
+  "merged": [
+    {
+      "output": 6,
+      "original": [
+        "6",
+        "7"
+      ],
+      "text": "做了很多不如法的事情"
+    },
+    {
+      "output": 175,
+      "original": [
+        "176",
+        "177"
+      ],
+      "text": "就像我们平时坐在一起摆龙门阵"
+    },
+    {
+      "output": 323,
+      "original": [
+        "325",
+        "326",
+        "327"
+      ],
+      "text": "当时须菩提也完全理解了佛的究竟密意"
+    },
+    {
+      "output": 467,
+      "original": [
+        "471",
+        "472"
+      ],
+      "text": "比如说现在世界上有六十多亿人口"
+    },
+    {
+      "output": 474,
+      "original": [
+        "479",
+        "480"
+      ],
+      "text": "在众生的迷乱显现面前"
+    },
+    {
+      "output": 486,
+      "original": [
+        "492",
+        "493"
+      ],
+      "text": "一个是般若波罗蜜的含义是什么"
+    }
+  ]
+}
