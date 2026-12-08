@@ -3,9 +3,9 @@
   "source_cues": 489,
   "candidate_cues": 489,
   "errors": [],
-  "checked_at": "2026-12-07T21:31:20+08:00",
+  "checked_at": "2026-12-08T07:48:28+00:00",
   "source_sha256": "ef26b9b132d1c5d30b7f59f6141e909d65e445ec87fedcd8cbcda4f3ed8e49f2",
-  "glossary_sha256": "6c320930a7c80c4219af6b1721d580c7504e9dfac4d96d26c933256c9a94da84",
-  "candidate_sha256": "b7867aa0ba50f30da0ed2da5d00d646eeece588e47aa279e3d0569c4f3ff33c8",
+  "glossary_sha256": "6c8c888ecb5f013c896c82f076dc5ebf5cae3b00d18149733b463e7a52c0cf21",
+  "candidate_sha256": "6c63d186f1b20bccea1745a27f5555fc9de6a143cfce8e0cf9ca3bc98b0721ff",
   "context_sha256": "0626dadae47303186cc4324ad4e94dae370fb59519aeed974c41c54953867c69"
 }
