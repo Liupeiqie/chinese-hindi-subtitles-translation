@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "name": "论语01-v2",
+  "created_at": "2026-12-09T11:52:59+00:00",
+  "source_language": "zh",
+  "target_language": "hi",
+  "layout": "hi-then-zh",
+  "source_sha256": "0222d49960bbbecdecbacfd57fc10389604c11a1abe13ef7bc16eeff7b637d2f",
+  "glossary_sha256": "ef12b1b7b430fd85c2576b3e1fd3ad2509f2a48268204c1c9169b406e96b36ac",
+  "references": [
+    {
+      "name": "catalog.csv",
+      "path": "references/474f8eccb164b7d8c18e422f23da82ddc04e96416678bcc5068b63238a6cfcc4_catalog.csv",
+      "sha256": "474f8eccb164b7d8c18e422f23da82ddc04e96416678bcc5068b63238a6cfcc4"
+    },
+    {
+      "name": "REF-LY01.md",
+      "path": "references/65c1c95663875e122ad1c0336a4244cb5b5929445cd1d9531e1f442b5dee7203_REF-LY01.md",
+      "sha256": "65c1c95663875e122ad1c0336a4244cb5b5929445cd1d9531e1f442b5dee7203"
+    },
+    {
+      "name": "REF-LY01-supplement.md",
+      "path": "references/34dbccabdd2e4ec2a789b9deb2688239be56393454e06fe5ef50727b6bba49e1_REF-LY01-supplement.md",
+      "sha256": "34dbccabdd2e4ec2a789b9deb2688239be56393454e06fe5ef50727b6bba49e1"
+    }
+  ]
+}
