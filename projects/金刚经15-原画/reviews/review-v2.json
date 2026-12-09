@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-08T07:48:29+00:00",
+  "source_sha256": "ef26b9b132d1c5d30b7f59f6141e909d65e445ec87fedcd8cbcda4f3ed8e49f2",
+  "glossary_sha256": "6c8c888ecb5f013c896c82f076dc5ebf5cae3b00d18149733b463e7a52c0cf21",
+  "candidate_sha256": "6c63d186f1b20bccea1745a27f5555fc9de6a143cfce8e0cf9ca3bc98b0721ff",
+  "context_sha256": "0626dadae47303186cc4324ad4e94dae370fb59519aeed974c41c54953867c69",
+  "reviewer": "Claude（AI）；校对意见由用户逐条确认",
+  "reviewed_at": "2026-12-08T15:50:00+08:00",
+  "checks": {
+    "meaning": false,
+    "terminology": false,
+    "reference_consistency": false,
+    "hindi_language": true,
+    "numbers_and_names": false,
+    "readability": false,
+    "source_integrity": true
+  },
+  "issues": [
+    {
+      "cue": "341",
+      "description": "A1：所缘 आलंबन 改为 आलम्बन，与主表“对境→आलम्बन”及第14课拼写一致。用户同意。",
+      "status": "resolved"
+    },
+    {
+      "cue": "241、250",
+      "description": "B1：萨迦派 साक्य परंपरा 改为 सक्या परंपरा，与主表《萨迦格言》सक्या 统一；“萨迦派→सक्या परंपरा”经用户确认入主表。",
+      "status": "resolved"
+    },
+    {
+      "cue": "47、62、64、242、405",
+      "description": "C1（部分）：《四百论》चतुःशतक、中阴 अंतराभव、空行母 डाकिनी、陈那 दिङ्नाग 经用户确认入主表（“入表四项确认”）；字幕译法不变。",
+      "status": "resolved"
+    },
+    {
+      "cue": "254、258",
+      "description": "C2：自性般若 स्वभाव की प्रज्ञा 与基般若 आधार की प्रज्ञा 按字幕分译，用户决定不统一。",
+      "status": "resolved"
+    },
+    {
+      "cue": "3、8、241—263、451",
+      "description": "C1（其余）：任五娘、灵牌、瑜伽士、果仁巴、文字/道/果/自性/基般若、《金鬘疏》、法友、有分微尘、《普贤行愿品》、般若波罗蜜共14条候选仍为 pending，未入主表。",
+      "status": "open"
+    },
+    {
+      "cue": "402",
+      "description": "C3：口述“六种微尘”，现译照字幕，未补“六方”；用户未填意见。",
+      "status": "open"
+    },
+    {
+      "cue": "442—444、456",
+      "description": "C4：《华严经》转引的断读及“微尘刹土”解读待听音；用户未填意见。",
+      "status": "open"
+    },
+    {
+      "cue": "283、352、433",
+      "description": "C5：283 为 5.98 词/秒，352、433 不足1秒，需结合画面；用户未填意见。",
+      "status": "open"
+    }
+  ],
+  "notes": "第一轮校对：Claude 逐条通读全部489条，用户在在线报告中填写意见（A1 同意；B1 确认；C1 入表四项确认；C2 不统一；C3—C5 未填）。第2版改3行印地语，主表新增5条并经 sync-inputs 采纳。check 通过，与第1版逐行比对确认仅印地语行变化。REF-JG15-001 所列原文未在本轮校对中读取；未听原声、未看画面；不是人工审核或定稿授权。"
+}

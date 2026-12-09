@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-07T21:24:04+08:00",
+  "source_sha256": "b752e5147f1b1401ad44019954c636a5a4d20c706033a4181cfabe71d21642ea",
+  "glossary_sha256": "6c320930a7c80c4219af6b1721d580c7504e9dfac4d96d26c933256c9a94da84",
+  "candidate_sha256": "7c0883a2d3067a24b86dff8450cead0ab7f62a69b3fd5a591fde0258671081c7",
+  "context_sha256": "28ad9fa558f4384577846e036723315012b1f5e504057d320c8af3ef2fbfd3f9",
+  "reviewer": "Codex（AI；翻译自查，正式校对待完成）",
+  "reviewed_at": "2026-12-07T21:24:04+08:00",
+  "checks": {
+    "meaning": false,
+    "terminology": false,
+    "reference_consistency": false,
+    "hindi_language": false,
+    "numbers_and_names": false,
+    "readability": false,
+    "source_integrity": true
+  },
+  "issues": [
+    {
+      "id": "B1",
+      "cue": "657、688、695",
+      "status": "open",
+      "description": "《格言联璧》通行印地语题名待审"
+    },
+    {
+      "id": "B2",
+      "cue": "714—716",
+      "status": "open",
+      "description": "《大庄严论经》暂定意译及讲记脚注著译者异文"
+    },
+    {
+      "id": "B3",
+      "cue": "745",
+      "status": "open",
+      "description": "《格言宝藏论》书目对应和译名待审"
+    },
+    {
+      "id": "B4",
+      "cue": "119",
+      "status": "open",
+      "description": "原句不怎么样做不完整，暂保留否定，待听音"
+    },
+    {
+      "id": "B5",
+      "cue": "384",
+      "status": "open",
+      "description": "遮止痛苦也没有必要与上下文的关系需听音确认"
+    },
+    {
+      "id": "B6",
+      "cue": "768、773",
+      "status": "open",
+      "description": "咕噜木与讲记果尔莫读音不同，转写待听音"
+    }
+  ],
+  "notes": "第1版待校对初稿。结构与中文单行课程规则核验通过。已做译中逐条自查和译后专项复核；未完成独立正式语言校对，相关checks保持false。候选术语只登记proposals.csv，未修改主表。详见translation-notes.md。"
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-09T19:54:45+08:00",
+  "output": "已校对/论语01-v2",
+  "candidate_sha256": "3482597467cb277f916cc1ae1e6637f8bf44204ee20cbdb85074370dcfc71f8a",
+  "source_cues": 1222,
+  "candidate_cues": 1222,
+  "delivered_file": "论语01_hi-zh_v2.srt",
+  "delivered_file_name_valid": true,
+  "draft_and_delivery_identical": true,
+  "report_candidate_matches": true,
+  "report_and_notes_copies_identical": true,
+  "preprocessed_source_unchanged": true,
+  "current_review_bound": true,
+  "current_readability_report_bound": true,
+  "proofreading_reports": [
+    "proofreading-report-v1.md"
+  ],
+  "proofreading_report_copies_identical": true,
+  "note": "第2版：按用户校对意见更正中文3行（另建版本项目）、印地语4行"
+}

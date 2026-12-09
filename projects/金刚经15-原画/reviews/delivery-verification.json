@@ -1,22 +1,21 @@
 {
   "passed": true,
-  "checked_at": "2026-12-07T21:38:42+08:00",
-  "output": "待校对翻译初稿/金刚经15-原画",
-  "delivered_file": "hi-zh.srt",
-  "raw_cues": 496,
+  "checked_at": "2026-12-08T15:49:20+08:00",
+  "output": "已校对/金刚经15-原画",
+  "candidate_sha256": "6c63d186f1b20bccea1745a27f5555fc9de6a143cfce8e0cf9ca3bc98b0721ff",
   "source_cues": 489,
   "candidate_cues": 489,
-  "source_sha256": "ef26b9b132d1c5d30b7f59f6141e909d65e445ec87fedcd8cbcda4f3ed8e49f2",
-  "candidate_sha256": "b7867aa0ba50f30da0ed2da5d00d646eeece588e47aa279e3d0569c4f3ff33c8",
+  "delivered_file": "金刚经15-原画_hi-zh_v2.srt",
+  "delivered_file_name_valid": true,
   "draft_and_delivery_identical": true,
   "report_candidate_matches": true,
-  "reference_and_glossary_snapshots_match_manifest": true,
   "report_and_notes_copies_identical": true,
-  "raw_input_unchanged": true,
-  "original_gap_milliseconds": [
-    40,
-    40
+  "preprocessed_source_unchanged": true,
+  "current_review_bound": true,
+  "current_readability_report_bound": true,
+  "proofreading_reports": [
+    "proofreading-report-v1.md"
   ],
-  "checklist_bound": true,
-  "stage": "待校对初稿 v1"
+  "proofreading_report_copies_identical": true,
+  "note": "第2版：按第一轮校对报告修订3行印地语；主表新增5条；C1其余、C3—C5 open；未定稿"
 }
