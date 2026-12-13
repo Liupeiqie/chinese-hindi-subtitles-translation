@@ -1,0 +1,34 @@
+{
+  "input": "G:\\金刚经2026新\\金刚经16-原画.mp4.srt",
+  "original_sha256": "b0fb4016e2bc84cede017a6c1a692a25038f6ff70ece4a8c66164dc83635410c",
+  "processed_sha256": "f8fcc63c7e5573073e10256d53270b3f5470e4ac55de1406576548ceb845d2c6",
+  "original_count": 411,
+  "processed_count": 408,
+  "multiline_original_indices": [],
+  "merged": [
+    {
+      "output": 63,
+      "original": [
+        "63",
+        "64"
+      ],
+      "text": "这种事情也是很有可能发生的"
+    },
+    {
+      "output": 125,
+      "original": [
+        "126",
+        "127"
+      ],
+      "text": "所以说如来的身相不是三十二相"
+    },
+    {
+      "output": 132,
+      "original": [
+        "134",
+        "135"
+      ],
+      "text": "是比较简单的"
+    }
+  ]
+}

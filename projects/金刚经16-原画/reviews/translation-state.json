@@ -1,0 +1,4754 @@
+{
+  "schema_version": 1,
+  "issues": [
+    {
+      "cue": "5",
+      "type": "称谓音写",
+      "source": "有一个人叫朱进士",
+      "draft_translation": "वहाँ जिनशी की उपाधि वाले झू नामक एक व्यक्ति थे",
+      "description": "“进士”为科举称号。初出用 झू 与 जिनशी की उपाधि，后文简称 झू；请核定面向印地语观众的姓名及称谓写法。",
+      "evidence": "REF-JG16-001 C，《金刚经感应传》〈朱进士〉。",
+      "status": "open"
+    },
+    {
+      "cue": "149",
+      "type": "二谛与量论",
+      "source": "当然在名言清净量面前",
+      "draft_translation": "निस्संदेह शुद्ध दर्शन के व्यावहारिक प्रमाण की दृष्टि से",
+      "description": "“名言清净量”暂释作能见清净显现的世俗有效认知。请连读第157、172–173条，核定两处自然且相互对应的表述。",
+      "evidence": "REF-JG16-001 A，讲记第119–125行；主表名言量、胜义量。",
+      "status": "open"
+    },
+    {
+      "cue": "214",
+      "type": "引文措辞",
+      "source": "得色身者并非善逝 得法身者乃为善逝",
+      "draft_translation": "जिसे रूपकाय प्राप्त है वह सुगत नहीं जिसे धर्मकाय प्राप्त है वही सुगत है",
+      "description": "“得色身者／得法身者”暂随口授保留两次 प्राप्त；《小品般若》能核到相同义旨，校对可复核印地语引句。",
+      "evidence": "REF-JG16-001 J，鸠摩罗什译《小品般若波罗蜜经》卷十〈昙无竭品〉，584b10–11。",
+      "status": "open"
+    },
+    {
+      "cue": "262",
+      "type": "讲记与口授异文",
+      "source": "有些讲义把法身和报身分开讲了",
+      "draft_translation": "कुछ व्याख्या-ग्रंथों में धर्मकाय और सम्भोगकाय को अलग करके समझाया गया है",
+      "description": "字幕说“法身和报身”，讲记同段写“法身与色身”。本条照字幕译为 धर्मकाय 和 सम्भोगकाय。可结合原声核实这一处。",
+      "evidence": "REF-JG16-001 A，《金刚经讲解》第十三品第127行；并见本课第261–265条。",
+      "status": "resolved",
+      "resolution": "已在本地对原片 00:09:28,760–00:09:31,160 所在片段做语音辨读。无术语提示的转写为“发声和报声”，带三身术语提示的转写为“法身和报身”；与原字幕同音、同序。保留 धर्मकाय 与 सम्भोगकाय。讲记本段的“色身”另在翻译报告注明。"
+    },
+    {
+      "cue": "285",
+      "type": "因明术语",
+      "source": "这叫做反体不同",
+      "draft_translation": "इसे वैचारिक भेद कहते हैं",
+      "description": "“反体不同”暂用可读的释义，指在概念上区分考察的方面。请校对结合第282–286条核定印地语术语。",
+      "evidence": "REF-JG16-001 H，《量理宝藏论释》第三品第19–23行；本课第286条紧接着说功德各有侧重。",
+      "status": "open"
+    }
+  ],
+  "term_usage": [
+    {
+      "source": "法",
+      "cue": "13",
+      "actual_target": "धर्म",
+      "basis": "“有为法”是由条件形成的法；与一般操作方法有别。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "转生",
+      "cue": "57",
+      "actual_target": "पुनर्जन्म",
+      "basis": "佛教受生语境，与旁生道连读。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "业力",
+      "cue": "62",
+      "actual_target": "कर्म का बल",
+      "basis": "主表 कर्म 依原句补足“力”，所指为众生业力。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "62",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 的复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "汉地",
+      "cue": "81",
+      "actual_target": "चीन के हान क्षेत्र",
+      "basis": "全课首次出现，主表首次长式按后置词的格变形。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "92",
+      "actual_target": "विशुद्ध",
+      "basis": "清净佛土的限定语。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "2",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "56",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "60",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "68",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "100",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "2",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛教",
+      "cue": "6",
+      "actual_target": "बौद्ध धर्म",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "寺院",
+      "cue": "9",
+      "actual_target": "विहार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "10",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "禅师",
+      "cue": "10",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "禅师",
+      "cue": "12",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "17",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "18",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "18",
+      "actual_target": "श्रद्धा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "21",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "23",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "37",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "56",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "旁生",
+      "cue": "57",
+      "actual_target": "तिर्यक",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "60",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "68",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "69",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "圆寂",
+      "cue": "70",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "圆寂",
+      "cue": "71",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "刹土",
+      "cue": "80",
+      "actual_target": "बुद्धक्षेत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "圆寂",
+      "cue": "84",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "等持",
+      "cue": "92",
+      "actual_target": "समाधि",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "刹土",
+      "cue": "92",
+      "actual_target": "बुद्धक्षेत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "98",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "禅师",
+      "cue": "98",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "100",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "104",
+      "actual_target": "भगवन्",
+      "basis": "भगवान 用于对佛直接呼告，变为呼格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "114",
+      "actual_target": "भगवन्",
+      "basis": "भगवान 用于对佛直接呼告，变为呼格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "184",
+      "actual_target": "भगवन्",
+      "basis": "भगवान 用于对佛直接呼告，变为呼格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义",
+      "cue": "119",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "与名言层面的观察区别。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义",
+      "cue": "122",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "与名言层面的观察区别。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义",
+      "cue": "199",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "与名言层面的观察区别。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言",
+      "cue": "126",
+      "actual_target": "व्यवहार",
+      "basis": "名言或世俗认知层面。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言",
+      "cue": "151",
+      "actual_target": "व्यवहार",
+      "basis": "名言或世俗认知层面。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "135",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "136",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "137",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "186",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "习气",
+      "cue": "136",
+      "actual_target": "वासनाएँ",
+      "basis": "वासना 的复数主格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "五蕴",
+      "cue": "135",
+      "actual_target": "पंच स्कंधों",
+      "basis": "格变化配合后置词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "135",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "144",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "170",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "171",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "cue": "148",
+      "actual_target": "गुण",
+      "basis": "如来具足的德能；主表义项及第15课校对记录 B10。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "142",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "152",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "156",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "173",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "劫",
+      "cue": "161",
+      "actual_target": "कल्पों",
+      "basis": "कल्प 的复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "福德",
+      "cue": "162",
+      "actual_target": "पुण्य",
+      "basis": "与供师布施所得福德连读。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "101",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "102",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "103",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "105",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "106",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "110",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "110",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "112",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "113",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "115",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "117",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "123",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "124",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "125",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "凡夫人",
+      "cue": "128",
+      "actual_target": "साधारण व्यक्ति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "128",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "声闻",
+      "cue": "128",
+      "actual_target": "श्रावक",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "缘觉",
+      "cue": "128",
+      "actual_target": "प्रत्येकबुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "130",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "134",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "对境",
+      "cue": "138",
+      "actual_target": "आलम्बन",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "凡夫人",
+      "cue": "139",
+      "actual_target": "साधारण व्यक्ति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "五蕴",
+      "cue": "140",
+      "actual_target": "पंच स्कंध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "菩萨",
+      "cue": "141",
+      "actual_target": "बोधिसत्व",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "143",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "轮回",
+      "cue": "145",
+      "actual_target": "संसार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "146",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "153",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "本师",
+      "cue": "153",
+      "actual_target": "शास्ता",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "155",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言量",
+      "cue": "157",
+      "actual_target": "व्यावहारिक प्रमाण",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "158",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "160",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "161",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "161",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "上师",
+      "cue": "162",
+      "actual_target": "गुरु",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "因缘",
+      "cue": "162",
+      "actual_target": "कारण और प्रत्यय",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "了义",
+      "cue": "167",
+      "actual_target": "नीतार्थ",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "171",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义量",
+      "cue": "172",
+      "actual_target": "परमार्थ प्रमाण",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言量",
+      "cue": "173",
+      "actual_target": "व्यावहारिक प्रमाण",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "174",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "174",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "176",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "178",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "179",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "180",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "182",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "183",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "根基",
+      "cue": "185",
+      "actual_target": "आध्यात्मिक क्षमता",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "185",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《大智度论》",
+      "cue": "189",
+      "actual_target": "महाप्रज्ञापारमिता शास्त्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《现观庄严论》",
+      "cue": "189",
+      "actual_target": "अभिसमयालंकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "麦彭仁波切",
+      "cue": "190",
+      "actual_target": "मिफम रिनपोछे",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《入中论》",
+      "cue": "193",
+      "actual_target": "मध्यमकावतार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《宝鬘论》",
+      "cue": "193",
+      "actual_target": "रत्नावली",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "麦彭仁波切",
+      "cue": "195",
+      "actual_target": "मिफम रिनपोछे",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "论典",
+      "cue": "197",
+      "actual_target": "शास्त्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "198",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "198",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "200",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "cue": "205",
+      "actual_target": "गुण",
+      "basis": "色身具足的德能。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "cue": "210",
+      "actual_target": "गुणों",
+      "basis": "三十二相具足之德，गुण 的复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "cue": "211",
+      "actual_target": "गुण",
+      "basis": "三十二相具足之德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "显现",
+      "cue": "205",
+      "actual_target": "प्रकटन",
+      "basis": "所见的现象。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "显现",
+      "cue": "222",
+      "actual_target": "प्रकटन",
+      "basis": "所见的现象。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "205",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 的复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "221",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 的复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "221",
+      "actual_target": "विशुद्ध",
+      "basis": "限定菩萨的心相续。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "相续",
+      "cue": "221",
+      "actual_target": "चित्त-संतान",
+      "basis": "心相续语境，संतान 依主表复合词 चित्त-संतान 消歧。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "菩萨",
+      "cue": "221",
+      "actual_target": "बोधिसत्वों",
+      "basis": "用复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛经",
+      "cue": "219",
+      "actual_target": "बौद्ध सूत्रों",
+      "basis": "复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛经",
+      "cue": "223",
+      "actual_target": "बौद्ध सूत्रों",
+      "basis": "复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛经",
+      "cue": "243",
+      "actual_target": "बौद्ध सूत्रों",
+      "basis": "复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛经",
+      "cue": "255",
+      "actual_target": "बौद्ध सूत्रों",
+      "basis": "复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言",
+      "cue": "241",
+      "actual_target": "व्यवहार",
+      "basis": "与胜义观察分层。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言",
+      "cue": "249",
+      "actual_target": "व्यवहार",
+      "basis": "与胜义观察分层。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言",
+      "cue": "254",
+      "actual_target": "व्यवहार",
+      "basis": "与胜义观察分层。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言",
+      "cue": "256",
+      "actual_target": "व्यवहार",
+      "basis": "与胜义观察分层。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义",
+      "cue": "258",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "限定观察层次。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义",
+      "cue": "260",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "限定观察层次。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "成就",
+      "cue": "246",
+      "actual_target": "सिद्धि",
+      "basis": "“速得成就”与色身连用。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "讲义",
+      "cue": "262",
+      "actual_target": "व्याख्या-ग्रंथों",
+      "basis": "主表用法转复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "203",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "化身",
+      "cue": "207",
+      "actual_target": "निर्माणकाय",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "209",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "化身",
+      "cue": "209",
+      "actual_target": "निर्माणकाय",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "212",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "217",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "218",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "了义",
+      "cue": "223",
+      "actual_target": "नीतार्थ",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《华严经》",
+      "cue": "226",
+      "actual_target": "बुद्धावतंसक सूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "231",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《华严经》",
+      "cue": "237",
+      "actual_target": "बुद्धावतंसक सूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "242",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "菩萨",
+      "cue": "245",
+      "actual_target": "बोधिसत्व",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "化身",
+      "cue": "250",
+      "actual_target": "निर्माणकाय",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "252",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "253",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "255",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "257",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "279",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "280",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "286",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "289",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "290",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "294",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "302",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "303",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "308",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "319",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "321",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "330",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "334",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "336",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "339",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "菩萨",
+      "cue": "329",
+      "actual_target": "बोधिसत्व",
+      "basis": "与复数动词搭配。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "271",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "272",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "恒河",
+      "cue": "272",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "276",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "276",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "278",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "恒河",
+      "cue": "278",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "282",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "三千大千世界",
+      "cue": "282",
+      "actual_target": "त्रिसाहस्र महासाहस्र लोकधातु",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "283",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "恒河",
+      "cue": "283",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "因明",
+      "cue": "284",
+      "actual_target": "प्रमाणशास्त्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "287",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "288",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "恒河",
+      "cue": "288",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法布施",
+      "cue": "290",
+      "actual_target": "धर्मदान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "291",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "292",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "296",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "财布施",
+      "cue": "297",
+      "actual_target": "आमिषदान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "298",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "299",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "财布施",
+      "cue": "300",
+      "actual_target": "आमिषदान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "301",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "恒河",
+      "cue": "301",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "303",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法布施",
+      "cue": "304",
+      "actual_target": "धर्मदान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "308",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "311",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《白莲花论》",
+      "cue": "317",
+      "actual_target": "श्वेत पद्म शास्त्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "319",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "320",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "322",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "324",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "326",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "327",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "329",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "330",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "331",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "333",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "恒河",
+      "cue": "333",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "334",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "336",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "345",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "349",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "361",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "367",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "380",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "386",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "401",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "406",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法",
+      "cue": "357",
+      "actual_target": "धर्म",
+      "basis": "重引第13条有为法。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "我执",
+      "cue": "376",
+      "actual_target": "आत्मग्राह",
+      "basis": "同一术语分指对人、对法的我执。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "供养",
+      "cue": "386",
+      "actual_target": "चढ़ावे",
+      "basis": "चढ़ावा 的斜格，施供所得福德。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "390",
+      "actual_target": "प्राणी",
+      "basis": "众生为复数主语。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "居士",
+      "cue": "397",
+      "actual_target": "उपासक उपासिकाएँ",
+      "basis": "原文概称在家修行人，分别用 主表男女形式并按性数变化。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "藏地",
+      "cue": "341",
+      "actual_target": "तिब्बती क्षेत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "347",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "356",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "360",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "367",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "374",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "375",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "380",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "385",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "不了义",
+      "cue": "387",
+      "actual_target": "नेयार्थ",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "388",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "390",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "藏文",
+      "cue": "393",
+      "actual_target": "तिब्बती",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如理作意",
+      "cue": "394",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如理作意",
+      "cue": "395",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "396",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "出家人",
+      "cue": "397",
+      "actual_target": "प्रव्रजित",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如理作意",
+      "cue": "398",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "399",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如理作意",
+      "cue": "400",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "401",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如理作意",
+      "cue": "403",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "404",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言量",
+      "cue": "149",
+      "actual_target": "व्यावहारिक प्रमाण",
+      "basis": "“名言清净量”按名言量与清净所见释。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "七宝",
+      "cue": "282",
+      "actual_target": "सप्त रत्नों",
+      "basis": "सप्त रत्न 取复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "六祖惠能",
+      "cue": "373",
+      "actual_target": "छठे चान कुलगुरु",
+      "basis": "原文仅称六祖，依主表及第14、15课校对版使用称号的部分。",
+      "status": "used-not-language-verified"
+    }
+  ],
+  "alignment": {
+    "1": {
+      "source_indices": [
+        "1",
+        "2"
+      ],
+      "note": "第1条先给出故事，第2条交代故事主题，连读对应原文开场。"
+    },
+    "2": {
+      "source_indices": [
+        "1",
+        "2"
+      ],
+      "note": "第1条先给出故事，第2条交代故事主题，连读对应原文开场。"
+    },
+    "3": {
+      "source_indices": [
+        "3"
+      ],
+      "note": ""
+    },
+    "4": {
+      "source_indices": [
+        "4"
+      ],
+      "note": ""
+    },
+    "5": {
+      "source_indices": [
+        "5"
+      ],
+      "note": ""
+    },
+    "6": {
+      "source_indices": [
+        "6"
+      ],
+      "note": ""
+    },
+    "7": {
+      "source_indices": [
+        "7"
+      ],
+      "note": ""
+    },
+    "8": {
+      "source_indices": [
+        "8"
+      ],
+      "note": ""
+    },
+    "9": {
+      "source_indices": [
+        "9"
+      ],
+      "note": ""
+    },
+    "10": {
+      "source_indices": [
+        "10"
+      ],
+      "note": ""
+    },
+    "11": {
+      "source_indices": [
+        "11"
+      ],
+      "note": ""
+    },
+    "12": {
+      "source_indices": [
+        "12"
+      ],
+      "note": ""
+    },
+    "13": {
+      "source_indices": [
+        "13"
+      ],
+      "note": ""
+    },
+    "14": {
+      "source_indices": [
+        "14"
+      ],
+      "note": ""
+    },
+    "15": {
+      "source_indices": [
+        "15"
+      ],
+      "note": ""
+    },
+    "16": {
+      "source_indices": [
+        "16"
+      ],
+      "note": ""
+    },
+    "17": {
+      "source_indices": [
+        "17"
+      ],
+      "note": ""
+    },
+    "18": {
+      "source_indices": [
+        "18"
+      ],
+      "note": ""
+    },
+    "19": {
+      "source_indices": [
+        "19"
+      ],
+      "note": ""
+    },
+    "20": {
+      "source_indices": [
+        "20"
+      ],
+      "note": ""
+    },
+    "21": {
+      "source_indices": [
+        "21"
+      ],
+      "note": ""
+    },
+    "22": {
+      "source_indices": [
+        "22"
+      ],
+      "note": ""
+    },
+    "23": {
+      "source_indices": [
+        "23"
+      ],
+      "note": ""
+    },
+    "24": {
+      "source_indices": [
+        "24"
+      ],
+      "note": ""
+    },
+    "25": {
+      "source_indices": [
+        "25"
+      ],
+      "note": ""
+    },
+    "26": {
+      "source_indices": [
+        "26"
+      ],
+      "note": ""
+    },
+    "27": {
+      "source_indices": [
+        "27"
+      ],
+      "note": ""
+    },
+    "28": {
+      "source_indices": [
+        "28"
+      ],
+      "note": ""
+    },
+    "29": {
+      "source_indices": [
+        "29"
+      ],
+      "note": ""
+    },
+    "30": {
+      "source_indices": [
+        "30"
+      ],
+      "note": ""
+    },
+    "31": {
+      "source_indices": [
+        "31"
+      ],
+      "note": ""
+    },
+    "32": {
+      "source_indices": [
+        "32"
+      ],
+      "note": ""
+    },
+    "33": {
+      "source_indices": [
+        "33"
+      ],
+      "note": ""
+    },
+    "34": {
+      "source_indices": [
+        "34"
+      ],
+      "note": ""
+    },
+    "35": {
+      "source_indices": [
+        "35"
+      ],
+      "note": ""
+    },
+    "36": {
+      "source_indices": [
+        "36"
+      ],
+      "note": ""
+    },
+    "37": {
+      "source_indices": [
+        "37"
+      ],
+      "note": ""
+    },
+    "38": {
+      "source_indices": [
+        "38"
+      ],
+      "note": ""
+    },
+    "39": {
+      "source_indices": [
+        "39"
+      ],
+      "note": ""
+    },
+    "40": {
+      "source_indices": [
+        "40"
+      ],
+      "note": ""
+    },
+    "41": {
+      "source_indices": [
+        "41"
+      ],
+      "note": ""
+    },
+    "42": {
+      "source_indices": [
+        "42"
+      ],
+      "note": ""
+    },
+    "43": {
+      "source_indices": [
+        "43"
+      ],
+      "note": ""
+    },
+    "44": {
+      "source_indices": [
+        "44"
+      ],
+      "note": ""
+    },
+    "45": {
+      "source_indices": [
+        "45"
+      ],
+      "note": ""
+    },
+    "46": {
+      "source_indices": [
+        "46"
+      ],
+      "note": ""
+    },
+    "47": {
+      "source_indices": [
+        "47"
+      ],
+      "note": ""
+    },
+    "48": {
+      "source_indices": [
+        "48"
+      ],
+      "note": ""
+    },
+    "49": {
+      "source_indices": [
+        "49"
+      ],
+      "note": ""
+    },
+    "50": {
+      "source_indices": [
+        "50"
+      ],
+      "note": ""
+    },
+    "51": {
+      "source_indices": [
+        "51"
+      ],
+      "note": ""
+    },
+    "52": {
+      "source_indices": [
+        "52"
+      ],
+      "note": ""
+    },
+    "53": {
+      "source_indices": [
+        "53"
+      ],
+      "note": ""
+    },
+    "54": {
+      "source_indices": [
+        "54"
+      ],
+      "note": ""
+    },
+    "55": {
+      "source_indices": [
+        "55"
+      ],
+      "note": ""
+    },
+    "56": {
+      "source_indices": [
+        "56"
+      ],
+      "note": ""
+    },
+    "57": {
+      "source_indices": [
+        "57"
+      ],
+      "note": ""
+    },
+    "58": {
+      "source_indices": [
+        "58"
+      ],
+      "note": ""
+    },
+    "59": {
+      "source_indices": [
+        "59"
+      ],
+      "note": ""
+    },
+    "60": {
+      "source_indices": [
+        "60"
+      ],
+      "note": ""
+    },
+    "61": {
+      "source_indices": [
+        "61"
+      ],
+      "note": ""
+    },
+    "62": {
+      "source_indices": [
+        "62"
+      ],
+      "note": ""
+    },
+    "63": {
+      "source_indices": [
+        "63"
+      ],
+      "note": ""
+    },
+    "64": {
+      "source_indices": [
+        "64"
+      ],
+      "note": ""
+    },
+    "65": {
+      "source_indices": [
+        "65"
+      ],
+      "note": ""
+    },
+    "66": {
+      "source_indices": [
+        "66"
+      ],
+      "note": ""
+    },
+    "67": {
+      "source_indices": [
+        "67"
+      ],
+      "note": ""
+    },
+    "68": {
+      "source_indices": [
+        "68"
+      ],
+      "note": ""
+    },
+    "69": {
+      "source_indices": [
+        "69"
+      ],
+      "note": ""
+    },
+    "70": {
+      "source_indices": [
+        "70"
+      ],
+      "note": ""
+    },
+    "71": {
+      "source_indices": [
+        "71"
+      ],
+      "note": ""
+    },
+    "72": {
+      "source_indices": [
+        "72"
+      ],
+      "note": ""
+    },
+    "73": {
+      "source_indices": [
+        "73"
+      ],
+      "note": ""
+    },
+    "74": {
+      "source_indices": [
+        "74"
+      ],
+      "note": ""
+    },
+    "75": {
+      "source_indices": [
+        "75"
+      ],
+      "note": ""
+    },
+    "76": {
+      "source_indices": [
+        "76"
+      ],
+      "note": ""
+    },
+    "77": {
+      "source_indices": [
+        "77"
+      ],
+      "note": ""
+    },
+    "78": {
+      "source_indices": [
+        "78"
+      ],
+      "note": ""
+    },
+    "79": {
+      "source_indices": [
+        "79"
+      ],
+      "note": ""
+    },
+    "80": {
+      "source_indices": [
+        "80"
+      ],
+      "note": ""
+    },
+    "81": {
+      "source_indices": [
+        "81"
+      ],
+      "note": ""
+    },
+    "82": {
+      "source_indices": [
+        "82"
+      ],
+      "note": ""
+    },
+    "83": {
+      "source_indices": [
+        "83"
+      ],
+      "note": ""
+    },
+    "84": {
+      "source_indices": [
+        "84"
+      ],
+      "note": ""
+    },
+    "85": {
+      "source_indices": [
+        "85"
+      ],
+      "note": ""
+    },
+    "86": {
+      "source_indices": [
+        "86"
+      ],
+      "note": ""
+    },
+    "87": {
+      "source_indices": [
+        "87"
+      ],
+      "note": ""
+    },
+    "88": {
+      "source_indices": [
+        "88"
+      ],
+      "note": ""
+    },
+    "89": {
+      "source_indices": [
+        "89"
+      ],
+      "note": ""
+    },
+    "90": {
+      "source_indices": [
+        "90"
+      ],
+      "note": ""
+    },
+    "91": {
+      "source_indices": [
+        "91"
+      ],
+      "note": ""
+    },
+    "92": {
+      "source_indices": [
+        "92"
+      ],
+      "note": ""
+    },
+    "93": {
+      "source_indices": [
+        "93"
+      ],
+      "note": ""
+    },
+    "94": {
+      "source_indices": [
+        "94"
+      ],
+      "note": ""
+    },
+    "95": {
+      "source_indices": [
+        "95"
+      ],
+      "note": ""
+    },
+    "96": {
+      "source_indices": [
+        "96"
+      ],
+      "note": ""
+    },
+    "97": {
+      "source_indices": [
+        "97"
+      ],
+      "note": ""
+    },
+    "98": {
+      "source_indices": [
+        "98"
+      ],
+      "note": ""
+    },
+    "99": {
+      "source_indices": [
+        "99"
+      ],
+      "note": ""
+    },
+    "100": {
+      "source_indices": [
+        "100"
+      ],
+      "note": ""
+    },
+    "101": {
+      "source_indices": [
+        "101"
+      ],
+      "note": ""
+    },
+    "102": {
+      "source_indices": [
+        "102"
+      ],
+      "note": ""
+    },
+    "103": {
+      "source_indices": [
+        "103"
+      ],
+      "note": ""
+    },
+    "104": {
+      "source_indices": [
+        "104"
+      ],
+      "note": ""
+    },
+    "105": {
+      "source_indices": [
+        "105"
+      ],
+      "note": ""
+    },
+    "106": {
+      "source_indices": [
+        "106"
+      ],
+      "note": ""
+    },
+    "107": {
+      "source_indices": [
+        "107"
+      ],
+      "note": ""
+    },
+    "108": {
+      "source_indices": [
+        "108"
+      ],
+      "note": ""
+    },
+    "109": {
+      "source_indices": [
+        "109"
+      ],
+      "note": ""
+    },
+    "110": {
+      "source_indices": [
+        "110"
+      ],
+      "note": ""
+    },
+    "111": {
+      "source_indices": [
+        "111"
+      ],
+      "note": ""
+    },
+    "112": {
+      "source_indices": [
+        "112"
+      ],
+      "note": ""
+    },
+    "113": {
+      "source_indices": [
+        "113"
+      ],
+      "note": ""
+    },
+    "114": {
+      "source_indices": [
+        "114"
+      ],
+      "note": ""
+    },
+    "115": {
+      "source_indices": [
+        "115"
+      ],
+      "note": ""
+    },
+    "116": {
+      "source_indices": [
+        "116"
+      ],
+      "note": ""
+    },
+    "117": {
+      "source_indices": [
+        "117"
+      ],
+      "note": ""
+    },
+    "118": {
+      "source_indices": [
+        "118"
+      ],
+      "note": ""
+    },
+    "119": {
+      "source_indices": [
+        "119"
+      ],
+      "note": ""
+    },
+    "120": {
+      "source_indices": [
+        "120"
+      ],
+      "note": ""
+    },
+    "121": {
+      "source_indices": [
+        "121"
+      ],
+      "note": ""
+    },
+    "122": {
+      "source_indices": [
+        "122"
+      ],
+      "note": ""
+    },
+    "123": {
+      "source_indices": [
+        "123"
+      ],
+      "note": ""
+    },
+    "124": {
+      "source_indices": [
+        "124"
+      ],
+      "note": ""
+    },
+    "125": {
+      "source_indices": [
+        "125"
+      ],
+      "note": ""
+    },
+    "126": {
+      "source_indices": [
+        "126"
+      ],
+      "note": ""
+    },
+    "127": {
+      "source_indices": [
+        "127"
+      ],
+      "note": ""
+    },
+    "128": {
+      "source_indices": [
+        "128"
+      ],
+      "note": ""
+    },
+    "129": {
+      "source_indices": [
+        "129"
+      ],
+      "note": ""
+    },
+    "130": {
+      "source_indices": [
+        "130"
+      ],
+      "note": ""
+    },
+    "131": {
+      "source_indices": [
+        "131",
+        "132"
+      ],
+      "note": "把“解释起来比较简单”的不定式与判断放在第132条，保持同一语义范围。"
+    },
+    "132": {
+      "source_indices": [
+        "131",
+        "132"
+      ],
+      "note": "把“解释起来比较简单”的不定式与判断放在第132条，保持同一语义范围。"
+    },
+    "133": {
+      "source_indices": [
+        "133"
+      ],
+      "note": ""
+    },
+    "134": {
+      "source_indices": [
+        "134"
+      ],
+      "note": ""
+    },
+    "135": {
+      "source_indices": [
+        "135"
+      ],
+      "note": ""
+    },
+    "136": {
+      "source_indices": [
+        "136"
+      ],
+      "note": ""
+    },
+    "137": {
+      "source_indices": [
+        "137"
+      ],
+      "note": ""
+    },
+    "138": {
+      "source_indices": [
+        "138"
+      ],
+      "note": ""
+    },
+    "139": {
+      "source_indices": [
+        "139"
+      ],
+      "note": ""
+    },
+    "140": {
+      "source_indices": [
+        "140"
+      ],
+      "note": ""
+    },
+    "141": {
+      "source_indices": [
+        "141"
+      ],
+      "note": ""
+    },
+    "142": {
+      "source_indices": [
+        "142"
+      ],
+      "note": ""
+    },
+    "143": {
+      "source_indices": [
+        "143"
+      ],
+      "note": ""
+    },
+    "144": {
+      "source_indices": [
+        "144"
+      ],
+      "note": ""
+    },
+    "145": {
+      "source_indices": [
+        "145"
+      ],
+      "note": ""
+    },
+    "146": {
+      "source_indices": [
+        "146"
+      ],
+      "note": ""
+    },
+    "147": {
+      "source_indices": [
+        "147"
+      ],
+      "note": ""
+    },
+    "148": {
+      "source_indices": [
+        "148"
+      ],
+      "note": ""
+    },
+    "149": {
+      "source_indices": [
+        "149"
+      ],
+      "note": ""
+    },
+    "150": {
+      "source_indices": [
+        "150"
+      ],
+      "note": ""
+    },
+    "151": {
+      "source_indices": [
+        "151"
+      ],
+      "note": ""
+    },
+    "152": {
+      "source_indices": [
+        "152"
+      ],
+      "note": ""
+    },
+    "153": {
+      "source_indices": [
+        "153"
+      ],
+      "note": ""
+    },
+    "154": {
+      "source_indices": [
+        "154"
+      ],
+      "note": ""
+    },
+    "155": {
+      "source_indices": [
+        "155"
+      ],
+      "note": ""
+    },
+    "156": {
+      "source_indices": [
+        "156"
+      ],
+      "note": ""
+    },
+    "157": {
+      "source_indices": [
+        "157"
+      ],
+      "note": ""
+    },
+    "158": {
+      "source_indices": [
+        "158"
+      ],
+      "note": ""
+    },
+    "159": {
+      "source_indices": [
+        "159"
+      ],
+      "note": ""
+    },
+    "160": {
+      "source_indices": [
+        "160"
+      ],
+      "note": ""
+    },
+    "161": {
+      "source_indices": [
+        "161"
+      ],
+      "note": ""
+    },
+    "162": {
+      "source_indices": [
+        "162"
+      ],
+      "note": ""
+    },
+    "163": {
+      "source_indices": [
+        "163"
+      ],
+      "note": ""
+    },
+    "164": {
+      "source_indices": [
+        "164"
+      ],
+      "note": ""
+    },
+    "165": {
+      "source_indices": [
+        "165"
+      ],
+      "note": ""
+    },
+    "166": {
+      "source_indices": [
+        "166"
+      ],
+      "note": ""
+    },
+    "167": {
+      "source_indices": [
+        "167"
+      ],
+      "note": ""
+    },
+    "168": {
+      "source_indices": [
+        "168"
+      ],
+      "note": ""
+    },
+    "169": {
+      "source_indices": [
+        "169"
+      ],
+      "note": ""
+    },
+    "170": {
+      "source_indices": [
+        "170"
+      ],
+      "note": ""
+    },
+    "171": {
+      "source_indices": [
+        "171"
+      ],
+      "note": ""
+    },
+    "172": {
+      "source_indices": [
+        "172"
+      ],
+      "note": ""
+    },
+    "173": {
+      "source_indices": [
+        "173"
+      ],
+      "note": ""
+    },
+    "174": {
+      "source_indices": [
+        "174"
+      ],
+      "note": ""
+    },
+    "175": {
+      "source_indices": [
+        "175"
+      ],
+      "note": ""
+    },
+    "176": {
+      "source_indices": [
+        "176"
+      ],
+      "note": ""
+    },
+    "177": {
+      "source_indices": [
+        "177"
+      ],
+      "note": ""
+    },
+    "178": {
+      "source_indices": [
+        "178"
+      ],
+      "note": ""
+    },
+    "179": {
+      "source_indices": [
+        "179"
+      ],
+      "note": ""
+    },
+    "180": {
+      "source_indices": [
+        "180"
+      ],
+      "note": ""
+    },
+    "181": {
+      "source_indices": [
+        "181"
+      ],
+      "note": ""
+    },
+    "182": {
+      "source_indices": [
+        "182"
+      ],
+      "note": ""
+    },
+    "183": {
+      "source_indices": [
+        "183"
+      ],
+      "note": ""
+    },
+    "184": {
+      "source_indices": [
+        "184"
+      ],
+      "note": ""
+    },
+    "185": {
+      "source_indices": [
+        "185"
+      ],
+      "note": ""
+    },
+    "186": {
+      "source_indices": [
+        "186"
+      ],
+      "note": ""
+    },
+    "187": {
+      "source_indices": [
+        "187"
+      ],
+      "note": ""
+    },
+    "188": {
+      "source_indices": [
+        "188"
+      ],
+      "note": ""
+    },
+    "189": {
+      "source_indices": [
+        "189"
+      ],
+      "note": ""
+    },
+    "190": {
+      "source_indices": [
+        "190"
+      ],
+      "note": ""
+    },
+    "191": {
+      "source_indices": [
+        "191"
+      ],
+      "note": ""
+    },
+    "192": {
+      "source_indices": [
+        "192"
+      ],
+      "note": ""
+    },
+    "193": {
+      "source_indices": [
+        "193"
+      ],
+      "note": ""
+    },
+    "194": {
+      "source_indices": [
+        "194"
+      ],
+      "note": ""
+    },
+    "195": {
+      "source_indices": [
+        "195"
+      ],
+      "note": ""
+    },
+    "196": {
+      "source_indices": [
+        "196"
+      ],
+      "note": ""
+    },
+    "197": {
+      "source_indices": [
+        "197"
+      ],
+      "note": ""
+    },
+    "198": {
+      "source_indices": [
+        "198"
+      ],
+      "note": ""
+    },
+    "199": {
+      "source_indices": [
+        "199"
+      ],
+      "note": ""
+    },
+    "200": {
+      "source_indices": [
+        "200"
+      ],
+      "note": ""
+    },
+    "201": {
+      "source_indices": [
+        "201"
+      ],
+      "note": ""
+    },
+    "202": {
+      "source_indices": [
+        "202"
+      ],
+      "note": ""
+    },
+    "203": {
+      "source_indices": [
+        "203"
+      ],
+      "note": ""
+    },
+    "204": {
+      "source_indices": [
+        "204"
+      ],
+      "note": ""
+    },
+    "205": {
+      "source_indices": [
+        "205"
+      ],
+      "note": ""
+    },
+    "206": {
+      "source_indices": [
+        "206"
+      ],
+      "note": ""
+    },
+    "207": {
+      "source_indices": [
+        "207"
+      ],
+      "note": ""
+    },
+    "208": {
+      "source_indices": [
+        "208"
+      ],
+      "note": ""
+    },
+    "209": {
+      "source_indices": [
+        "209"
+      ],
+      "note": ""
+    },
+    "210": {
+      "source_indices": [
+        "210"
+      ],
+      "note": ""
+    },
+    "211": {
+      "source_indices": [
+        "211"
+      ],
+      "note": ""
+    },
+    "212": {
+      "source_indices": [
+        "212"
+      ],
+      "note": ""
+    },
+    "213": {
+      "source_indices": [
+        "213"
+      ],
+      "note": ""
+    },
+    "214": {
+      "source_indices": [
+        "214"
+      ],
+      "note": ""
+    },
+    "215": {
+      "source_indices": [
+        "215"
+      ],
+      "note": ""
+    },
+    "216": {
+      "source_indices": [
+        "216"
+      ],
+      "note": ""
+    },
+    "217": {
+      "source_indices": [
+        "217"
+      ],
+      "note": ""
+    },
+    "218": {
+      "source_indices": [
+        "218"
+      ],
+      "note": ""
+    },
+    "219": {
+      "source_indices": [
+        "219"
+      ],
+      "note": ""
+    },
+    "220": {
+      "source_indices": [
+        "220"
+      ],
+      "note": ""
+    },
+    "221": {
+      "source_indices": [
+        "221"
+      ],
+      "note": ""
+    },
+    "222": {
+      "source_indices": [
+        "222"
+      ],
+      "note": ""
+    },
+    "223": {
+      "source_indices": [
+        "223"
+      ],
+      "note": ""
+    },
+    "224": {
+      "source_indices": [
+        "224"
+      ],
+      "note": ""
+    },
+    "225": {
+      "source_indices": [
+        "225"
+      ],
+      "note": ""
+    },
+    "226": {
+      "source_indices": [
+        "226"
+      ],
+      "note": ""
+    },
+    "227": {
+      "source_indices": [
+        "227"
+      ],
+      "note": ""
+    },
+    "228": {
+      "source_indices": [
+        "228"
+      ],
+      "note": ""
+    },
+    "229": {
+      "source_indices": [
+        "229"
+      ],
+      "note": ""
+    },
+    "230": {
+      "source_indices": [
+        "230"
+      ],
+      "note": ""
+    },
+    "231": {
+      "source_indices": [
+        "231"
+      ],
+      "note": ""
+    },
+    "232": {
+      "source_indices": [
+        "232"
+      ],
+      "note": ""
+    },
+    "233": {
+      "source_indices": [
+        "233"
+      ],
+      "note": ""
+    },
+    "234": {
+      "source_indices": [
+        "234"
+      ],
+      "note": ""
+    },
+    "235": {
+      "source_indices": [
+        "235"
+      ],
+      "note": ""
+    },
+    "236": {
+      "source_indices": [
+        "236"
+      ],
+      "note": ""
+    },
+    "237": {
+      "source_indices": [
+        "237"
+      ],
+      "note": ""
+    },
+    "238": {
+      "source_indices": [
+        "238"
+      ],
+      "note": ""
+    },
+    "239": {
+      "source_indices": [
+        "239"
+      ],
+      "note": ""
+    },
+    "240": {
+      "source_indices": [
+        "240"
+      ],
+      "note": ""
+    },
+    "241": {
+      "source_indices": [
+        "241"
+      ],
+      "note": ""
+    },
+    "242": {
+      "source_indices": [
+        "242"
+      ],
+      "note": ""
+    },
+    "243": {
+      "source_indices": [
+        "243"
+      ],
+      "note": ""
+    },
+    "244": {
+      "source_indices": [
+        "244"
+      ],
+      "note": ""
+    },
+    "245": {
+      "source_indices": [
+        "245"
+      ],
+      "note": ""
+    },
+    "246": {
+      "source_indices": [
+        "246"
+      ],
+      "note": ""
+    },
+    "247": {
+      "source_indices": [
+        "247"
+      ],
+      "note": ""
+    },
+    "248": {
+      "source_indices": [
+        "248"
+      ],
+      "note": ""
+    },
+    "249": {
+      "source_indices": [
+        "249"
+      ],
+      "note": ""
+    },
+    "250": {
+      "source_indices": [
+        "250"
+      ],
+      "note": ""
+    },
+    "251": {
+      "source_indices": [
+        "251"
+      ],
+      "note": ""
+    },
+    "252": {
+      "source_indices": [
+        "252"
+      ],
+      "note": ""
+    },
+    "253": {
+      "source_indices": [
+        "253"
+      ],
+      "note": ""
+    },
+    "254": {
+      "source_indices": [
+        "254"
+      ],
+      "note": ""
+    },
+    "255": {
+      "source_indices": [
+        "255"
+      ],
+      "note": ""
+    },
+    "256": {
+      "source_indices": [
+        "256"
+      ],
+      "note": ""
+    },
+    "257": {
+      "source_indices": [
+        "257"
+      ],
+      "note": ""
+    },
+    "258": {
+      "source_indices": [
+        "258"
+      ],
+      "note": ""
+    },
+    "259": {
+      "source_indices": [
+        "259"
+      ],
+      "note": ""
+    },
+    "260": {
+      "source_indices": [
+        "260"
+      ],
+      "note": ""
+    },
+    "261": {
+      "source_indices": [
+        "261"
+      ],
+      "note": ""
+    },
+    "262": {
+      "source_indices": [
+        "262"
+      ],
+      "note": ""
+    },
+    "263": {
+      "source_indices": [
+        "263"
+      ],
+      "note": ""
+    },
+    "264": {
+      "source_indices": [
+        "264"
+      ],
+      "note": ""
+    },
+    "265": {
+      "source_indices": [
+        "265"
+      ],
+      "note": ""
+    },
+    "266": {
+      "source_indices": [
+        "266"
+      ],
+      "note": ""
+    },
+    "267": {
+      "source_indices": [
+        "267"
+      ],
+      "note": ""
+    },
+    "268": {
+      "source_indices": [
+        "268"
+      ],
+      "note": ""
+    },
+    "269": {
+      "source_indices": [
+        "269"
+      ],
+      "note": ""
+    },
+    "270": {
+      "source_indices": [
+        "270"
+      ],
+      "note": ""
+    },
+    "271": {
+      "source_indices": [
+        "271"
+      ],
+      "note": ""
+    },
+    "272": {
+      "source_indices": [
+        "272"
+      ],
+      "note": ""
+    },
+    "273": {
+      "source_indices": [
+        "273"
+      ],
+      "note": ""
+    },
+    "274": {
+      "source_indices": [
+        "274"
+      ],
+      "note": ""
+    },
+    "275": {
+      "source_indices": [
+        "275"
+      ],
+      "note": ""
+    },
+    "276": {
+      "source_indices": [
+        "276"
+      ],
+      "note": ""
+    },
+    "277": {
+      "source_indices": [
+        "277"
+      ],
+      "note": ""
+    },
+    "278": {
+      "source_indices": [
+        "278"
+      ],
+      "note": ""
+    },
+    "279": {
+      "source_indices": [
+        "279"
+      ],
+      "note": ""
+    },
+    "280": {
+      "source_indices": [
+        "280"
+      ],
+      "note": ""
+    },
+    "281": {
+      "source_indices": [
+        "281"
+      ],
+      "note": ""
+    },
+    "282": {
+      "source_indices": [
+        "282"
+      ],
+      "note": ""
+    },
+    "283": {
+      "source_indices": [
+        "283"
+      ],
+      "note": ""
+    },
+    "284": {
+      "source_indices": [
+        "284"
+      ],
+      "note": ""
+    },
+    "285": {
+      "source_indices": [
+        "285"
+      ],
+      "note": ""
+    },
+    "286": {
+      "source_indices": [
+        "286"
+      ],
+      "note": ""
+    },
+    "287": {
+      "source_indices": [
+        "287"
+      ],
+      "note": ""
+    },
+    "288": {
+      "source_indices": [
+        "288"
+      ],
+      "note": ""
+    },
+    "289": {
+      "source_indices": [
+        "289"
+      ],
+      "note": ""
+    },
+    "290": {
+      "source_indices": [
+        "290"
+      ],
+      "note": ""
+    },
+    "291": {
+      "source_indices": [
+        "291"
+      ],
+      "note": ""
+    },
+    "292": {
+      "source_indices": [
+        "292"
+      ],
+      "note": ""
+    },
+    "293": {
+      "source_indices": [
+        "293"
+      ],
+      "note": ""
+    },
+    "294": {
+      "source_indices": [
+        "294"
+      ],
+      "note": ""
+    },
+    "295": {
+      "source_indices": [
+        "295"
+      ],
+      "note": ""
+    },
+    "296": {
+      "source_indices": [
+        "296"
+      ],
+      "note": ""
+    },
+    "297": {
+      "source_indices": [
+        "297"
+      ],
+      "note": ""
+    },
+    "298": {
+      "source_indices": [
+        "298"
+      ],
+      "note": ""
+    },
+    "299": {
+      "source_indices": [
+        "299"
+      ],
+      "note": ""
+    },
+    "300": {
+      "source_indices": [
+        "300"
+      ],
+      "note": ""
+    },
+    "301": {
+      "source_indices": [
+        "301"
+      ],
+      "note": ""
+    },
+    "302": {
+      "source_indices": [
+        "302"
+      ],
+      "note": ""
+    },
+    "303": {
+      "source_indices": [
+        "303"
+      ],
+      "note": ""
+    },
+    "304": {
+      "source_indices": [
+        "304"
+      ],
+      "note": ""
+    },
+    "305": {
+      "source_indices": [
+        "305"
+      ],
+      "note": ""
+    },
+    "306": {
+      "source_indices": [
+        "306"
+      ],
+      "note": ""
+    },
+    "307": {
+      "source_indices": [
+        "307"
+      ],
+      "note": ""
+    },
+    "308": {
+      "source_indices": [
+        "308"
+      ],
+      "note": ""
+    },
+    "309": {
+      "source_indices": [
+        "309"
+      ],
+      "note": ""
+    },
+    "310": {
+      "source_indices": [
+        "310"
+      ],
+      "note": ""
+    },
+    "311": {
+      "source_indices": [
+        "311"
+      ],
+      "note": ""
+    },
+    "312": {
+      "source_indices": [
+        "312"
+      ],
+      "note": ""
+    },
+    "313": {
+      "source_indices": [
+        "313"
+      ],
+      "note": ""
+    },
+    "314": {
+      "source_indices": [
+        "314"
+      ],
+      "note": ""
+    },
+    "315": {
+      "source_indices": [
+        "315"
+      ],
+      "note": ""
+    },
+    "316": {
+      "source_indices": [
+        "316"
+      ],
+      "note": ""
+    },
+    "317": {
+      "source_indices": [
+        "317"
+      ],
+      "note": ""
+    },
+    "318": {
+      "source_indices": [
+        "318"
+      ],
+      "note": ""
+    },
+    "319": {
+      "source_indices": [
+        "319"
+      ],
+      "note": ""
+    },
+    "320": {
+      "source_indices": [
+        "320"
+      ],
+      "note": ""
+    },
+    "321": {
+      "source_indices": [
+        "321"
+      ],
+      "note": ""
+    },
+    "322": {
+      "source_indices": [
+        "322"
+      ],
+      "note": ""
+    },
+    "323": {
+      "source_indices": [
+        "323"
+      ],
+      "note": ""
+    },
+    "324": {
+      "source_indices": [
+        "324"
+      ],
+      "note": ""
+    },
+    "325": {
+      "source_indices": [
+        "325"
+      ],
+      "note": ""
+    },
+    "326": {
+      "source_indices": [
+        "326"
+      ],
+      "note": ""
+    },
+    "327": {
+      "source_indices": [
+        "327"
+      ],
+      "note": ""
+    },
+    "328": {
+      "source_indices": [
+        "328"
+      ],
+      "note": ""
+    },
+    "329": {
+      "source_indices": [
+        "329"
+      ],
+      "note": ""
+    },
+    "330": {
+      "source_indices": [
+        "330"
+      ],
+      "note": ""
+    },
+    "331": {
+      "source_indices": [
+        "331",
+        "332"
+      ],
+      "note": "把“一次经历”的中心词前置到第331条，第332条用关系从句承接“圆满布施波罗蜜多”。"
+    },
+    "332": {
+      "source_indices": [
+        "331",
+        "332"
+      ],
+      "note": "把“一次经历”的中心词前置到第331条，第332条用关系从句承接“圆满布施波罗蜜多”。"
+    },
+    "333": {
+      "source_indices": [
+        "333"
+      ],
+      "note": ""
+    },
+    "334": {
+      "source_indices": [
+        "334"
+      ],
+      "note": ""
+    },
+    "335": {
+      "source_indices": [
+        "335"
+      ],
+      "note": ""
+    },
+    "336": {
+      "source_indices": [
+        "336"
+      ],
+      "note": ""
+    },
+    "337": {
+      "source_indices": [
+        "337"
+      ],
+      "note": ""
+    },
+    "338": {
+      "source_indices": [
+        "338",
+        "339"
+      ],
+      "note": "把比较主语“受持功德”放在第338条；第339条完整表达与身体布施的比较。"
+    },
+    "339": {
+      "source_indices": [
+        "338",
+        "339"
+      ],
+      "note": "把比较主语“受持功德”放在第338条；第339条完整表达与身体布施的比较。"
+    },
+    "340": {
+      "source_indices": [
+        "340"
+      ],
+      "note": ""
+    },
+    "341": {
+      "source_indices": [
+        "341"
+      ],
+      "note": ""
+    },
+    "342": {
+      "source_indices": [
+        "342"
+      ],
+      "note": ""
+    },
+    "343": {
+      "source_indices": [
+        "343"
+      ],
+      "note": ""
+    },
+    "344": {
+      "source_indices": [
+        "344"
+      ],
+      "note": ""
+    },
+    "345": {
+      "source_indices": [
+        "345"
+      ],
+      "note": ""
+    },
+    "346": {
+      "source_indices": [
+        "346"
+      ],
+      "note": ""
+    },
+    "347": {
+      "source_indices": [
+        "347"
+      ],
+      "note": ""
+    },
+    "348": {
+      "source_indices": [
+        "348"
+      ],
+      "note": ""
+    },
+    "349": {
+      "source_indices": [
+        "349"
+      ],
+      "note": ""
+    },
+    "350": {
+      "source_indices": [
+        "350"
+      ],
+      "note": ""
+    },
+    "351": {
+      "source_indices": [
+        "351"
+      ],
+      "note": ""
+    },
+    "352": {
+      "source_indices": [
+        "352"
+      ],
+      "note": ""
+    },
+    "353": {
+      "source_indices": [
+        "353"
+      ],
+      "note": ""
+    },
+    "354": {
+      "source_indices": [
+        "354"
+      ],
+      "note": ""
+    },
+    "355": {
+      "source_indices": [
+        "355"
+      ],
+      "note": ""
+    },
+    "356": {
+      "source_indices": [
+        "356"
+      ],
+      "note": ""
+    },
+    "357": {
+      "source_indices": [
+        "357"
+      ],
+      "note": ""
+    },
+    "358": {
+      "source_indices": [
+        "358"
+      ],
+      "note": ""
+    },
+    "359": {
+      "source_indices": [
+        "359"
+      ],
+      "note": ""
+    },
+    "360": {
+      "source_indices": [
+        "360"
+      ],
+      "note": ""
+    },
+    "361": {
+      "source_indices": [
+        "361"
+      ],
+      "note": ""
+    },
+    "362": {
+      "source_indices": [
+        "362"
+      ],
+      "note": ""
+    },
+    "363": {
+      "source_indices": [
+        "363"
+      ],
+      "note": ""
+    },
+    "364": {
+      "source_indices": [
+        "364"
+      ],
+      "note": ""
+    },
+    "365": {
+      "source_indices": [
+        "365"
+      ],
+      "note": ""
+    },
+    "366": {
+      "source_indices": [
+        "366"
+      ],
+      "note": ""
+    },
+    "367": {
+      "source_indices": [
+        "367"
+      ],
+      "note": ""
+    },
+    "368": {
+      "source_indices": [
+        "368"
+      ],
+      "note": ""
+    },
+    "369": {
+      "source_indices": [
+        "369"
+      ],
+      "note": ""
+    },
+    "370": {
+      "source_indices": [
+        "370"
+      ],
+      "note": ""
+    },
+    "371": {
+      "source_indices": [
+        "371"
+      ],
+      "note": ""
+    },
+    "372": {
+      "source_indices": [
+        "372"
+      ],
+      "note": ""
+    },
+    "373": {
+      "source_indices": [
+        "373"
+      ],
+      "note": ""
+    },
+    "374": {
+      "source_indices": [
+        "374"
+      ],
+      "note": ""
+    },
+    "375": {
+      "source_indices": [
+        "375"
+      ],
+      "note": ""
+    },
+    "376": {
+      "source_indices": [
+        "376"
+      ],
+      "note": ""
+    },
+    "377": {
+      "source_indices": [
+        "377"
+      ],
+      "note": ""
+    },
+    "378": {
+      "source_indices": [
+        "378"
+      ],
+      "note": ""
+    },
+    "379": {
+      "source_indices": [
+        "379"
+      ],
+      "note": ""
+    },
+    "380": {
+      "source_indices": [
+        "380"
+      ],
+      "note": ""
+    },
+    "381": {
+      "source_indices": [
+        "381"
+      ],
+      "note": ""
+    },
+    "382": {
+      "source_indices": [
+        "382"
+      ],
+      "note": ""
+    },
+    "383": {
+      "source_indices": [
+        "383"
+      ],
+      "note": ""
+    },
+    "384": {
+      "source_indices": [
+        "384"
+      ],
+      "note": ""
+    },
+    "385": {
+      "source_indices": [
+        "385"
+      ],
+      "note": ""
+    },
+    "386": {
+      "source_indices": [
+        "386"
+      ],
+      "note": ""
+    },
+    "387": {
+      "source_indices": [
+        "387"
+      ],
+      "note": ""
+    },
+    "388": {
+      "source_indices": [
+        "388"
+      ],
+      "note": ""
+    },
+    "389": {
+      "source_indices": [
+        "389"
+      ],
+      "note": ""
+    },
+    "390": {
+      "source_indices": [
+        "390"
+      ],
+      "note": ""
+    },
+    "391": {
+      "source_indices": [
+        "391"
+      ],
+      "note": ""
+    },
+    "392": {
+      "source_indices": [
+        "392"
+      ],
+      "note": ""
+    },
+    "393": {
+      "source_indices": [
+        "393"
+      ],
+      "note": ""
+    },
+    "394": {
+      "source_indices": [
+        "394"
+      ],
+      "note": ""
+    },
+    "395": {
+      "source_indices": [
+        "395"
+      ],
+      "note": ""
+    },
+    "396": {
+      "source_indices": [
+        "396"
+      ],
+      "note": ""
+    },
+    "397": {
+      "source_indices": [
+        "397"
+      ],
+      "note": ""
+    },
+    "398": {
+      "source_indices": [
+        "398"
+      ],
+      "note": ""
+    },
+    "399": {
+      "source_indices": [
+        "399"
+      ],
+      "note": ""
+    },
+    "400": {
+      "source_indices": [
+        "400"
+      ],
+      "note": ""
+    },
+    "401": {
+      "source_indices": [
+        "401"
+      ],
+      "note": ""
+    },
+    "402": {
+      "source_indices": [
+        "402"
+      ],
+      "note": ""
+    },
+    "403": {
+      "source_indices": [
+        "403"
+      ],
+      "note": ""
+    },
+    "404": {
+      "source_indices": [
+        "404"
+      ],
+      "note": ""
+    },
+    "405": {
+      "source_indices": [
+        "405"
+      ],
+      "note": ""
+    },
+    "406": {
+      "source_indices": [
+        "406"
+      ],
+      "note": ""
+    },
+    "407": {
+      "source_indices": [
+        "407"
+      ],
+      "note": ""
+    },
+    "408": {
+      "source_indices": [
+        "408"
+      ],
+      "note": ""
+    }
+  },
+  "note": "旧译文已保留；未记录的术语实际用法不得推定为已确认",
+  "candidate_sha256": "9482070731b1f98c1bc8930f0dafe67d5829ec869ad9e5b4cf572e814435679c",
+  "translations": {
+    "1": "आज पहले मैं आपको एक कथा संक्षेप में सुनाता हूँ",
+    "2": "यह वज्रसूत्र के पाठ से मिलने वाले पुण्य की कथा है",
+    "3": "सोंग राजवंश के समय",
+    "4": "सूझोउ के इलाके में एक सच्ची घटना घटी",
+    "5": "वहाँ जिनशी की उपाधि वाले झू नामक एक व्यक्ति थे",
+    "6": "आज के कुछ लोगों की तरह वे भी बौद्ध धर्म में विश्वास नहीं करते थे",
+    "7": "जब वे लोगों को बुद्ध को प्रणाम करते देखते",
+    "8": "तो उन्हें यह बड़ी मूर्खता लगती और इसमें कोई खास अर्थ नहीं दिखता था",
+    "9": "लेकिन एक दिन वे घूमते हुए एक विहार पहुँचे",
+    "10": "वहाँ चान आचार्य फ़ोयिन सबको वज्रसूत्र समझा रहे थे",
+    "11": "वे भी पास ही रुककर थोड़ी देर सुनने लगे",
+    "12": "उन्होंने चान आचार्य फ़ोयिन को ये पंक्तियाँ समझाते सुना",
+    "13": "सभी संस्कृत धर्म स्वप्न माया बुलबुले और छाया जैसे हैं",
+    "14": "ओस और बिजली जैसे हैं उन्हें इसी प्रकार देखना चाहिए",
+    "15": "जब व्याख्या इस अंश तक पहुँची",
+    "16": "तो झू को लगा कि इन बातों में गहरा अर्थ है",
+    "17": "उन्हें वज्रसूत्र की बातें बहुत गहन लगीं",
+    "18": "और वज्रसूत्र के प्रति उनके मन में श्रद्धा जागी",
+    "19": "उन्होंने एक प्रण भी किया",
+    "20": "चाहे जो हो जाए",
+    "21": "मैं जीवन भर वज्रसूत्र का विशेष रूप से अध्ययन करूँगा",
+    "22": "यह संकल्प करने के बाद",
+    "23": "वे रोज़ वज्रसूत्र का पाठ करने लगे",
+    "24": "फिर एक दिन दोपहर को",
+    "25": "झपकी लेते समय उन्होंने एक सपना देखा",
+    "26": "सपने में वे किसी जगह जा पहुँचे",
+    "27": "उन्हें लगा कि वे एक बड़ी सड़क से गुज़रे",
+    "28": "बड़ी सड़क पार करके वे एक गली में मुड़ गए",
+    "29": "फिर उन्हें एक घर दिखाई दिया",
+    "30": "उस घर में एक रसोई थी",
+    "31": "उस समय उनके साथ पाँच और लोग थे",
+    "32": "जब वे छहों एक साथ अंदर गए",
+    "33": "तो रसोई में उन्हें पानी से भरी एक बाल्टी दिखी",
+    "34": "बाकी पाँचों ने पानी पी लिया",
+    "35": "वे भी पानी पीने ही वाले थे",
+    "36": "कि पास खड़े एक कारिंदे ने उनसे कहा",
+    "37": "आप वज्रसूत्र का पाठ कर चुके हैं",
+    "38": "आपको यह पानी नहीं पीना चाहिए",
+    "39": "इसलिए उन्होंने पानी नहीं पिया",
+    "40": "जब झू की नींद खुली",
+    "41": "तो उन्हें यह सपना कुछ विचित्र लगा",
+    "42": "फिर वे ज़रा बाहर टहलने निकले",
+    "43": "जब वे सड़क पर पहुँचे",
+    "44": "तो उसी बड़ी सड़क और गली से होते हुए चले जिन्हें अभी सपने में देखा था",
+    "45": "आखिर उन्हें सचमुच वह घर मिल गया",
+    "46": "सब कुछ वैसा ही था जैसा उन्होंने सपने में देखा था",
+    "47": "यह देखकर उन्हें कुछ अचरज हुआ",
+    "48": "उन्होंने सोचा कि इस घर की रसोई भी देखकर आऊँ",
+    "49": "क्योंकि सपने में वे छहों रसोई में गए थे",
+    "50": "उन्होंने पूछा आपकी रसोई में आखिर है क्या?",
+    "51": "घर के मालिक ने उनसे कहा",
+    "52": "हमारी रसोई में कुछ खास नहीं है",
+    "53": "बस अभी एक कुतिया ने छह पिल्लों को जन्म दिया है",
+    "54": "एक मरा हुआ है और पाँच जीवित हैं",
+    "55": "तब झू को गहराई से समझ में आया",
+    "56": "कि वज्रसूत्र पढ़ने से कितना पुण्य मिलता है",
+    "57": "वरना अब तक उनका पुनर्जन्म तिर्यक योनि में हो चुका होता",
+    "58": "यदि उन्होंने सपने में सचमुच वह पानी पी लिया होता",
+    "59": "तो वे दुर्गति में जन्म ले चुके होते",
+    "60": "लेकिन वज्रसूत्र के पाठ के पुण्य के कारण",
+    "61": "उन्होंने पानी नहीं पिया",
+    "62": "प्राणियों के कर्म का बल सचमुच अचिन्त्य है",
+    "63": "ऐसी घटना होना बिल्कुल संभव है",
+    "64": "मान लीजिए कि सपने में ही उनकी अचानक मृत्यु हो गई होती",
+    "65": "और कुछ ही देर में उन्होंने कुत्ते के रूप में जन्म ले लिया होता",
+    "66": "ऐसा होना पूरी तरह संभव है",
+    "67": "उस दिन से वे सचमुच गहराई से जान गए",
+    "68": "कि वज्रसूत्र पढ़ने का पुण्य कितना बड़ा है",
+    "69": "और फिर जीवन भर वज्रसूत्र का पाठ करते रहे",
+    "70": "नवासी वर्ष की आयु में आठवें महीने की पंद्रहवीं तिथि को उनका देहावसान हुआ",
+    "71": "देहावसान के समय वे एक बड़े पेड़ पर थे",
+    "72": "वहाँ वे लोगों के लिए एक कविता छोड़ गए",
+    "73": "उस कविता में उन्होंने क्या कहा?",
+    "74": "नवासी बरस के श्री झू ने दोनों हाथों से आकाश चीर दिया",
+    "75": "पाँवों तले बादल चूर हुए बोधिवृक्ष के पूरब खड़े खड़े देह त्यागी",
+    "76": "इसका भाव यह है",
+    "77": "मैं नवासी वर्ष जी चुका हूँ",
+    "78": "दोनों हाथों से आकाश चीर चुका हूँ",
+    "79": "मेरे पाँव बादलों पर पड़ चुके हैं",
+    "80": "अब पूर्व के बुद्धक्षेत्र जाने को तैयार हूँ",
+    "81": "शायद चीन के हान क्षेत्र के बहुत से ग्रंथ इसकी ऐसी व्याख्या न करते हों",
+    "82": "लेकिन मेरा अनुमान है कि अंतिम दो पंक्तियों का यही अर्थ है",
+    "83": "अर्थात जब वे नवासी वर्ष के हुए",
+    "84": "तो देहावसान की घड़ी आ गई थी",
+    "85": "फिर जब वे विदा हुए",
+    "86": "तो मानो उन्होंने दोनों हाथों से आकाश चीर दिया",
+    "87": "सामान्यतः आकाश का कोई दृश्य रूप नहीं होता",
+    "88": "उसे दोनों हाथों से चीरना संभव नहीं",
+    "89": "पर वे आकाश जैसी अवस्था का साक्षात्कार कर चुके थे",
+    "90": "उनके पाँव बादलों पर पड़ चुके थे",
+    "91": "वे बिना किसी बाधा के आकाश में चल सकते थे",
+    "92": "इस समाधि के सहारे वे पूर्व के विशुद्ध बुद्धक्षेत्र की ओर चले",
+    "93": "संभवतः इसका यही अर्थ है",
+    "94": "बड़ी रोचक कथा है न?",
+    "95": "यह भी एक सच्ची घटना है",
+    "96": "कुछ ग्रंथों में कहा गया है",
+    "97": "कि वे सू दोंगपो के समकालीन थे",
+    "98": "उन्होंने चान आचार्य फ़ोयिन से वज्रसूत्र की व्याख्या सुनी थी",
+    "99": "इसलिए समय की दृष्टि से भी यह बात ठीक बैठती है",
+    "100": "वज्रसूत्र के पाठ के पुण्य का यह संक्षिप्त परिचय था",
+    "101": "अब हम वज्रसूत्र के मूल पाठ पर आते हैं",
+    "102": "सुभूति तुम्हारा क्या विचार है?",
+    "103": "क्या बत्तीस लक्षणों से तथागत को देखा जा सकता है?",
+    "104": "नहीं भगवन्",
+    "105": "बत्तीस लक्षणों से तथागत को नहीं देखा जा सकता",
+    "106": "ऐसा क्यों? तथागत ने जिन्हें बत्तीस लक्षण कहा है",
+    "107": "वे लक्षण ही नहीं हैं इसलिए उन्हें बत्तीस लक्षण कहते हैं",
+    "108": "आज हम इस गाथा का अर्थ समझेंगे",
+    "109": "इसका शाब्दिक अर्थ समझाना काफ़ी सरल है",
+    "110": "उस समय शाक्यमुनि बुद्ध ने सुभूति से पूछा",
+    "111": "तुम्हारा क्या विचार है?",
+    "112": "क्या बत्तीस लक्षणों से तथागत का वास्तविक स्वरूप देखा जा सकता है?",
+    "113": "सुभूति ने उत्तर दिया",
+    "114": "भगवन् ऐसा नहीं हो सकता",
+    "115": "बत्तीस लक्षणों के आधार पर तथागत को देखना संभव नहीं है",
+    "116": "ऐसा क्यों?",
+    "117": "क्योंकि तथागत पहले ही कह चुके हैं",
+    "118": "कि बत्तीस लक्षण वास्तव में लक्षण नहीं हैं",
+    "119": "जब परमार्थ सत्य की दृष्टि से इनकी ठीक से जाँच करते हैं",
+    "120": "तो ये बत्तीस लक्षण वास्तविक लक्षण नहीं हैं",
+    "121": "जो वास्तविक लक्षण नहीं हैं उन्हीं को बत्तीस लक्षण कहते हैं",
+    "122": "वस्तुतः परमार्थ सत्य की दृष्टि से",
+    "123": "तथागत के बत्तीस लक्षण वास्तविक लक्षण नहीं हैं",
+    "124": "क्योंकि तथागत रूपकाय के रूप में दिखाई देने वाली भौतिक देह मात्र नहीं हैं",
+    "125": "इसलिए तथागत का स्वरूप ये बत्तीस लक्षण नहीं हैं",
+    "126": "लेकिन व्यवहार की दृष्टि से",
+    "127": "हम ऐसा भी कह सकते हैं",
+    "128": "कि तथागत श्रावक प्रत्येकबुद्ध और साधारण व्यक्ति से भिन्न हैं",
+    "129": "उनके शरीर पर ऐसे विशेष लक्षण हैं जो औरों में नहीं होते",
+    "130": "इसलिए उन्हें तथागत के लक्षण कह सकते हैं",
+    "131": "इस तरह इसका शाब्दिक अर्थ",
+    "132": "समझाना काफ़ी सरल है",
+    "133": "अब इसे कुछ और विस्तार से देखें",
+    "134": "भगवान ने यह बात इसलिए कही",
+    "135": "कि अशुद्ध पंच स्कंधों के प्रति प्राणियों की आसक्ति दूर हो",
+    "136": "अनादि काल से प्राणियों की वासनाएँ भिन्न रही हैं",
+    "137": "इसलिए अलग अलग प्राणियों को",
+    "138": "अलग अलग आलम्बन दिखाई देते हैं",
+    "139": "साधारण व्यक्ति को जिसे आध्यात्मिक अनुभूति नहीं हुई है",
+    "140": "केवल नाना प्रकार के अशुद्ध पंच स्कंध दिखाई देते हैं",
+    "141": "जबकि बोधिसत्व को",
+    "142": "आर्यों के विशुद्ध लक्षण दिखाई देते हैं",
+    "143": "इसलिए बहुत से लोगों को तथागत के शारीरिक लक्षणों से भी",
+    "144": "कुछ आसक्ति होती है",
+    "145": "वे मानते हैं कि संसार तो पूरी तरह अशुद्ध है",
+    "146": "पर तथागत के दस बल चार वैशारद्य अठारह आवेणिक धर्म",
+    "147": "बत्तीस लक्षण और अस्सी अनुव्यंजन आदि",
+    "148": "ये असाधारण गुण उनमें वास्तव में विद्यमान होने चाहिए",
+    "149": "निस्संदेह शुद्ध दर्शन के व्यावहारिक प्रमाण की दृष्टि से",
+    "150": "यह बात भी उचित है",
+    "151": "व्यवहार की दृष्टि से देखें",
+    "152": "तो विशुद्ध और अशुद्ध में सचमुच भेद है",
+    "153": "उदाहरण के लिए पहले जब अन्य मत के एक शास्ता ने शाक्यमुनि बुद्ध को देखा",
+    "154": "तो उन्हें उनके शरीर पर अठारह कुरूप लक्षण दिखाई दिए",
+    "155": "लेकिन जब पूज्य काश्यप ने शाक्यमुनि बुद्ध को देखा",
+    "156": "तो उन्हें बत्तीस विशुद्ध लक्षण और अस्सी अनुव्यंजन दिखाई दिए",
+    "157": "इसलिए व्यावहारिक प्रमाण की दृष्टि से",
+    "158": "पूर्ण दृष्टि में बुद्ध का शरीर सभी लक्षणों और अनुव्यंजनों से सम्पन्न दिखता है",
+    "159": "अधूरी दृष्टि में वही कुरूप लक्षण दिखते हैं जो उस अन्य मत वाले को दिखे थे",
+    "160": "वास्तव में बुद्ध के शरीर पर कोई कुरूप लक्षण नहीं है",
+    "161": "बुद्ध ने अनेक जन्मों और कल्पों तक दान दिया",
+    "162": "गुरु का आदर किया और पुण्य के ऐसे अनेक कारण और प्रत्यय जुटाए",
+    "163": "जिनसे उन्हें ये अद्वितीय शारीरिक लक्षण प्राप्त हुए",
+    "164": "जैसे सिर पर उष्णीष और तलवों पर हज़ार अरों वाले चक्र का चिह्न",
+    "165": "ये सभी लक्षण उनमें विद्यमान होने चाहिए",
+    "166": "लेकिन आज बहुत से लोग मानते हैं",
+    "167": "कि बुद्ध के सभी लक्षणों और अनुव्यंजनों की परिपूर्णता ही परम नीतार्थ है",
+    "168": "इससे श्रेष्ठ और कुछ नहीं है",
+    "169": "और ये लक्षण और अनुव्यंजन कभी शून्य नहीं हो सकते",
+    "170": "ऐसी आसक्ति अंतिम सत्य के अनुरूप नहीं है",
+    "171": "बुद्ध ने इस आसक्ति को दूर करने के लिए",
+    "172": "परमार्थ प्रमाण की दृष्टि से समझाया",
+    "173": "कि विशुद्ध रूप देखने वाला यह व्यावहारिक प्रमाण भी उस स्तर पर मान्य नहीं है",
+    "174": "इसलिए यहाँ शाक्यमुनि बुद्ध सुभूति से पूछते हैं",
+    "175": "तुम्हारा क्या विचार है?",
+    "176": "क्या तथागत का सभी लक्षणों से सम्पन्न रूपकाय कभी शून्य नहीं हो सकता?",
+    "177": "या कहें कि सभी लक्षणों से सम्पन्न रूपकाय को देख लेना",
+    "178": "क्या सचमुच तथागत के वास्तविक स्वरूप को देख लेना है?",
+    "179": "उस समय सुभूति ने बुद्ध की सभी लक्षणों से सम्पन्न देह अवश्य देखी थी",
+    "180": "इसीलिए बुद्ध ने पूछा क्या तुम ऐसा मानते हो",
+    "181": "कि सभी लक्षणों से सम्पन्न रूपकाय को देख लेना",
+    "182": "स्वयं बुद्ध के स्वरूप का पूरा साक्षात्कार कर लेना है?",
+    "183": "अब सुभूति उत्तर देते हैं",
+    "184": "नहीं भगवन्",
+    "185": "सुभूति की आध्यात्मिक क्षमता साधारण नहीं थी",
+    "186": "उन्हें बुद्ध और प्राणियों के वास्तविक स्वभाव का साक्षात्कार हो चुका था",
+    "187": "इसलिए उन्होंने तुरंत उत्तर दिया",
+    "188": "कि बत्तीस लक्षणों से बुद्ध का वास्तविक स्वरूप देख पाने की बात उचित नहीं है",
+    "189": "महाप्रज्ञापारमिता शास्त्र और अभिसमयालंकार में",
+    "190": "और मिफम रिनपोछे के ग्रंथ विद्वत्प्रवेश में भी",
+    "191": "बत्तीस लक्षणों की व्याख्या बहुत स्पष्ट है",
+    "192": "इसलिए मैं यहाँ एक एक लक्षण का विस्तार से वर्णन नहीं करूँगा",
+    "193": "जब हमने रत्नावली और मध्यमकावतार पढ़े थे",
+    "194": "तब भी दस बलों की चर्चा की थी",
+    "195": "मिफम रिनपोछे के विद्वत्प्रवेश में",
+    "196": "अठारह आवेणिक धर्मों की व्याख्या काफ़ी स्पष्ट है",
+    "197": "बस हर शास्त्र कुछ अलग बात पर बल देता है",
+    "198": "उस समय सुभूति ने भगवान से कहा",
+    "199": "कि परमार्थ सत्य की दृष्टि से",
+    "200": "बत्तीस लक्षणों से तथागत का वास्तविक स्वरूप सचमुच नहीं देखा जा सकता",
+    "201": "जैसा आगे सूत्र में कहा गया है",
+    "202": "जो मुझे रूप से देखते हैं और स्वर में मुझे खोजते हैं",
+    "203": "वे मिथ्या मार्ग पर चलते हैं और तथागत को नहीं देख सकते",
+    "204": "ऐसा क्यों कहा गया है?",
+    "205": "क्योंकि ये रूपकाय के गुण हैं जिनका प्रकटन प्राणियों के सामने होता है",
+    "206": "आप सभी जानते हैं",
+    "207": "कि रूपकाय में निर्माणकाय और सम्भोगकाय दोनों आते हैं",
+    "208": "धर्मकाय सम्भोगकाय और निर्माणकाय इन तीनों की चर्चा में हमने कहा था",
+    "209": "कि शाक्यमुनि बुद्ध उत्कृष्ट निर्माणकाय हैं",
+    "210": "वे बत्तीस लक्षणों के गुणों से सम्पन्न हैं",
+    "211": "लेकिन इन बत्तीस लक्षणों के गुण",
+    "212": "वास्तव में स्वयं सुगत तथागत नहीं हैं",
+    "213": "अष्टसाहस्रिका प्रज्ञापारमिता में भी ऐसा ही कहा गया है",
+    "214": "जिसे रूपकाय प्राप्त है वह सुगत नहीं जिसे धर्मकाय प्राप्त है वही सुगत है",
+    "215": "अर्थात रूपकाय परम अर्थ में सुगत नहीं है",
+    "216": "परम अर्थ में सुगत धर्मकाय ही है",
+    "217": "इसलिए यहाँ कहा है कि बत्तीस लक्षणों से तथागत को नहीं देखा जा सकता",
+    "218": "तथागत को क्यों नहीं देखा जा सकता?",
+    "219": "बौद्ध सूत्रों में पहले ही कहा गया है",
+    "220": "कि जिन्हें बत्तीस लक्षण कहते हैं",
+    "221": "वे विशुद्ध चित्त-संतान वाले बोधिसत्वों और भ्रमित प्राणियों के सामने",
+    "222": "स्वप्न और माया जैसे प्रकटन मात्र हैं",
+    "223": "नीतार्थ बौद्ध सूत्रों में भी कहा गया है",
+    "224": "कि जिन्हें बत्तीस लक्षण कहते हैं",
+    "225": "वे वास्तव में बत्तीस लक्षण नहीं हैं",
+    "226": "बुद्धावतंसक सूत्र में भी यही कहा गया है",
+    "227": "बुद्धों का धर्मकाय अचिन्त्य है न उसका वर्ण है न आकार न कोई छवि",
+    "228": "बुद्धों का धर्मकाय विचार की पहुँच से परे है",
+    "229": "उसका न आकार है न रंग न कोई छवि",
+    "230": "यही परम धर्मकाय है",
+    "231": "जब हम तथागत की बात करते हैं",
+    "232": "तो धर्मकाय सम्भोगकाय और निर्माणकाय तीनों की परिपूर्णता की बात करते हैं",
+    "233": "इन तीनों कायों की परिपूर्णता के लक्षणों को ही बत्तीस लक्षण कहना चाहिए",
+    "234": "लेकिन जब हम अंत तक इसकी जाँच करते हैं",
+    "235": "तो रूपकाय का वास्तविक स्वभाव धर्मकाय ही है",
+    "236": "धर्मकाय में कोई लक्षण या अनुव्यंजन नहीं है",
+    "237": "यही बुद्धावतंसक सूत्र में कही गई बात है",
+    "238": "मेरी आशा है कि आगे आप सूत्र समझाएँ या परीक्षा दें",
+    "239": "तो शास्त्रों से प्रमाण भी उद्धृत करें",
+    "240": "यह भी बहुत ज़रूरी है",
+    "241": "व्यवहार की दृष्टि से",
+    "242": "बुद्ध बत्तीस लक्षणों से सम्पन्न हैं",
+    "243": "अनेक बौद्ध सूत्रों में भी यही कहा गया है",
+    "244": "उदाहरण के लिए समन्तभद्र की चर्या और प्रणिधान के अध्याय में कहा है",
+    "245": "शीघ्र ही वह समन्तभद्र बोधिसत्व के समान होगा",
+    "246": "शीघ्र ही सुंदर और सूक्ष्म रूपकाय की सिद्धि पाएगा और महापुरुष के बत्तीस लक्षणों से युक्त होगा",
+    "247": "इसका अर्थ है कि बहुत कम समय में",
+    "248": "उसे अत्यंत सुंदर और सूक्ष्म देह प्राप्त होगी",
+    "249": "व्यवहार की दृष्टि से ये",
+    "250": "निर्माणकाय और सम्भोगकाय के लक्षण हैं",
+    "251": "इनमें महापुरुष के बत्तीस लक्षण पूर्ण हैं",
+    "252": "यहाँ महापुरुष से अभिप्राय स्वयं भगवान से है",
+    "253": "भगवान के ये लक्षण और अनुव्यंजन",
+    "254": "व्यवहार में विद्यमान हैं",
+    "255": "इसलिए बुद्ध ने भी अनेक बौद्ध सूत्रों में कहा है",
+    "256": "कि व्यवहार में",
+    "257": "बुद्ध इन लक्षणों से सम्पन्न हैं",
+    "258": "परमार्थ सत्य की दृष्टि से",
+    "259": "ये लक्षण उनमें बिल्कुल नहीं हैं",
+    "260": "परमार्थ सत्य की दृष्टि से वही धर्मकाय है जिसकी अभी बात हुई",
+    "261": "इसलिए धर्मकाय सम्भोगकाय और निर्माणकाय का अंतर स्पष्ट समझना चाहिए",
+    "262": "कुछ व्याख्या-ग्रंथों में धर्मकाय और सम्भोगकाय को अलग करके समझाया गया है",
+    "263": "लेकिन इस प्रसंग में दोनों को अलग करके नहीं समझा सकते",
+    "264": "यहाँ कहने का भाव यह है",
+    "265": "कि रूपकाय का वास्तविक स्वभाव धर्मकाय है",
+    "266": "क्योंकि जिसे धर्मकाय कहते हैं",
+    "267": "वह सर्वथा असीम और अपार काय है",
+    "268": "इस दृष्टि से ऐसा कहा जा सकता है",
+    "269": "यह इसका एक अर्थ है",
+    "270": "अब इसका एक और अर्थ है",
+    "271": "सुभूति यदि कोई कुलपुत्र या कुलपुत्री",
+    "272": "गंगा की रेत के कणों जितने शरीर और जीवन दान कर दे",
+    "273": "और कोई दूसरा इस सूत्र की",
+    "274": "चार पंक्तियों की एक गाथा भी ग्रहण करके धारण करे",
+    "275": "और उसे दूसरों को समझाए तो उसका पुण्य कहीं अधिक है",
+    "276": "शाक्यमुनि बुद्ध ने कहा सुभूति",
+    "277": "यदि कोई कुलपुत्र या कुलपुत्री",
+    "278": "गंगा की रेत के कणों जितने शरीर दान करे",
+    "279": "तो क्या इसका पुण्य बड़ा होगा?",
+    "280": "निस्संदेह इसका पुण्य बहुत बड़ा होगा",
+    "281": "पहले दो बार यह उल्लेख आया है",
+    "282": "कि कोई पूरे त्रिसाहस्र महासाहस्र लोकधातु को सप्त रत्नों से भरकर उन्हें दान कर दे",
+    "283": "यहाँ गंगा की रेत के कणों जितने शरीर दान करने की बात है",
+    "284": "प्रमाणशास्त्र की दृष्टि से",
+    "285": "इसे वैचारिक भेद कहते हैं",
+    "286": "हर उदाहरण में पुण्य के एक अलग पक्ष पर बल है",
+    "287": "यहाँ कहा है सुभूति यदि कोई कुलपुत्र या कुलपुत्री",
+    "288": "गंगा की रेत के कणों जितने शरीर और प्राण दान करे",
+    "289": "तो इसका पुण्य बहुत बड़ा है",
+    "290": "लेकिन धर्मदान का पुण्य इससे भी श्रेष्ठ है",
+    "291": "यदि कोई वज्रसूत्र का पाठ करे और उसे धारण करे",
+    "292": "वज्रसूत्र की चार पंक्तियों की एक गाथा ही क्यों न हो",
+    "293": "स्वयं उसे धारण करे और फिर दूसरों को समझाए",
+    "294": "तो उसका पुण्य पहले बताए गए दान के पुण्य से कहीं बढ़कर है",
+    "295": "इसका शाब्दिक अर्थ समझाना और समझना काफ़ी आसान है",
+    "296": "क्या हम अक्सर दान के तीन प्रकारों की चर्चा नहीं करते?",
+    "297": "पहले हम आमिषदान की चर्चा कर चुके हैं",
+    "298": "अब अपने ही शरीर का दान करने की बात है",
+    "299": "अपने शरीर का दान",
+    "300": "आमिषदान का अत्यंत महान रूप है",
+    "301": "इसलिए यदि कोई गंगा की रेत के कणों जितने शरीर दान करे",
+    "302": "तो इसका पुण्य अवश्य ही बहुत बड़ा होगा",
+    "303": "यहाँ अपने शरीर के दान से मिलने वाले पुण्य का उदाहरण देकर",
+    "304": "धर्मदान की श्रेष्ठता समझाई गई है",
+    "305": "यह इसका एक पक्ष है",
+    "306": "दूसरे पक्ष से देखें तो",
+    "307": "इस तुलना से",
+    "308": "वज्रसूत्र का पाठ करने और उसे धारण करने का पुण्य भी स्पष्ट होता है",
+    "309": "इसे इस तरह भी समझा जा सकता है",
+    "310": "इतिहास पर नज़र डालें तो",
+    "311": "महान दान के अनेक वृत्तांत मिलते हैं",
+    "312": "प्राचीन काल के राजा चन्द्रप्रभ इसका एक उदाहरण हैं",
+    "313": "राजा चन्द्रप्रभ की कथा बुद्धिमानों और मूर्खों के सूत्र में भी",
+    "314": "स्पष्ट रूप से दर्ज है",
+    "315": "उनकी कथा बहुत लंबी है",
+    "316": "पहले हमने कर्मशतक पढ़ते समय इसकी चर्चा की थी",
+    "317": "श्वेत पद्म शास्त्र में भी इसकी चर्चा की थी",
+    "318": "उस समय एक ब्राह्मण ने राजा चन्द्रप्रभ से कहा",
+    "319": "बाहरी वस्तुएँ चाहे जितनी भी दान की जाएँ उनका पुण्य इतना बड़ा नहीं होता",
+    "320": "यदि आप अपना शरीर दान कर दें",
+    "321": "तो उसका पुण्य अत्यंत महान और पूर्ण होगा",
+    "322": "आपको अपना शरीर मुझे दान देना चाहिए",
+    "323": "बाद में राजा चन्द्रप्रभ ने मृगदाव में एक पेड़ के नीचे",
+    "324": "उस ब्राह्मण को अपना शरीर दान कर दिया",
+    "325": "तब उन्होंने कहा इसी पेड़ के नीचे",
+    "326": "मैं नौ सौ निन्यानवे बार अपना शरीर दान कर चुका हूँ",
+    "327": "इस दान को मिलाकर यह हज़ारवीं बार है",
+    "328": "इस प्रकार लंबे काल तक",
+    "329": "सच्चे बोधिसत्व ऐसा संकल्प लेकर दान करते हैं",
+    "330": "अपने शरीर का दान करने में सचमुच बहुत पुण्य है",
+    "331": "यह भी शाक्यमुनि बुद्ध के बुद्धत्व से पूर्व की साधना का एक प्रसंग है",
+    "332": "जिसमें उन्होंने दानपारमिता परिपूर्ण की",
+    "333": "फिर भी गंगा की रेत के कणों जितने शरीर दान करने पर",
+    "334": "एक दृष्टि से दान का पुण्य अत्यंत महान है",
+    "335": "लेकिन वास्तव में देखें तो",
+    "336": "वज्रसूत्र को धारण करने और उसका पाठ करने के पुण्य की तुलना में",
+    "337": "वह इतना बड़ा भी नहीं है",
+    "338": "इसकी चार पंक्तियों की एक गाथा को धारण कर पढ़ने का पुण्य भी",
+    "339": "इस दान के पुण्य से बड़ा है",
+    "340": "इसकी एक और व्याख्या है",
+    "341": "तिब्बती क्षेत्र के महान आचार्य च्योंगनी श्याची ने कहा",
+    "342": "कि चार पंक्तियों की एक गाथा को धारण करने की बात",
+    "343": "उसका परम अर्थ जान लेने के संदर्भ में समझनी चाहिए",
+    "344": "इसका अर्थ यह नहीं कि बेमन से यूँ ही थोड़ा पढ़ लिया",
+    "345": "ऐसे पाठ का पुण्य बहुत बड़ा नहीं होता",
+    "346": "यहाँ स्वयं धारण करने और दूसरों को समझाने से अभिप्राय है",
+    "347": "कि पहले वज्रसूत्र का अत्यंत गहन अर्थ पूरी तरह समझें",
+    "348": "और फिर उसे दूसरों को समझाएँ",
+    "349": "तभी इतना बड़ा पुण्य होता है",
+    "350": "यह व्याख्या बहुत अच्छी है",
+    "351": "जहाँ तक सूत्र को धारण करने की बात है",
+    "352": "तो एक है केवल बाहरी रूप से धारण करना और दूसरा सचमुच धारण करना",
+    "353": "धारण करने के ये दो ढंग हैं",
+    "354": "आप सब जानते हैं",
+    "355": "कि केवल बाहरी रूप से धारण करना क्या है",
+    "356": "रोज़ वज्रसूत्र हाथ में ले लिया",
+    "357": "और बस मुँह से पढ़ दिया सभी संस्कृत धर्म स्वप्न माया बुलबुले और छाया जैसे हैं",
+    "358": "इस तरह पाठ करना",
+    "359": "केवल बाहरी रूप से सूत्र को धारण करना है",
+    "360": "इसकी तुलना दूसरों के हज़ारों लाखों बार किए गए देहदान से करें",
+    "361": "और कहें कि ऐसे पाठ का पुण्य अधिक है",
+    "362": "तो यह संभव नहीं है",
+    "363": "सच्चा पाठ करने का अर्थ है",
+    "364": "कि पहले सूत्र का आशय पूरी तरह समझें",
+    "365": "फिर उसके मर्म को उसके गहरे अर्थ को",
+    "366": "दूसरों तक पहुँचाएँ और समझाएँ",
+    "367": "इसका पुण्य सचमुच अपने शरीर का दान करने के पुण्य से अधिक है",
+    "368": "आम बोलचाल में कहें तो",
+    "369": "तब जाकर अपेक्षा पूरी होती है",
+    "370": "वरना केवल बाहरी रूप से धारण करना इसमें नहीं गिना जाता",
+    "371": "च्योंगनी श्याची रिनपोछे ने ऐसा कहा है",
+    "372": "मुझे उनकी यह व्याख्या बहुत अच्छी लगती है",
+    "373": "छठे चान कुलगुरु ने भी यही व्याख्या दी थी",
+    "374": "उन्होंने कहा कि यदि एकाग्रचित्त होकर वज्रसूत्र का पाठ करें",
+    "375": "और वज्रसूत्र का अर्थ सचमुच समझें",
+    "376": "तो व्यक्ति और धर्मों दोनों में आत्मा मानने का आग्रह अर्थात आत्मग्राह मिट सकता है",
+    "377": "सारी मिथ्या कल्पनाएँ मिटाकर वचन सुनते ही बुद्धत्व पा सकते हैं",
+    "378": "इसलिए हमें समझना चाहिए",
+    "379": "कि अपने शरीर का त्याग करने की तुलना में",
+    "380": "वज्रसूत्र का पाठ करने का पुण्य अधिक है",
+    "381": "यह च्योंगनी श्याची की बात से मेल खाता है",
+    "382": "दोनों का आशय एक ही जान पड़ता है",
+    "383": "यदि हम इसकी ऐसी व्याख्या न करें",
+    "384": "तो मुझे डर है कि बहुत से लोग सोचेंगे",
+    "385": "कि बस ऊपर ऊपर से थोड़ा वज्रसूत्र पढ़ लेने पर",
+    "386": "उन्हें किसी और के बड़े चढ़ावे से भी अधिक पुण्य मिलता है",
+    "387": "ऐसे कथन का आशय समझना पड़ता है वह नेयार्थ है",
+    "388": "लेकिन भगवान ने यह बात क्यों कही?",
+    "389": "क्योंकि इस तरह कहने से",
+    "390": "बहुत से प्राणी वज्रसूत्र की ओर प्रवृत्त होंगे",
+    "391": "इसी उद्देश्य से उन्होंने ऐसा कहा",
+    "392": "यहाँ सूत्र को धारण करने की बात है",
+    "393": "तिब्बती पाठ में",
+    "394": "यहाँ चार बातें हैं धारण करना मर्म समझना प्रतिलिपि बनाना और योनिशो मनसिकार",
+    "395": "लेकिन हम रोज़ ही योनिशो मनसिकार किए बिना दिन बिता देते हैं",
+    "396": "आज वज्रसूत्र का पाठ करने वाले बहुत हैं",
+    "397": "उनमें प्रव्रजित भी हैं और उपासक उपासिकाएँ भी",
+    "398": "लेकिन योनिशो मनसिकार करने वाले सचमुच बहुत कम हैं",
+    "399": "यदि वज्रसूत्र का अर्थ ही न समझें",
+    "400": "तो आप योनिशो मनसिकार कैसे करेंगे?",
+    "401": "वज्रसूत्र के पाठ का पुण्य सचमुच बहुत बड़ा है",
+    "402": "पर सबसे ज़रूरी है कि हम उसके मूल आशय को समझें",
+    "403": "फिर योनिशो मनसिकार करें यह बहुत महत्त्वपूर्ण है",
+    "404": "वरना यदि आप ऊपर ऊपर से थोड़ा वज्रसूत्र पढ़ लें",
+    "405": "और उसका वास्तविक मर्म न समझें",
+    "406": "तो ऐसा पुण्य मिलना निश्चित नहीं है",
+    "407": "इसलिए हमें आगम और युक्ति के सहारे उसके मूल आशय को समझना चाहिए",
+    "408": "अच्छा आज इतना ही"
+  },
+  "last_batch": {
+    "request_sha256": "c70e19110aece13aaeccb8c4818b87aef95f9f7d62b01032a03db0176c54ca28",
+    "response_sha256": "ef12b7450b12a309f85c11af0729d39f5248f50fe81e62089393fb0718e37379"
+  }
+}

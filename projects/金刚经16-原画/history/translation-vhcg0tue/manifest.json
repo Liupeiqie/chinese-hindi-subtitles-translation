@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "name": "金刚经16-原画",
+  "created_at": "2026-12-13T23:48:55+08:00",
+  "source_language": "zh",
+  "target_language": "hi",
+  "layout": "hi-then-zh",
+  "chinese_layout": "single-line",
+  "source_sha256": "f8fcc63c7e5573073e10256d53270b3f5470e4ac55de1406576548ceb845d2c6",
+  "glossary_sha256": "ef12b1b7b430fd85c2576b3e1fd3ad2509f2a48268204c1c9169b406e96b36ac",
+  "references": [
+    {
+      "name": "catalog.csv",
+      "path": "references/c8e087bae6bb31f226b22ecb4b538ac8a5baffacecdeb580dca2cc5c3fc3742e_catalog.csv",
+      "sha256": "c8e087bae6bb31f226b22ecb4b538ac8a5baffacecdeb580dca2cc5c3fc3742e"
+    },
+    {
+      "name": "REF-JG16-001.md",
+      "path": "references/820aac01ae85fd99047f116e87eee46d80f9ccec8dabe4f93cf9bcc0613b22c1_REF-JG16-001.md",
+      "sha256": "820aac01ae85fd99047f116e87eee46d80f9ccec8dabe4f93cf9bcc0613b22c1"
+    }
+  ],
+  "translation_workflow": "translation-only-v1",
+  "inputs_updated_at": "2026-12-13T23:52:33+08:00"
+}

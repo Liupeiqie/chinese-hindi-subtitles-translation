@@ -1,0 +1,4845 @@
+{
+  "translations": [
+    {
+      "index": "1",
+      "text": "आज पहले मैं आपको एक कथा संक्षेप में सुनाता हूँ",
+      "source_indices": [
+        "1",
+        "2"
+      ],
+      "alignment_note": "第1条先给出故事，第2条交代故事主题，连读对应原文开场。"
+    },
+    {
+      "index": "2",
+      "text": "यह वज्रसूत्र के पाठ से मिलने वाले पुण्य की कथा है",
+      "source_indices": [
+        "1",
+        "2"
+      ],
+      "alignment_note": "第1条先给出故事，第2条交代故事主题，连读对应原文开场。"
+    },
+    {
+      "index": "3",
+      "text": "सोंग राजवंश के समय",
+      "source_indices": [
+        "3"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "4",
+      "text": "सूझोउ के इलाके में एक सच्ची घटना घटी",
+      "source_indices": [
+        "4"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "5",
+      "text": "वहाँ जिनशी की उपाधि वाले झू नामक एक व्यक्ति थे",
+      "source_indices": [
+        "5"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "6",
+      "text": "आज के कुछ लोगों की तरह वे भी बौद्ध धर्म में विश्वास नहीं करते थे",
+      "source_indices": [
+        "6"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "7",
+      "text": "जब वे लोगों को बुद्ध को प्रणाम करते देखते",
+      "source_indices": [
+        "7"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "8",
+      "text": "तो उन्हें यह बड़ी मूर्खता लगती और इसमें कोई खास अर्थ नहीं दिखता था",
+      "source_indices": [
+        "8"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "9",
+      "text": "लेकिन एक दिन वे घूमते हुए एक विहार पहुँचे",
+      "source_indices": [
+        "9"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "10",
+      "text": "वहाँ चान आचार्य फ़ोयिन सबको वज्रसूत्र समझा रहे थे",
+      "source_indices": [
+        "10"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "11",
+      "text": "वे भी पास ही रुककर थोड़ी देर सुनने लगे",
+      "source_indices": [
+        "11"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "12",
+      "text": "उन्होंने चान आचार्य फ़ोयिन को ये पंक्तियाँ समझाते सुना",
+      "source_indices": [
+        "12"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "13",
+      "text": "सभी संस्कृत धर्म स्वप्न माया बुलबुले और छाया जैसे हैं",
+      "source_indices": [
+        "13"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "14",
+      "text": "ओस और बिजली जैसे हैं उन्हें इसी प्रकार देखना चाहिए",
+      "source_indices": [
+        "14"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "15",
+      "text": "जब व्याख्या इस अंश तक पहुँची",
+      "source_indices": [
+        "15"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "16",
+      "text": "तो झू को लगा कि इन बातों में गहरा अर्थ है",
+      "source_indices": [
+        "16"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "17",
+      "text": "उन्हें वज्रसूत्र की बातें बहुत गहन लगीं",
+      "source_indices": [
+        "17"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "18",
+      "text": "और वज्रसूत्र के प्रति उनके मन में श्रद्धा जागी",
+      "source_indices": [
+        "18"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "19",
+      "text": "उन्होंने एक प्रण भी किया",
+      "source_indices": [
+        "19"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "20",
+      "text": "चाहे जो हो जाए",
+      "source_indices": [
+        "20"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "21",
+      "text": "मैं जीवन भर वज्रसूत्र का विशेष रूप से अध्ययन करूँगा",
+      "source_indices": [
+        "21"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "22",
+      "text": "यह संकल्प करने के बाद",
+      "source_indices": [
+        "22"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "23",
+      "text": "वे रोज़ वज्रसूत्र का पाठ करने लगे",
+      "source_indices": [
+        "23"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "24",
+      "text": "फिर एक दिन दोपहर को",
+      "source_indices": [
+        "24"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "25",
+      "text": "झपकी लेते समय उन्होंने एक सपना देखा",
+      "source_indices": [
+        "25"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "26",
+      "text": "सपने में वे किसी जगह जा पहुँचे",
+      "source_indices": [
+        "26"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "27",
+      "text": "उन्हें लगा कि वे एक बड़ी सड़क से गुज़रे",
+      "source_indices": [
+        "27"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "28",
+      "text": "बड़ी सड़क पार करके वे एक गली में मुड़ गए",
+      "source_indices": [
+        "28"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "29",
+      "text": "फिर उन्हें एक घर दिखाई दिया",
+      "source_indices": [
+        "29"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "30",
+      "text": "उस घर में एक रसोई थी",
+      "source_indices": [
+        "30"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "31",
+      "text": "उस समय उनके साथ पाँच और लोग थे",
+      "source_indices": [
+        "31"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "32",
+      "text": "जब वे छहों एक साथ अंदर गए",
+      "source_indices": [
+        "32"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "33",
+      "text": "तो रसोई में उन्हें पानी से भरी एक बाल्टी दिखी",
+      "source_indices": [
+        "33"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "34",
+      "text": "बाकी पाँचों ने पानी पी लिया",
+      "source_indices": [
+        "34"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "35",
+      "text": "वे भी पानी पीने ही वाले थे",
+      "source_indices": [
+        "35"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "36",
+      "text": "कि पास खड़े एक कारिंदे ने उनसे कहा",
+      "source_indices": [
+        "36"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "37",
+      "text": "आप वज्रसूत्र का पाठ कर चुके हैं",
+      "source_indices": [
+        "37"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "38",
+      "text": "आपको यह पानी नहीं पीना चाहिए",
+      "source_indices": [
+        "38"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "39",
+      "text": "इसलिए उन्होंने पानी नहीं पिया",
+      "source_indices": [
+        "39"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "40",
+      "text": "जब झू की नींद खुली",
+      "source_indices": [
+        "40"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "41",
+      "text": "तो उन्हें यह सपना कुछ विचित्र लगा",
+      "source_indices": [
+        "41"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "42",
+      "text": "फिर वे ज़रा बाहर टहलने निकले",
+      "source_indices": [
+        "42"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "43",
+      "text": "जब वे सड़क पर पहुँचे",
+      "source_indices": [
+        "43"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "44",
+      "text": "तो उसी बड़ी सड़क और गली से होते हुए चले जिन्हें अभी सपने में देखा था",
+      "source_indices": [
+        "44"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "45",
+      "text": "आखिर उन्हें सचमुच वह घर मिल गया",
+      "source_indices": [
+        "45"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "46",
+      "text": "सब कुछ वैसा ही था जैसा उन्होंने सपने में देखा था",
+      "source_indices": [
+        "46"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "47",
+      "text": "यह देखकर उन्हें कुछ अचरज हुआ",
+      "source_indices": [
+        "47"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "48",
+      "text": "उन्होंने सोचा कि इस घर की रसोई भी देखकर आऊँ",
+      "source_indices": [
+        "48"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "49",
+      "text": "क्योंकि सपने में वे छहों रसोई में गए थे",
+      "source_indices": [
+        "49"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "50",
+      "text": "उन्होंने पूछा आपकी रसोई में आखिर है क्या?",
+      "source_indices": [
+        "50"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "51",
+      "text": "घर के मालिक ने उनसे कहा",
+      "source_indices": [
+        "51"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "52",
+      "text": "हमारी रसोई में कुछ खास नहीं है",
+      "source_indices": [
+        "52"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "53",
+      "text": "बस अभी एक कुतिया ने छह पिल्लों को जन्म दिया है",
+      "source_indices": [
+        "53"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "54",
+      "text": "एक मरा हुआ है और पाँच जीवित हैं",
+      "source_indices": [
+        "54"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "55",
+      "text": "तब झू को गहराई से समझ में आया",
+      "source_indices": [
+        "55"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "56",
+      "text": "कि वज्रसूत्र पढ़ने से कितना पुण्य मिलता है",
+      "source_indices": [
+        "56"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "57",
+      "text": "वरना अब तक उनका पुनर्जन्म तिर्यक योनि में हो चुका होता",
+      "source_indices": [
+        "57"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "58",
+      "text": "यदि उन्होंने सपने में सचमुच वह पानी पी लिया होता",
+      "source_indices": [
+        "58"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "59",
+      "text": "तो वे दुर्गति में जन्म ले चुके होते",
+      "source_indices": [
+        "59"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "60",
+      "text": "लेकिन वज्रसूत्र के पाठ के पुण्य के कारण",
+      "source_indices": [
+        "60"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "61",
+      "text": "उन्होंने पानी नहीं पिया",
+      "source_indices": [
+        "61"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "62",
+      "text": "प्राणियों के कर्म का बल सचमुच अचिन्त्य है",
+      "source_indices": [
+        "62"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "63",
+      "text": "ऐसी घटना होना बिल्कुल संभव है",
+      "source_indices": [
+        "63"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "64",
+      "text": "मान लीजिए कि सपने में ही उनकी अचानक मृत्यु हो गई होती",
+      "source_indices": [
+        "64"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "65",
+      "text": "और कुछ ही देर में उन्होंने कुत्ते के रूप में जन्म ले लिया होता",
+      "source_indices": [
+        "65"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "66",
+      "text": "ऐसा होना पूरी तरह संभव है",
+      "source_indices": [
+        "66"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "67",
+      "text": "उस दिन से वे सचमुच गहराई से जान गए",
+      "source_indices": [
+        "67"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "68",
+      "text": "कि वज्रसूत्र पढ़ने का पुण्य कितना बड़ा है",
+      "source_indices": [
+        "68"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "69",
+      "text": "और फिर जीवन भर वज्रसूत्र का पाठ करते रहे",
+      "source_indices": [
+        "69"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "70",
+      "text": "नवासी वर्ष की आयु में आठवें महीने की पंद्रहवीं तिथि को उनका देहावसान हुआ",
+      "source_indices": [
+        "70"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "71",
+      "text": "देहावसान के समय वे एक बड़े पेड़ पर थे",
+      "source_indices": [
+        "71"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "72",
+      "text": "वहाँ वे लोगों के लिए एक कविता छोड़ गए",
+      "source_indices": [
+        "72"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "73",
+      "text": "उस कविता में उन्होंने क्या कहा?",
+      "source_indices": [
+        "73"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "74",
+      "text": "नवासी बरस के श्री झू ने दोनों हाथों से आकाश चीर दिया",
+      "source_indices": [
+        "74"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "75",
+      "text": "पाँवों तले बादल चूर हुए बोधिवृक्ष के पूरब खड़े खड़े देह त्यागी",
+      "source_indices": [
+        "75"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "76",
+      "text": "इसका भाव यह है",
+      "source_indices": [
+        "76"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "77",
+      "text": "मैं नवासी वर्ष जी चुका हूँ",
+      "source_indices": [
+        "77"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "78",
+      "text": "दोनों हाथों से आकाश चीर चुका हूँ",
+      "source_indices": [
+        "78"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "79",
+      "text": "मेरे पाँव बादलों पर पड़ चुके हैं",
+      "source_indices": [
+        "79"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "80",
+      "text": "अब पूर्व के बुद्धक्षेत्र जाने को तैयार हूँ",
+      "source_indices": [
+        "80"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "81",
+      "text": "शायद चीन के हान क्षेत्र के बहुत से ग्रंथ इसकी ऐसी व्याख्या न करते हों",
+      "source_indices": [
+        "81"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "82",
+      "text": "लेकिन मेरा अनुमान है कि अंतिम दो पंक्तियों का यही अर्थ है",
+      "source_indices": [
+        "82"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "83",
+      "text": "अर्थात जब वे नवासी वर्ष के हुए",
+      "source_indices": [
+        "83"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "84",
+      "text": "तो देहावसान की घड़ी आ गई थी",
+      "source_indices": [
+        "84"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "85",
+      "text": "फिर जब वे विदा हुए",
+      "source_indices": [
+        "85"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "86",
+      "text": "तो मानो उन्होंने दोनों हाथों से आकाश चीर दिया",
+      "source_indices": [
+        "86"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "87",
+      "text": "सामान्यतः आकाश का कोई दृश्य रूप नहीं होता",
+      "source_indices": [
+        "87"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "88",
+      "text": "उसे दोनों हाथों से चीरना संभव नहीं",
+      "source_indices": [
+        "88"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "89",
+      "text": "पर वे आकाश जैसी अवस्था का साक्षात्कार कर चुके थे",
+      "source_indices": [
+        "89"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "90",
+      "text": "उनके पाँव बादलों पर पड़ चुके थे",
+      "source_indices": [
+        "90"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "91",
+      "text": "वे बिना किसी बाधा के आकाश में चल सकते थे",
+      "source_indices": [
+        "91"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "92",
+      "text": "इस समाधि के सहारे वे पूर्व के विशुद्ध बुद्धक्षेत्र की ओर चले",
+      "source_indices": [
+        "92"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "93",
+      "text": "संभवतः इसका यही अर्थ है",
+      "source_indices": [
+        "93"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "94",
+      "text": "बड़ी रोचक कथा है न?",
+      "source_indices": [
+        "94"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "95",
+      "text": "यह भी एक सच्ची घटना है",
+      "source_indices": [
+        "95"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "96",
+      "text": "कुछ ग्रंथों में कहा गया है",
+      "source_indices": [
+        "96"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "97",
+      "text": "कि वे सू दोंगपो के समकालीन थे",
+      "source_indices": [
+        "97"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "98",
+      "text": "उन्होंने चान आचार्य फ़ोयिन से वज्रसूत्र की व्याख्या सुनी थी",
+      "source_indices": [
+        "98"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "99",
+      "text": "इसलिए समय की दृष्टि से भी यह बात ठीक बैठती है",
+      "source_indices": [
+        "99"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "100",
+      "text": "वज्रसूत्र के पाठ के पुण्य का यह संक्षिप्त परिचय था",
+      "source_indices": [
+        "100"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "101",
+      "text": "अब हम वज्रसूत्र के मूल पाठ पर आते हैं",
+      "source_indices": [
+        "101"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "102",
+      "text": "सुभूति तुम्हारा क्या विचार है?",
+      "source_indices": [
+        "102"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "103",
+      "text": "क्या बत्तीस लक्षणों से तथागत को देखा जा सकता है?",
+      "source_indices": [
+        "103"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "104",
+      "text": "नहीं भगवन्",
+      "source_indices": [
+        "104"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "105",
+      "text": "बत्तीस लक्षणों से तथागत को नहीं देखा जा सकता",
+      "source_indices": [
+        "105"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "106",
+      "text": "ऐसा क्यों? तथागत ने जिन्हें बत्तीस लक्षण कहा है",
+      "source_indices": [
+        "106"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "107",
+      "text": "वे लक्षण ही नहीं हैं इसलिए उन्हें बत्तीस लक्षण कहते हैं",
+      "source_indices": [
+        "107"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "108",
+      "text": "आज हम इस गाथा का अर्थ समझेंगे",
+      "source_indices": [
+        "108"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "109",
+      "text": "इसका शाब्दिक अर्थ समझाना काफ़ी सरल है",
+      "source_indices": [
+        "109"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "110",
+      "text": "उस समय शाक्यमुनि बुद्ध ने सुभूति से पूछा",
+      "source_indices": [
+        "110"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "111",
+      "text": "तुम्हारा क्या विचार है?",
+      "source_indices": [
+        "111"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "112",
+      "text": "क्या बत्तीस लक्षणों से तथागत का वास्तविक स्वरूप देखा जा सकता है?",
+      "source_indices": [
+        "112"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "113",
+      "text": "सुभूति ने उत्तर दिया",
+      "source_indices": [
+        "113"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "114",
+      "text": "भगवन् ऐसा नहीं हो सकता",
+      "source_indices": [
+        "114"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "115",
+      "text": "बत्तीस लक्षणों के आधार पर तथागत को देखना संभव नहीं है",
+      "source_indices": [
+        "115"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "116",
+      "text": "ऐसा क्यों?",
+      "source_indices": [
+        "116"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "117",
+      "text": "क्योंकि तथागत पहले ही कह चुके हैं",
+      "source_indices": [
+        "117"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "118",
+      "text": "कि बत्तीस लक्षण वास्तव में लक्षण नहीं हैं",
+      "source_indices": [
+        "118"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "119",
+      "text": "जब परमार्थ सत्य की दृष्टि से इनकी ठीक से जाँच करते हैं",
+      "source_indices": [
+        "119"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "120",
+      "text": "तो ये बत्तीस लक्षण वास्तविक लक्षण नहीं हैं",
+      "source_indices": [
+        "120"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "121",
+      "text": "जो वास्तविक लक्षण नहीं हैं उन्हीं को बत्तीस लक्षण कहते हैं",
+      "source_indices": [
+        "121"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "122",
+      "text": "वस्तुतः परमार्थ सत्य की दृष्टि से",
+      "source_indices": [
+        "122"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "123",
+      "text": "तथागत के बत्तीस लक्षण वास्तविक लक्षण नहीं हैं",
+      "source_indices": [
+        "123"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "124",
+      "text": "क्योंकि तथागत रूपकाय के रूप में दिखाई देने वाली भौतिक देह मात्र नहीं हैं",
+      "source_indices": [
+        "124"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "125",
+      "text": "इसलिए तथागत का स्वरूप ये बत्तीस लक्षण नहीं हैं",
+      "source_indices": [
+        "125"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "126",
+      "text": "लेकिन व्यवहार की दृष्टि से",
+      "source_indices": [
+        "126"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "127",
+      "text": "हम ऐसा भी कह सकते हैं",
+      "source_indices": [
+        "127"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "128",
+      "text": "कि तथागत श्रावक प्रत्येकबुद्ध और साधारण व्यक्ति से भिन्न हैं",
+      "source_indices": [
+        "128"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "129",
+      "text": "उनके शरीर पर ऐसे विशेष लक्षण हैं जो औरों में नहीं होते",
+      "source_indices": [
+        "129"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "130",
+      "text": "इसलिए उन्हें तथागत के लक्षण कह सकते हैं",
+      "source_indices": [
+        "130"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "131",
+      "text": "इस तरह इसका शाब्दिक अर्थ",
+      "source_indices": [
+        "131",
+        "132"
+      ],
+      "alignment_note": "把“解释起来比较简单”的不定式与判断放在第132条，保持同一语义范围。"
+    },
+    {
+      "index": "132",
+      "text": "समझाना काफ़ी सरल है",
+      "source_indices": [
+        "131",
+        "132"
+      ],
+      "alignment_note": "把“解释起来比较简单”的不定式与判断放在第132条，保持同一语义范围。"
+    },
+    {
+      "index": "133",
+      "text": "अब इसे कुछ और विस्तार से देखें",
+      "source_indices": [
+        "133"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "134",
+      "text": "भगवान ने यह बात इसलिए कही",
+      "source_indices": [
+        "134"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "135",
+      "text": "कि अशुद्ध पंच स्कंधों के प्रति प्राणियों की आसक्ति दूर हो",
+      "source_indices": [
+        "135"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "136",
+      "text": "अनादि काल से प्राणियों की वासनाएँ भिन्न रही हैं",
+      "source_indices": [
+        "136"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "137",
+      "text": "इसलिए अलग अलग प्राणियों को",
+      "source_indices": [
+        "137"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "138",
+      "text": "अलग अलग आलम्बन दिखाई देते हैं",
+      "source_indices": [
+        "138"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "139",
+      "text": "साधारण व्यक्ति को जिसे आध्यात्मिक अनुभूति नहीं हुई है",
+      "source_indices": [
+        "139"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "140",
+      "text": "केवल नाना प्रकार के अशुद्ध पंच स्कंध दिखाई देते हैं",
+      "source_indices": [
+        "140"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "141",
+      "text": "जबकि बोधिसत्व को",
+      "source_indices": [
+        "141"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "142",
+      "text": "आर्यों के विशुद्ध लक्षण दिखाई देते हैं",
+      "source_indices": [
+        "142"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "143",
+      "text": "इसलिए बहुत से लोगों को तथागत के शारीरिक लक्षणों से भी",
+      "source_indices": [
+        "143"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "144",
+      "text": "कुछ आसक्ति होती है",
+      "source_indices": [
+        "144"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "145",
+      "text": "वे मानते हैं कि संसार तो पूरी तरह अशुद्ध है",
+      "source_indices": [
+        "145"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "146",
+      "text": "पर तथागत के दस बल चार वैशारद्य अठारह आवेणिक धर्म",
+      "source_indices": [
+        "146"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "147",
+      "text": "बत्तीस लक्षण और अस्सी अनुव्यंजन आदि",
+      "source_indices": [
+        "147"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "148",
+      "text": "ये असाधारण गुण उनमें वास्तव में विद्यमान होने चाहिए",
+      "source_indices": [
+        "148"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "149",
+      "text": "निस्संदेह शुद्ध दर्शन के व्यावहारिक प्रमाण की दृष्टि से",
+      "source_indices": [
+        "149"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "150",
+      "text": "यह बात भी उचित है",
+      "source_indices": [
+        "150"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "151",
+      "text": "व्यवहार की दृष्टि से देखें",
+      "source_indices": [
+        "151"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "152",
+      "text": "तो विशुद्ध और अशुद्ध में सचमुच भेद है",
+      "source_indices": [
+        "152"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "153",
+      "text": "उदाहरण के लिए पहले जब अन्य मत के एक शास्ता ने शाक्यमुनि बुद्ध को देखा",
+      "source_indices": [
+        "153"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "154",
+      "text": "तो उन्हें उनके शरीर पर अठारह कुरूप लक्षण दिखाई दिए",
+      "source_indices": [
+        "154"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "155",
+      "text": "लेकिन जब पूज्य काश्यप ने शाक्यमुनि बुद्ध को देखा",
+      "source_indices": [
+        "155"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "156",
+      "text": "तो उन्हें बत्तीस विशुद्ध लक्षण और अस्सी अनुव्यंजन दिखाई दिए",
+      "source_indices": [
+        "156"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "157",
+      "text": "इसलिए व्यावहारिक प्रमाण की दृष्टि से",
+      "source_indices": [
+        "157"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "158",
+      "text": "पूर्ण दृष्टि में बुद्ध का शरीर सभी लक्षणों और अनुव्यंजनों से सम्पन्न दिखता है",
+      "source_indices": [
+        "158"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "159",
+      "text": "अधूरी दृष्टि में वही कुरूप लक्षण दिखते हैं जो उस अन्य मत वाले को दिखे थे",
+      "source_indices": [
+        "159"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "160",
+      "text": "वास्तव में बुद्ध के शरीर पर कोई कुरूप लक्षण नहीं है",
+      "source_indices": [
+        "160"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "161",
+      "text": "बुद्ध ने अनेक जन्मों और कल्पों तक दान दिया",
+      "source_indices": [
+        "161"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "162",
+      "text": "गुरु का आदर किया और पुण्य के ऐसे अनेक कारण और प्रत्यय जुटाए",
+      "source_indices": [
+        "162"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "163",
+      "text": "जिनसे उन्हें ये अद्वितीय शारीरिक लक्षण प्राप्त हुए",
+      "source_indices": [
+        "163"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "164",
+      "text": "जैसे सिर पर उष्णीष और तलवों पर हज़ार अरों वाले चक्र का चिह्न",
+      "source_indices": [
+        "164"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "165",
+      "text": "ये सभी लक्षण उनमें विद्यमान होने चाहिए",
+      "source_indices": [
+        "165"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "166",
+      "text": "लेकिन आज बहुत से लोग मानते हैं",
+      "source_indices": [
+        "166"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "167",
+      "text": "कि बुद्ध के सभी लक्षणों और अनुव्यंजनों की परिपूर्णता ही परम नीतार्थ है",
+      "source_indices": [
+        "167"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "168",
+      "text": "इससे श्रेष्ठ और कुछ नहीं है",
+      "source_indices": [
+        "168"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "169",
+      "text": "और ये लक्षण और अनुव्यंजन कभी शून्य नहीं हो सकते",
+      "source_indices": [
+        "169"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "170",
+      "text": "ऐसी आसक्ति अंतिम सत्य के अनुरूप नहीं है",
+      "source_indices": [
+        "170"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "171",
+      "text": "बुद्ध ने इस आसक्ति को दूर करने के लिए",
+      "source_indices": [
+        "171"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "172",
+      "text": "परमार्थ प्रमाण की दृष्टि से समझाया",
+      "source_indices": [
+        "172"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "173",
+      "text": "कि विशुद्ध रूप देखने वाला यह व्यावहारिक प्रमाण भी उस स्तर पर मान्य नहीं है",
+      "source_indices": [
+        "173"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "174",
+      "text": "इसलिए यहाँ शाक्यमुनि बुद्ध सुभूति से पूछते हैं",
+      "source_indices": [
+        "174"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "175",
+      "text": "तुम्हारा क्या विचार है?",
+      "source_indices": [
+        "175"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "176",
+      "text": "क्या तथागत का सभी लक्षणों से सम्पन्न रूपकाय कभी शून्य नहीं हो सकता?",
+      "source_indices": [
+        "176"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "177",
+      "text": "या कहें कि सभी लक्षणों से सम्पन्न रूपकाय को देख लेना",
+      "source_indices": [
+        "177"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "178",
+      "text": "क्या सचमुच तथागत के वास्तविक स्वरूप को देख लेना है?",
+      "source_indices": [
+        "178"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "179",
+      "text": "उस समय सुभूति ने बुद्ध की सभी लक्षणों से सम्पन्न देह अवश्य देखी थी",
+      "source_indices": [
+        "179"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "180",
+      "text": "इसीलिए बुद्ध ने पूछा क्या तुम ऐसा मानते हो",
+      "source_indices": [
+        "180"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "181",
+      "text": "कि सभी लक्षणों से सम्पन्न रूपकाय को देख लेना",
+      "source_indices": [
+        "181"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "182",
+      "text": "स्वयं बुद्ध के स्वरूप का पूरा साक्षात्कार कर लेना है?",
+      "source_indices": [
+        "182"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "183",
+      "text": "अब सुभूति उत्तर देते हैं",
+      "source_indices": [
+        "183"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "184",
+      "text": "नहीं भगवन्",
+      "source_indices": [
+        "184"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "185",
+      "text": "सुभूति की आध्यात्मिक क्षमता साधारण नहीं थी",
+      "source_indices": [
+        "185"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "186",
+      "text": "उन्हें बुद्ध और प्राणियों के वास्तविक स्वभाव का साक्षात्कार हो चुका था",
+      "source_indices": [
+        "186"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "187",
+      "text": "इसलिए उन्होंने तुरंत उत्तर दिया",
+      "source_indices": [
+        "187"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "188",
+      "text": "कि बत्तीस लक्षणों से बुद्ध का वास्तविक स्वरूप देख पाने की बात उचित नहीं है",
+      "source_indices": [
+        "188"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "189",
+      "text": "महाप्रज्ञापारमिता शास्त्र और अभिसमयालंकार में",
+      "source_indices": [
+        "189"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "190",
+      "text": "और मिफम रिनपोछे के ग्रंथ विद्वत्प्रवेश में भी",
+      "source_indices": [
+        "190"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "191",
+      "text": "बत्तीस लक्षणों की व्याख्या बहुत स्पष्ट है",
+      "source_indices": [
+        "191"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "192",
+      "text": "इसलिए मैं यहाँ एक एक लक्षण का विस्तार से वर्णन नहीं करूँगा",
+      "source_indices": [
+        "192"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "193",
+      "text": "जब हमने रत्नावली और मध्यमकावतार पढ़े थे",
+      "source_indices": [
+        "193"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "194",
+      "text": "तब भी दस बलों की चर्चा की थी",
+      "source_indices": [
+        "194"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "195",
+      "text": "मिफम रिनपोछे के विद्वत्प्रवेश में",
+      "source_indices": [
+        "195"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "196",
+      "text": "अठारह आवेणिक धर्मों की व्याख्या काफ़ी स्पष्ट है",
+      "source_indices": [
+        "196"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "197",
+      "text": "बस हर शास्त्र कुछ अलग बात पर बल देता है",
+      "source_indices": [
+        "197"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "198",
+      "text": "उस समय सुभूति ने भगवान से कहा",
+      "source_indices": [
+        "198"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "199",
+      "text": "कि परमार्थ सत्य की दृष्टि से",
+      "source_indices": [
+        "199"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "200",
+      "text": "बत्तीस लक्षणों से तथागत का वास्तविक स्वरूप सचमुच नहीं देखा जा सकता",
+      "source_indices": [
+        "200"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "201",
+      "text": "जैसा आगे सूत्र में कहा गया है",
+      "source_indices": [
+        "201"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "202",
+      "text": "जो मुझे रूप से देखते हैं और स्वर में मुझे खोजते हैं",
+      "source_indices": [
+        "202"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "203",
+      "text": "वे मिथ्या मार्ग पर चलते हैं और तथागत को नहीं देख सकते",
+      "source_indices": [
+        "203"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "204",
+      "text": "ऐसा क्यों कहा गया है?",
+      "source_indices": [
+        "204"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "205",
+      "text": "क्योंकि ये रूपकाय के गुण हैं जिनका प्रकटन प्राणियों के सामने होता है",
+      "source_indices": [
+        "205"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "206",
+      "text": "आप सभी जानते हैं",
+      "source_indices": [
+        "206"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "207",
+      "text": "कि रूपकाय में निर्माणकाय और सम्भोगकाय दोनों आते हैं",
+      "source_indices": [
+        "207"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "208",
+      "text": "धर्मकाय सम्भोगकाय और निर्माणकाय इन तीनों की चर्चा में हमने कहा था",
+      "source_indices": [
+        "208"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "209",
+      "text": "कि शाक्यमुनि बुद्ध उत्कृष्ट निर्माणकाय हैं",
+      "source_indices": [
+        "209"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "210",
+      "text": "वे बत्तीस लक्षणों के गुणों से सम्पन्न हैं",
+      "source_indices": [
+        "210"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "211",
+      "text": "लेकिन इन बत्तीस लक्षणों के गुण",
+      "source_indices": [
+        "211"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "212",
+      "text": "वास्तव में स्वयं सुगत तथागत नहीं हैं",
+      "source_indices": [
+        "212"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "213",
+      "text": "अष्टसाहस्रिका प्रज्ञापारमिता में भी ऐसा ही कहा गया है",
+      "source_indices": [
+        "213"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "214",
+      "text": "जिसे रूपकाय प्राप्त है वह सुगत नहीं जिसे धर्मकाय प्राप्त है वही सुगत है",
+      "source_indices": [
+        "214"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "215",
+      "text": "अर्थात रूपकाय परम अर्थ में सुगत नहीं है",
+      "source_indices": [
+        "215"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "216",
+      "text": "परम अर्थ में सुगत धर्मकाय ही है",
+      "source_indices": [
+        "216"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "217",
+      "text": "इसलिए यहाँ कहा है कि बत्तीस लक्षणों से तथागत को नहीं देखा जा सकता",
+      "source_indices": [
+        "217"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "218",
+      "text": "तथागत को क्यों नहीं देखा जा सकता?",
+      "source_indices": [
+        "218"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "219",
+      "text": "बौद्ध सूत्रों में पहले ही कहा गया है",
+      "source_indices": [
+        "219"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "220",
+      "text": "कि जिन्हें बत्तीस लक्षण कहते हैं",
+      "source_indices": [
+        "220"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "221",
+      "text": "वे विशुद्ध चित्त-संतान वाले बोधिसत्वों और भ्रमित प्राणियों के सामने",
+      "source_indices": [
+        "221"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "222",
+      "text": "स्वप्न और माया जैसे प्रकटन मात्र हैं",
+      "source_indices": [
+        "222"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "223",
+      "text": "नीतार्थ बौद्ध सूत्रों में भी कहा गया है",
+      "source_indices": [
+        "223"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "224",
+      "text": "कि जिन्हें बत्तीस लक्षण कहते हैं",
+      "source_indices": [
+        "224"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "225",
+      "text": "वे वास्तव में बत्तीस लक्षण नहीं हैं",
+      "source_indices": [
+        "225"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "226",
+      "text": "बुद्धावतंसक सूत्र में भी यही कहा गया है",
+      "source_indices": [
+        "226"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "227",
+      "text": "बुद्धों का धर्मकाय अचिन्त्य है न उसका वर्ण है न आकार न कोई छवि",
+      "source_indices": [
+        "227"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "228",
+      "text": "बुद्धों का धर्मकाय विचार की पहुँच से परे है",
+      "source_indices": [
+        "228"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "229",
+      "text": "उसका न आकार है न रंग न कोई छवि",
+      "source_indices": [
+        "229"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "230",
+      "text": "यही परम धर्मकाय है",
+      "source_indices": [
+        "230"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "231",
+      "text": "जब हम तथागत की बात करते हैं",
+      "source_indices": [
+        "231"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "232",
+      "text": "तो धर्मकाय सम्भोगकाय और निर्माणकाय तीनों की परिपूर्णता की बात करते हैं",
+      "source_indices": [
+        "232"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "233",
+      "text": "इन तीनों कायों की परिपूर्णता के लक्षणों को ही बत्तीस लक्षण कहना चाहिए",
+      "source_indices": [
+        "233"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "234",
+      "text": "लेकिन जब हम अंत तक इसकी जाँच करते हैं",
+      "source_indices": [
+        "234"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "235",
+      "text": "तो रूपकाय का वास्तविक स्वभाव धर्मकाय ही है",
+      "source_indices": [
+        "235"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "236",
+      "text": "धर्मकाय में कोई लक्षण या अनुव्यंजन नहीं है",
+      "source_indices": [
+        "236"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "237",
+      "text": "यही बुद्धावतंसक सूत्र में कही गई बात है",
+      "source_indices": [
+        "237"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "238",
+      "text": "मेरी आशा है कि आगे आप सूत्र समझाएँ या परीक्षा दें",
+      "source_indices": [
+        "238"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "239",
+      "text": "तो शास्त्रों से प्रमाण भी उद्धृत करें",
+      "source_indices": [
+        "239"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "240",
+      "text": "यह भी बहुत ज़रूरी है",
+      "source_indices": [
+        "240"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "241",
+      "text": "व्यवहार की दृष्टि से",
+      "source_indices": [
+        "241"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "242",
+      "text": "बुद्ध बत्तीस लक्षणों से सम्पन्न हैं",
+      "source_indices": [
+        "242"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "243",
+      "text": "अनेक बौद्ध सूत्रों में भी यही कहा गया है",
+      "source_indices": [
+        "243"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "244",
+      "text": "उदाहरण के लिए समन्तभद्र की चर्या और प्रणिधान के अध्याय में कहा है",
+      "source_indices": [
+        "244"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "245",
+      "text": "शीघ्र ही वह समन्तभद्र बोधिसत्व के समान होगा",
+      "source_indices": [
+        "245"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "246",
+      "text": "शीघ्र ही सुंदर और सूक्ष्म रूपकाय की सिद्धि पाएगा और महापुरुष के बत्तीस लक्षणों से युक्त होगा",
+      "source_indices": [
+        "246"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "247",
+      "text": "इसका अर्थ है कि बहुत कम समय में",
+      "source_indices": [
+        "247"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "248",
+      "text": "उसे अत्यंत सुंदर और सूक्ष्म देह प्राप्त होगी",
+      "source_indices": [
+        "248"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "249",
+      "text": "व्यवहार की दृष्टि से ये",
+      "source_indices": [
+        "249"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "250",
+      "text": "निर्माणकाय और सम्भोगकाय के लक्षण हैं",
+      "source_indices": [
+        "250"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "251",
+      "text": "इनमें महापुरुष के बत्तीस लक्षण पूर्ण हैं",
+      "source_indices": [
+        "251"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "252",
+      "text": "यहाँ महापुरुष से अभिप्राय स्वयं भगवान से है",
+      "source_indices": [
+        "252"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "253",
+      "text": "भगवान के ये लक्षण और अनुव्यंजन",
+      "source_indices": [
+        "253"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "254",
+      "text": "व्यवहार में विद्यमान हैं",
+      "source_indices": [
+        "254"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "255",
+      "text": "इसलिए बुद्ध ने भी अनेक बौद्ध सूत्रों में कहा है",
+      "source_indices": [
+        "255"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "256",
+      "text": "कि व्यवहार में",
+      "source_indices": [
+        "256"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "257",
+      "text": "बुद्ध इन लक्षणों से सम्पन्न हैं",
+      "source_indices": [
+        "257"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "258",
+      "text": "परमार्थ सत्य की दृष्टि से",
+      "source_indices": [
+        "258"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "259",
+      "text": "ये लक्षण उनमें बिल्कुल नहीं हैं",
+      "source_indices": [
+        "259"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "260",
+      "text": "परमार्थ सत्य की दृष्टि से वही धर्मकाय है जिसकी अभी बात हुई",
+      "source_indices": [
+        "260"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "261",
+      "text": "इसलिए धर्मकाय सम्भोगकाय और निर्माणकाय का अंतर स्पष्ट समझना चाहिए",
+      "source_indices": [
+        "261"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "262",
+      "text": "कुछ व्याख्या-ग्रंथों में धर्मकाय और सम्भोगकाय को अलग करके समझाया गया है",
+      "source_indices": [
+        "262"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "263",
+      "text": "लेकिन इस प्रसंग में दोनों को अलग करके नहीं समझा सकते",
+      "source_indices": [
+        "263"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "264",
+      "text": "यहाँ कहने का भाव यह है",
+      "source_indices": [
+        "264"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "265",
+      "text": "कि रूपकाय का वास्तविक स्वभाव धर्मकाय है",
+      "source_indices": [
+        "265"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "266",
+      "text": "क्योंकि जिसे धर्मकाय कहते हैं",
+      "source_indices": [
+        "266"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "267",
+      "text": "वह सर्वथा असीम और अपार काय है",
+      "source_indices": [
+        "267"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "268",
+      "text": "इस दृष्टि से ऐसा कहा जा सकता है",
+      "source_indices": [
+        "268"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "269",
+      "text": "यह इसका एक अर्थ है",
+      "source_indices": [
+        "269"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "270",
+      "text": "अब इसका एक और अर्थ है",
+      "source_indices": [
+        "270"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "271",
+      "text": "सुभूति यदि कोई कुलपुत्र या कुलपुत्री",
+      "source_indices": [
+        "271"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "272",
+      "text": "गंगा की रेत के कणों जितने शरीर और जीवन दान कर दे",
+      "source_indices": [
+        "272"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "273",
+      "text": "और कोई दूसरा इस सूत्र की",
+      "source_indices": [
+        "273"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "274",
+      "text": "चार पंक्तियों की एक गाथा भी ग्रहण करके धारण करे",
+      "source_indices": [
+        "274"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "275",
+      "text": "और उसे दूसरों को समझाए तो उसका पुण्य कहीं अधिक है",
+      "source_indices": [
+        "275"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "276",
+      "text": "शाक्यमुनि बुद्ध ने कहा सुभूति",
+      "source_indices": [
+        "276"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "277",
+      "text": "यदि कोई कुलपुत्र या कुलपुत्री",
+      "source_indices": [
+        "277"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "278",
+      "text": "गंगा की रेत के कणों जितने शरीर दान करे",
+      "source_indices": [
+        "278"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "279",
+      "text": "तो क्या इसका पुण्य बड़ा होगा?",
+      "source_indices": [
+        "279"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "280",
+      "text": "निस्संदेह इसका पुण्य बहुत बड़ा होगा",
+      "source_indices": [
+        "280"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "281",
+      "text": "पहले दो बार यह उल्लेख आया है",
+      "source_indices": [
+        "281"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "282",
+      "text": "कि कोई पूरे त्रिसाहस्र महासाहस्र लोकधातु को सप्त रत्नों से भरकर उन्हें दान कर दे",
+      "source_indices": [
+        "282"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "283",
+      "text": "यहाँ गंगा की रेत के कणों जितने शरीर दान करने की बात है",
+      "source_indices": [
+        "283"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "284",
+      "text": "प्रमाणशास्त्र की दृष्टि से",
+      "source_indices": [
+        "284"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "285",
+      "text": "इसे वैचारिक भेद कहते हैं",
+      "source_indices": [
+        "285"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "286",
+      "text": "हर उदाहरण में पुण्य के एक अलग पक्ष पर बल है",
+      "source_indices": [
+        "286"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "287",
+      "text": "यहाँ कहा है सुभूति यदि कोई कुलपुत्र या कुलपुत्री",
+      "source_indices": [
+        "287"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "288",
+      "text": "गंगा की रेत के कणों जितने शरीर और प्राण दान करे",
+      "source_indices": [
+        "288"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "289",
+      "text": "तो इसका पुण्य बहुत बड़ा है",
+      "source_indices": [
+        "289"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "290",
+      "text": "लेकिन धर्मदान का पुण्य इससे भी श्रेष्ठ है",
+      "source_indices": [
+        "290"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "291",
+      "text": "यदि कोई वज्रसूत्र का पाठ करे और उसे धारण करे",
+      "source_indices": [
+        "291"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "292",
+      "text": "वज्रसूत्र की चार पंक्तियों की एक गाथा ही क्यों न हो",
+      "source_indices": [
+        "292"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "293",
+      "text": "स्वयं उसे धारण करे और फिर दूसरों को समझाए",
+      "source_indices": [
+        "293"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "294",
+      "text": "तो उसका पुण्य पहले बताए गए दान के पुण्य से कहीं बढ़कर है",
+      "source_indices": [
+        "294"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "295",
+      "text": "इसका शाब्दिक अर्थ समझाना और समझना काफ़ी आसान है",
+      "source_indices": [
+        "295"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "296",
+      "text": "क्या हम अक्सर दान के तीन प्रकारों की चर्चा नहीं करते?",
+      "source_indices": [
+        "296"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "297",
+      "text": "पहले हम आमिषदान की चर्चा कर चुके हैं",
+      "source_indices": [
+        "297"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "298",
+      "text": "अब अपने ही शरीर का दान करने की बात है",
+      "source_indices": [
+        "298"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "299",
+      "text": "अपने शरीर का दान",
+      "source_indices": [
+        "299"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "300",
+      "text": "आमिषदान का अत्यंत महान रूप है",
+      "source_indices": [
+        "300"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "301",
+      "text": "इसलिए यदि कोई गंगा की रेत के कणों जितने शरीर दान करे",
+      "source_indices": [
+        "301"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "302",
+      "text": "तो इसका पुण्य अवश्य ही बहुत बड़ा होगा",
+      "source_indices": [
+        "302"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "303",
+      "text": "यहाँ अपने शरीर के दान से मिलने वाले पुण्य का उदाहरण देकर",
+      "source_indices": [
+        "303"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "304",
+      "text": "धर्मदान की श्रेष्ठता समझाई गई है",
+      "source_indices": [
+        "304"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "305",
+      "text": "यह इसका एक पक्ष है",
+      "source_indices": [
+        "305"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "306",
+      "text": "दूसरे पक्ष से देखें तो",
+      "source_indices": [
+        "306"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "307",
+      "text": "इस तुलना से",
+      "source_indices": [
+        "307"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "308",
+      "text": "वज्रसूत्र का पाठ करने और उसे धारण करने का पुण्य भी स्पष्ट होता है",
+      "source_indices": [
+        "308"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "309",
+      "text": "इसे इस तरह भी समझा जा सकता है",
+      "source_indices": [
+        "309"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "310",
+      "text": "इतिहास पर नज़र डालें तो",
+      "source_indices": [
+        "310"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "311",
+      "text": "महान दान के अनेक वृत्तांत मिलते हैं",
+      "source_indices": [
+        "311"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "312",
+      "text": "प्राचीन काल के राजा चन्द्रप्रभ इसका एक उदाहरण हैं",
+      "source_indices": [
+        "312"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "313",
+      "text": "राजा चन्द्रप्रभ की कथा बुद्धिमानों और मूर्खों के सूत्र में भी",
+      "source_indices": [
+        "313"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "314",
+      "text": "स्पष्ट रूप से दर्ज है",
+      "source_indices": [
+        "314"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "315",
+      "text": "उनकी कथा बहुत लंबी है",
+      "source_indices": [
+        "315"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "316",
+      "text": "पहले हमने कर्मशतक पढ़ते समय इसकी चर्चा की थी",
+      "source_indices": [
+        "316"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "317",
+      "text": "श्वेत पद्म शास्त्र में भी इसकी चर्चा की थी",
+      "source_indices": [
+        "317"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "318",
+      "text": "उस समय एक ब्राह्मण ने राजा चन्द्रप्रभ से कहा",
+      "source_indices": [
+        "318"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "319",
+      "text": "बाहरी वस्तुएँ चाहे जितनी भी दान की जाएँ उनका पुण्य इतना बड़ा नहीं होता",
+      "source_indices": [
+        "319"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "320",
+      "text": "यदि आप अपना शरीर दान कर दें",
+      "source_indices": [
+        "320"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "321",
+      "text": "तो उसका पुण्य अत्यंत महान और पूर्ण होगा",
+      "source_indices": [
+        "321"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "322",
+      "text": "आपको अपना शरीर मुझे दान देना चाहिए",
+      "source_indices": [
+        "322"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "323",
+      "text": "बाद में राजा चन्द्रप्रभ ने मृगदाव में एक पेड़ के नीचे",
+      "source_indices": [
+        "323"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "324",
+      "text": "उस ब्राह्मण को अपना शरीर दान कर दिया",
+      "source_indices": [
+        "324"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "325",
+      "text": "तब उन्होंने कहा इसी पेड़ के नीचे",
+      "source_indices": [
+        "325"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "326",
+      "text": "मैं नौ सौ निन्यानवे बार अपना शरीर दान कर चुका हूँ",
+      "source_indices": [
+        "326"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "327",
+      "text": "इस दान को मिलाकर यह हज़ारवीं बार है",
+      "source_indices": [
+        "327"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "328",
+      "text": "इस प्रकार लंबे काल तक",
+      "source_indices": [
+        "328"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "329",
+      "text": "सच्चे बोधिसत्व ऐसा संकल्प लेकर दान करते हैं",
+      "source_indices": [
+        "329"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "330",
+      "text": "अपने शरीर का दान करने में सचमुच बहुत पुण्य है",
+      "source_indices": [
+        "330"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "331",
+      "text": "यह भी शाक्यमुनि बुद्ध के बुद्धत्व से पूर्व की साधना का एक प्रसंग है",
+      "source_indices": [
+        "331",
+        "332"
+      ],
+      "alignment_note": "把“一次经历”的中心词前置到第331条，第332条用关系从句承接“圆满布施波罗蜜多”。"
+    },
+    {
+      "index": "332",
+      "text": "जिसमें उन्होंने दानपारमिता परिपूर्ण की",
+      "source_indices": [
+        "331",
+        "332"
+      ],
+      "alignment_note": "把“一次经历”的中心词前置到第331条，第332条用关系从句承接“圆满布施波罗蜜多”。"
+    },
+    {
+      "index": "333",
+      "text": "फिर भी गंगा की रेत के कणों जितने शरीर दान करने पर",
+      "source_indices": [
+        "333"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "334",
+      "text": "एक दृष्टि से दान का पुण्य अत्यंत महान है",
+      "source_indices": [
+        "334"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "335",
+      "text": "लेकिन वास्तव में देखें तो",
+      "source_indices": [
+        "335"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "336",
+      "text": "वज्रसूत्र को धारण करने और उसका पाठ करने के पुण्य की तुलना में",
+      "source_indices": [
+        "336"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "337",
+      "text": "वह इतना बड़ा भी नहीं है",
+      "source_indices": [
+        "337"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "338",
+      "text": "इसकी चार पंक्तियों की एक गाथा को धारण कर पढ़ने का पुण्य भी",
+      "source_indices": [
+        "338",
+        "339"
+      ],
+      "alignment_note": "把比较主语“受持功德”放在第338条；第339条完整表达与身体布施的比较。"
+    },
+    {
+      "index": "339",
+      "text": "इस दान के पुण्य से बड़ा है",
+      "source_indices": [
+        "338",
+        "339"
+      ],
+      "alignment_note": "把比较主语“受持功德”放在第338条；第339条完整表达与身体布施的比较。"
+    },
+    {
+      "index": "340",
+      "text": "इसकी एक और व्याख्या है",
+      "source_indices": [
+        "340"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "341",
+      "text": "तिब्बती क्षेत्र के महान आचार्य च्योंगनी श्याची ने कहा",
+      "source_indices": [
+        "341"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "342",
+      "text": "कि चार पंक्तियों की एक गाथा को धारण करने की बात",
+      "source_indices": [
+        "342"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "343",
+      "text": "उसका परम अर्थ जान लेने के संदर्भ में समझनी चाहिए",
+      "source_indices": [
+        "343"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "344",
+      "text": "इसका अर्थ यह नहीं कि बेमन से यूँ ही थोड़ा पढ़ लिया",
+      "source_indices": [
+        "344"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "345",
+      "text": "ऐसे पाठ का पुण्य बहुत बड़ा नहीं होता",
+      "source_indices": [
+        "345"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "346",
+      "text": "यहाँ स्वयं धारण करने और दूसरों को समझाने से अभिप्राय है",
+      "source_indices": [
+        "346"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "347",
+      "text": "कि पहले वज्रसूत्र का अत्यंत गहन अर्थ पूरी तरह समझें",
+      "source_indices": [
+        "347"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "348",
+      "text": "और फिर उसे दूसरों को समझाएँ",
+      "source_indices": [
+        "348"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "349",
+      "text": "तभी इतना बड़ा पुण्य होता है",
+      "source_indices": [
+        "349"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "350",
+      "text": "यह व्याख्या बहुत अच्छी है",
+      "source_indices": [
+        "350"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "351",
+      "text": "जहाँ तक सूत्र को धारण करने की बात है",
+      "source_indices": [
+        "351"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "352",
+      "text": "तो एक है केवल बाहरी रूप से धारण करना और दूसरा सचमुच धारण करना",
+      "source_indices": [
+        "352"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "353",
+      "text": "धारण करने के ये दो ढंग हैं",
+      "source_indices": [
+        "353"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "354",
+      "text": "आप सब जानते हैं",
+      "source_indices": [
+        "354"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "355",
+      "text": "कि केवल बाहरी रूप से धारण करना क्या है",
+      "source_indices": [
+        "355"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "356",
+      "text": "रोज़ वज्रसूत्र हाथ में ले लिया",
+      "source_indices": [
+        "356"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "357",
+      "text": "और बस मुँह से पढ़ दिया सभी संस्कृत धर्म स्वप्न माया बुलबुले और छाया जैसे हैं",
+      "source_indices": [
+        "357"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "358",
+      "text": "इस तरह पाठ करना",
+      "source_indices": [
+        "358"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "359",
+      "text": "केवल बाहरी रूप से सूत्र को धारण करना है",
+      "source_indices": [
+        "359"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "360",
+      "text": "इसकी तुलना दूसरों के हज़ारों लाखों बार किए गए देहदान से करें",
+      "source_indices": [
+        "360"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "361",
+      "text": "और कहें कि ऐसे पाठ का पुण्य अधिक है",
+      "source_indices": [
+        "361"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "362",
+      "text": "तो यह संभव नहीं है",
+      "source_indices": [
+        "362"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "363",
+      "text": "सच्चा पाठ करने का अर्थ है",
+      "source_indices": [
+        "363"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "364",
+      "text": "कि पहले सूत्र का आशय पूरी तरह समझें",
+      "source_indices": [
+        "364"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "365",
+      "text": "फिर उसके मर्म को उसके गहरे अर्थ को",
+      "source_indices": [
+        "365"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "366",
+      "text": "दूसरों तक पहुँचाएँ और समझाएँ",
+      "source_indices": [
+        "366"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "367",
+      "text": "इसका पुण्य सचमुच अपने शरीर का दान करने के पुण्य से अधिक है",
+      "source_indices": [
+        "367"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "368",
+      "text": "आम बोलचाल में कहें तो",
+      "source_indices": [
+        "368"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "369",
+      "text": "तब जाकर अपेक्षा पूरी होती है",
+      "source_indices": [
+        "369"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "370",
+      "text": "वरना केवल बाहरी रूप से धारण करना इसमें नहीं गिना जाता",
+      "source_indices": [
+        "370"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "371",
+      "text": "च्योंगनी श्याची रिनपोछे ने ऐसा कहा है",
+      "source_indices": [
+        "371"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "372",
+      "text": "मुझे उनकी यह व्याख्या बहुत अच्छी लगती है",
+      "source_indices": [
+        "372"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "373",
+      "text": "छठे चान कुलगुरु ने भी यही व्याख्या दी थी",
+      "source_indices": [
+        "373"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "374",
+      "text": "उन्होंने कहा कि यदि एकाग्रचित्त होकर वज्रसूत्र का पाठ करें",
+      "source_indices": [
+        "374"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "375",
+      "text": "और वज्रसूत्र का अर्थ सचमुच समझें",
+      "source_indices": [
+        "375"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "376",
+      "text": "तो व्यक्ति और धर्मों दोनों में आत्मा मानने का आग्रह अर्थात आत्मग्राह मिट सकता है",
+      "source_indices": [
+        "376"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "377",
+      "text": "सारी मिथ्या कल्पनाएँ मिटाकर वचन सुनते ही बुद्धत्व पा सकते हैं",
+      "source_indices": [
+        "377"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "378",
+      "text": "इसलिए हमें समझना चाहिए",
+      "source_indices": [
+        "378"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "379",
+      "text": "कि अपने शरीर का त्याग करने की तुलना में",
+      "source_indices": [
+        "379"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "380",
+      "text": "वज्रसूत्र का पाठ करने का पुण्य अधिक है",
+      "source_indices": [
+        "380"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "381",
+      "text": "यह च्योंगनी श्याची की बात से मेल खाता है",
+      "source_indices": [
+        "381"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "382",
+      "text": "दोनों का आशय एक ही जान पड़ता है",
+      "source_indices": [
+        "382"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "383",
+      "text": "यदि हम इसकी ऐसी व्याख्या न करें",
+      "source_indices": [
+        "383"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "384",
+      "text": "तो मुझे डर है कि बहुत से लोग सोचेंगे",
+      "source_indices": [
+        "384"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "385",
+      "text": "कि बस ऊपर ऊपर से थोड़ा वज्रसूत्र पढ़ लेने पर",
+      "source_indices": [
+        "385"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "386",
+      "text": "उन्हें किसी और के बड़े चढ़ावे से भी अधिक पुण्य मिलता है",
+      "source_indices": [
+        "386"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "387",
+      "text": "ऐसे कथन का आशय समझना पड़ता है वह नेयार्थ है",
+      "source_indices": [
+        "387"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "388",
+      "text": "लेकिन भगवान ने यह बात क्यों कही?",
+      "source_indices": [
+        "388"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "389",
+      "text": "क्योंकि इस तरह कहने से",
+      "source_indices": [
+        "389"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "390",
+      "text": "बहुत से प्राणी वज्रसूत्र की ओर प्रवृत्त होंगे",
+      "source_indices": [
+        "390"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "391",
+      "text": "इसी उद्देश्य से उन्होंने ऐसा कहा",
+      "source_indices": [
+        "391"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "392",
+      "text": "यहाँ सूत्र को धारण करने की बात है",
+      "source_indices": [
+        "392"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "393",
+      "text": "तिब्बती पाठ में",
+      "source_indices": [
+        "393"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "394",
+      "text": "यहाँ चार बातें हैं धारण करना मर्म समझना प्रतिलिपि बनाना और योनिशो मनसिकार",
+      "source_indices": [
+        "394"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "395",
+      "text": "लेकिन हम रोज़ ही योनिशो मनसिकार किए बिना दिन बिता देते हैं",
+      "source_indices": [
+        "395"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "396",
+      "text": "आज वज्रसूत्र का पाठ करने वाले बहुत हैं",
+      "source_indices": [
+        "396"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "397",
+      "text": "उनमें प्रव्रजित भी हैं और उपासक उपासिकाएँ भी",
+      "source_indices": [
+        "397"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "398",
+      "text": "लेकिन योनिशो मनसिकार करने वाले सचमुच बहुत कम हैं",
+      "source_indices": [
+        "398"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "399",
+      "text": "यदि वज्रसूत्र का अर्थ ही न समझें",
+      "source_indices": [
+        "399"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "400",
+      "text": "तो आप योनिशो मनसिकार कैसे करेंगे?",
+      "source_indices": [
+        "400"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "401",
+      "text": "वज्रसूत्र के पाठ का पुण्य सचमुच बहुत बड़ा है",
+      "source_indices": [
+        "401"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "402",
+      "text": "पर सबसे ज़रूरी है कि हम उसके मूल आशय को समझें",
+      "source_indices": [
+        "402"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "403",
+      "text": "फिर योनिशो मनसिकार करें यह बहुत महत्त्वपूर्ण है",
+      "source_indices": [
+        "403"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "404",
+      "text": "वरना यदि आप ऊपर ऊपर से थोड़ा वज्रसूत्र पढ़ लें",
+      "source_indices": [
+        "404"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "405",
+      "text": "और उसका वास्तविक मर्म न समझें",
+      "source_indices": [
+        "405"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "406",
+      "text": "तो ऐसा पुण्य मिलना निश्चित नहीं है",
+      "source_indices": [
+        "406"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "407",
+      "text": "इसलिए हमें आगम और युक्ति के सहारे उसके मूल आशय को समझना चाहिए",
+      "source_indices": [
+        "407"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "408",
+      "text": "अच्छा आज इतना ही",
+      "source_indices": [
+        "408"
+      ],
+      "alignment_note": ""
+    }
+  ],
+  "issues": [],
+  "term_usage": [
+    {
+      "source": "法",
+      "cue": "13",
+      "actual_target": "धर्म",
+      "basis": "“有为法”是由条件形成的法；与一般操作方法有别。"
+    },
+    {
+      "source": "转生",
+      "cue": "57",
+      "actual_target": "पुनर्जन्म",
+      "basis": "佛教受生语境，与旁生道连读。"
+    },
+    {
+      "source": "业力",
+      "cue": "62",
+      "actual_target": "कर्म का बल",
+      "basis": "主表 कर्म 依原句补足“力”，所指为众生业力。"
+    },
+    {
+      "source": "众生",
+      "cue": "62",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 的复数斜格。"
+    },
+    {
+      "source": "汉地",
+      "cue": "81",
+      "actual_target": "चीन के हान क्षेत्र",
+      "basis": "全课首次出现，主表首次长式按后置词的格变形。"
+    },
+    {
+      "source": "清净",
+      "cue": "92",
+      "actual_target": "विशुद्ध",
+      "basis": "清净佛土的限定语。"
+    },
+    {
+      "source": "功德",
+      "cue": "2",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。"
+    },
+    {
+      "source": "功德",
+      "cue": "56",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。"
+    },
+    {
+      "source": "功德",
+      "cue": "60",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。"
+    },
+    {
+      "source": "功德",
+      "cue": "68",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。"
+    },
+    {
+      "source": "功德",
+      "cue": "100",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "2",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛教",
+      "cue": "6",
+      "actual_target": "बौद्ध धर्म",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "寺院",
+      "cue": "9",
+      "actual_target": "विहार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "10",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "禅师",
+      "cue": "10",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "禅师",
+      "cue": "12",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "17",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "18",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "信心",
+      "cue": "18",
+      "actual_target": "श्रद्धा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "21",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "23",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "37",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "56",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "旁生",
+      "cue": "57",
+      "actual_target": "तिर्यक",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "60",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "68",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "69",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "圆寂",
+      "cue": "70",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "圆寂",
+      "cue": "71",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "刹土",
+      "cue": "80",
+      "actual_target": "बुद्धक्षेत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "圆寂",
+      "cue": "84",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "等持",
+      "cue": "92",
+      "actual_target": "समाधि",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "刹土",
+      "cue": "92",
+      "actual_target": "बुद्धक्षेत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "98",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "禅师",
+      "cue": "98",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "100",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "世尊",
+      "cue": "104",
+      "actual_target": "भगवन्",
+      "basis": "भगवान 用于对佛直接呼告，变为呼格。"
+    },
+    {
+      "source": "世尊",
+      "cue": "114",
+      "actual_target": "भगवन्",
+      "basis": "भगवान 用于对佛直接呼告，变为呼格。"
+    },
+    {
+      "source": "世尊",
+      "cue": "184",
+      "actual_target": "भगवन्",
+      "basis": "भगवान 用于对佛直接呼告，变为呼格。"
+    },
+    {
+      "source": "胜义",
+      "cue": "119",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "与名言层面的观察区别。"
+    },
+    {
+      "source": "胜义",
+      "cue": "122",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "与名言层面的观察区别。"
+    },
+    {
+      "source": "胜义",
+      "cue": "199",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "与名言层面的观察区别。"
+    },
+    {
+      "source": "名言",
+      "cue": "126",
+      "actual_target": "व्यवहार",
+      "basis": "名言或世俗认知层面。"
+    },
+    {
+      "source": "名言",
+      "cue": "151",
+      "actual_target": "व्यवहार",
+      "basis": "名言或世俗认知层面。"
+    },
+    {
+      "source": "众生",
+      "cue": "135",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。"
+    },
+    {
+      "source": "众生",
+      "cue": "136",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。"
+    },
+    {
+      "source": "众生",
+      "cue": "137",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。"
+    },
+    {
+      "source": "众生",
+      "cue": "186",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。"
+    },
+    {
+      "source": "习气",
+      "cue": "136",
+      "actual_target": "वासनाएँ",
+      "basis": "वासना 的复数主格。"
+    },
+    {
+      "source": "五蕴",
+      "cue": "135",
+      "actual_target": "पंच स्कंधों",
+      "basis": "格变化配合后置词。"
+    },
+    {
+      "source": "执著",
+      "cue": "135",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。"
+    },
+    {
+      "source": "执著",
+      "cue": "144",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。"
+    },
+    {
+      "source": "执著",
+      "cue": "170",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。"
+    },
+    {
+      "source": "执著",
+      "cue": "171",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "cue": "148",
+      "actual_target": "गुण",
+      "basis": "如来具足的德能；主表义项及第15课校对记录 B10。"
+    },
+    {
+      "source": "清净",
+      "cue": "142",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。"
+    },
+    {
+      "source": "清净",
+      "cue": "152",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。"
+    },
+    {
+      "source": "清净",
+      "cue": "156",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。"
+    },
+    {
+      "source": "清净",
+      "cue": "173",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。"
+    },
+    {
+      "source": "劫",
+      "cue": "161",
+      "actual_target": "कल्पों",
+      "basis": "कल्प 的复数斜格。"
+    },
+    {
+      "source": "福德",
+      "cue": "162",
+      "actual_target": "पुण्य",
+      "basis": "与供师布施所得福德连读。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "101",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "102",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "103",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "105",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "106",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "110",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "110",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "112",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "113",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "115",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "117",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "123",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "124",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "125",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "凡夫人",
+      "cue": "128",
+      "actual_target": "साधारण व्यक्ति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "128",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "声闻",
+      "cue": "128",
+      "actual_target": "श्रावक",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "缘觉",
+      "cue": "128",
+      "actual_target": "प्रत्येकबुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "130",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "世尊",
+      "cue": "134",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "对境",
+      "cue": "138",
+      "actual_target": "आलम्बन",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "凡夫人",
+      "cue": "139",
+      "actual_target": "साधारण व्यक्ति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "五蕴",
+      "cue": "140",
+      "actual_target": "पंच स्कंध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "菩萨",
+      "cue": "141",
+      "actual_target": "बोधिसत्व",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "143",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "轮回",
+      "cue": "145",
+      "actual_target": "संसार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "146",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "153",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "本师",
+      "cue": "153",
+      "actual_target": "शास्ता",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "155",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "名言量",
+      "cue": "157",
+      "actual_target": "व्यावहारिक प्रमाण",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛陀",
+      "cue": "158",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛陀",
+      "cue": "160",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛陀",
+      "cue": "161",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "161",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "上师",
+      "cue": "162",
+      "actual_target": "गुरु",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "因缘",
+      "cue": "162",
+      "actual_target": "कारण और प्रत्यय",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "了义",
+      "cue": "167",
+      "actual_target": "नीतार्थ",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛陀",
+      "cue": "171",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "胜义量",
+      "cue": "172",
+      "actual_target": "परमार्थ प्रमाण",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "名言量",
+      "cue": "173",
+      "actual_target": "व्यावहारिक प्रमाण",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "174",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "174",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "176",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "178",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "179",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛陀",
+      "cue": "180",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛陀",
+      "cue": "182",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "183",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "根基",
+      "cue": "185",
+      "actual_target": "आध्यात्मिक क्षमता",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "185",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《大智度论》",
+      "cue": "189",
+      "actual_target": "महाप्रज्ञापारमिता शास्त्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《现观庄严论》",
+      "cue": "189",
+      "actual_target": "अभिसमयालंकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "麦彭仁波切",
+      "cue": "190",
+      "actual_target": "मिफम रिनपोछे",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《入中论》",
+      "cue": "193",
+      "actual_target": "मध्यमकावतार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《宝鬘论》",
+      "cue": "193",
+      "actual_target": "रत्नावली",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "麦彭仁波切",
+      "cue": "195",
+      "actual_target": "मिफम रिनपोछे",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "论典",
+      "cue": "197",
+      "actual_target": "शास्त्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "198",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "世尊",
+      "cue": "198",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "200",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "cue": "205",
+      "actual_target": "गुण",
+      "basis": "色身具足的德能。"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "cue": "210",
+      "actual_target": "गुणों",
+      "basis": "三十二相具足之德，गुण 的复数斜格。"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "cue": "211",
+      "actual_target": "गुण",
+      "basis": "三十二相具足之德。"
+    },
+    {
+      "source": "显现",
+      "cue": "205",
+      "actual_target": "प्रकटन",
+      "basis": "所见的现象。"
+    },
+    {
+      "source": "显现",
+      "cue": "222",
+      "actual_target": "प्रकटन",
+      "basis": "所见的现象。"
+    },
+    {
+      "source": "众生",
+      "cue": "205",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 的复数斜格。"
+    },
+    {
+      "source": "众生",
+      "cue": "221",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 的复数斜格。"
+    },
+    {
+      "source": "清净",
+      "cue": "221",
+      "actual_target": "विशुद्ध",
+      "basis": "限定菩萨的心相续。"
+    },
+    {
+      "source": "相续",
+      "cue": "221",
+      "actual_target": "चित्त-संतान",
+      "basis": "心相续语境，संतान 依主表复合词 चित्त-संतान 消歧。"
+    },
+    {
+      "source": "菩萨",
+      "cue": "221",
+      "actual_target": "बोधिसत्वों",
+      "basis": "用复数斜格。"
+    },
+    {
+      "source": "佛经",
+      "cue": "219",
+      "actual_target": "बौद्ध सूत्रों",
+      "basis": "复数斜格。"
+    },
+    {
+      "source": "佛经",
+      "cue": "223",
+      "actual_target": "बौद्ध सूत्रों",
+      "basis": "复数斜格。"
+    },
+    {
+      "source": "佛经",
+      "cue": "243",
+      "actual_target": "बौद्ध सूत्रों",
+      "basis": "复数斜格。"
+    },
+    {
+      "source": "佛经",
+      "cue": "255",
+      "actual_target": "बौद्ध सूत्रों",
+      "basis": "复数斜格。"
+    },
+    {
+      "source": "名言",
+      "cue": "241",
+      "actual_target": "व्यवहार",
+      "basis": "与胜义观察分层。"
+    },
+    {
+      "source": "名言",
+      "cue": "249",
+      "actual_target": "व्यवहार",
+      "basis": "与胜义观察分层。"
+    },
+    {
+      "source": "名言",
+      "cue": "254",
+      "actual_target": "व्यवहार",
+      "basis": "与胜义观察分层。"
+    },
+    {
+      "source": "名言",
+      "cue": "256",
+      "actual_target": "व्यवहार",
+      "basis": "与胜义观察分层。"
+    },
+    {
+      "source": "胜义",
+      "cue": "258",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "限定观察层次。"
+    },
+    {
+      "source": "胜义",
+      "cue": "260",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "限定观察层次。"
+    },
+    {
+      "source": "成就",
+      "cue": "246",
+      "actual_target": "सिद्धि",
+      "basis": "“速得成就”与色身连用。"
+    },
+    {
+      "source": "讲义",
+      "cue": "262",
+      "actual_target": "व्याख्या-ग्रंथों",
+      "basis": "主表用法转复数斜格。"
+    },
+    {
+      "source": "如来",
+      "cue": "203",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "化身",
+      "cue": "207",
+      "actual_target": "निर्माणकाय",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "209",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "化身",
+      "cue": "209",
+      "actual_target": "निर्माणकाय",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "212",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "217",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "218",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "了义",
+      "cue": "223",
+      "actual_target": "नीतार्थ",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《华严经》",
+      "cue": "226",
+      "actual_target": "बुद्धावतंसक सूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如来",
+      "cue": "231",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《华严经》",
+      "cue": "237",
+      "actual_target": "बुद्धावतंसक सूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛陀",
+      "cue": "242",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "菩萨",
+      "cue": "245",
+      "actual_target": "बोधिसत्व",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "化身",
+      "cue": "250",
+      "actual_target": "निर्माणकाय",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "世尊",
+      "cue": "252",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "世尊",
+      "cue": "253",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛陀",
+      "cue": "255",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛陀",
+      "cue": "257",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "功德",
+      "cue": "279",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "280",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "286",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "289",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "290",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "294",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "302",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "303",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "308",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "319",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "321",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "330",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "334",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "336",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "339",
+      "actual_target": "पुण्य",
+      "basis": "本段讨论布施或持经获得的福德。"
+    },
+    {
+      "source": "菩萨",
+      "cue": "329",
+      "actual_target": "बोधिसत्व",
+      "basis": "与复数动词搭配。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "271",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "272",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "恒河",
+      "cue": "272",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "276",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "276",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "278",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "恒河",
+      "cue": "278",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "282",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "三千大千世界",
+      "cue": "282",
+      "actual_target": "त्रिसाहस्र महासाहस्र लोकधातु",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "283",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "恒河",
+      "cue": "283",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "因明",
+      "cue": "284",
+      "actual_target": "प्रमाणशास्त्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "须菩提",
+      "cue": "287",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "288",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "恒河",
+      "cue": "288",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "法布施",
+      "cue": "290",
+      "actual_target": "धर्मदान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "291",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "292",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "296",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "财布施",
+      "cue": "297",
+      "actual_target": "आमिषदान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "298",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "299",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "财布施",
+      "cue": "300",
+      "actual_target": "आमिषदान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "301",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "恒河",
+      "cue": "301",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "303",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "法布施",
+      "cue": "304",
+      "actual_target": "धर्मदान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "308",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "311",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《白莲花论》",
+      "cue": "317",
+      "actual_target": "श्वेत पद्म शास्त्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "319",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "320",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "322",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "324",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "326",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "327",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "329",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "330",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "331",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "333",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "恒河",
+      "cue": "333",
+      "actual_target": "गंगा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "334",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "336",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "功德",
+      "cue": "345",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "349",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "361",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "367",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "380",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "386",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "401",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。"
+    },
+    {
+      "source": "功德",
+      "cue": "406",
+      "actual_target": "पुण्य",
+      "basis": "修持、供养或读诵所得福德。"
+    },
+    {
+      "source": "法",
+      "cue": "357",
+      "actual_target": "धर्म",
+      "basis": "重引第13条有为法。"
+    },
+    {
+      "source": "我执",
+      "cue": "376",
+      "actual_target": "आत्मग्राह",
+      "basis": "同一术语分指对人、对法的我执。"
+    },
+    {
+      "source": "供养",
+      "cue": "386",
+      "actual_target": "चढ़ावे",
+      "basis": "चढ़ावा 的斜格，施供所得福德。"
+    },
+    {
+      "source": "众生",
+      "cue": "390",
+      "actual_target": "प्राणी",
+      "basis": "众生为复数主语。"
+    },
+    {
+      "source": "居士",
+      "cue": "397",
+      "actual_target": "उपासक उपासिकाएँ",
+      "basis": "原文概称在家修行人，分别用 主表男女形式并按性数变化。"
+    },
+    {
+      "source": "藏地",
+      "cue": "341",
+      "actual_target": "तिब्बती क्षेत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "347",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "356",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "360",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "布施",
+      "cue": "367",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "374",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "375",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "380",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "385",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "不了义",
+      "cue": "387",
+      "actual_target": "नेयार्थ",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "世尊",
+      "cue": "388",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "390",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "藏文",
+      "cue": "393",
+      "actual_target": "तिब्बती",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如理作意",
+      "cue": "394",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如理作意",
+      "cue": "395",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "396",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "出家人",
+      "cue": "397",
+      "actual_target": "प्रव्रजित",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如理作意",
+      "cue": "398",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "399",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如理作意",
+      "cue": "400",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "401",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "如理作意",
+      "cue": "403",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "404",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "名言量",
+      "cue": "149",
+      "actual_target": "व्यावहारिक प्रमाण",
+      "basis": "“名言清净量”按名言量与清净所见释。"
+    },
+    {
+      "source": "七宝",
+      "cue": "282",
+      "actual_target": "सप्त रत्नों",
+      "basis": "सप्त रत्न 取复数斜格。"
+    },
+    {
+      "source": "六祖惠能",
+      "cue": "373",
+      "actual_target": "छठे चान कुलगुरु",
+      "basis": "原文仅称六祖，依主表及第14、15课校对版使用称号的部分。"
+    }
+  ]
+}

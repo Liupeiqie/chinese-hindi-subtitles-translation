@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-13T23:57:42+08:00",
+  "source_sha256": "f8fcc63c7e5573073e10256d53270b3f5470e4ac55de1406576548ceb845d2c6",
+  "glossary_sha256": "ef12b1b7b430fd85c2576b3e1fd3ad2509f2a48268204c1c9169b406e96b36ac",
+  "candidate_sha256": "9482070731b1f98c1bc8930f0dafe67d5829ec869ad9e5b4cf572e814435679c",
+  "context_sha256": "d63115ca92244c5060cbcc8b91bd0a1d10ec5945ec7893f67b39fc28f98576ac",
+  "reviewer": "",
+  "reviewed_at": "",
+  "checks": {
+    "meaning": false,
+    "terminology": false,
+    "reference_consistency": false,
+    "hindi_language": false,
+    "numbers_and_names": false,
+    "readability": false,
+    "source_integrity": false
+  },
+  "issues": [
+    {
+      "cue": "5",
+      "type": "称谓音写",
+      "source": "有一个人叫朱进士",
+      "draft_translation": "वहाँ जिनशी की उपाधि वाले झू नामक एक व्यक्ति थे",
+      "description": "“进士”为科举称号。初出用 झू 与 जिनशी की उपाधि，后文简称 झू；请核定面向印地语观众的姓名及称谓写法。",
+      "evidence": "REF-JG16-001 C，《金刚经感应传》〈朱进士〉。",
+      "status": "open"
+    },
+    {
+      "cue": "149",
+      "type": "二谛与量论",
+      "source": "当然在名言清净量面前",
+      "draft_translation": "निस्संदेह शुद्ध दर्शन के व्यावहारिक प्रमाण की दृष्टि से",
+      "description": "“名言清净量”暂释作能见清净显现的世俗有效认知。请连读第157、172–173条，核定两处自然且相互对应的表述。",
+      "evidence": "REF-JG16-001 A，讲记第119–125行；主表名言量、胜义量。",
+      "status": "open"
+    },
+    {
+      "cue": "214",
+      "type": "引文措辞",
+      "source": "得色身者并非善逝 得法身者乃为善逝",
+      "draft_translation": "जिसे रूपकाय प्राप्त है वह सुगत नहीं जिसे धर्मकाय प्राप्त है वही सुगत है",
+      "description": "“得色身者／得法身者”暂随口授保留两次 प्राप्त；《小品般若》能核到相同义旨，校对可复核印地语引句。",
+      "evidence": "REF-JG16-001 J，鸠摩罗什译《小品般若波罗蜜经》卷十〈昙无竭品〉，584b10–11。",
+      "status": "open"
+    },
+    {
+      "cue": "262",
+      "type": "讲记与口授异文",
+      "source": "有些讲义把法身和报身分开讲了",
+      "draft_translation": "कुछ व्याख्या-ग्रंथों में धर्मकाय और सम्भोगकाय को अलग करके समझाया गया है",
+      "description": "字幕说“法身和报身”，讲记同段写“法身与色身”。本条照字幕译为 धर्मकाय 和 सम्भोगकाय。可结合原声核实这一处。",
+      "evidence": "REF-JG16-001 A，《金刚经讲解》第十三品第127行；并见本课第261–265条。",
+      "status": "resolved",
+      "resolution": "已在本地对原片 00:09:28,760–00:09:31,160 所在片段做语音辨读。无术语提示的转写为“发声和报声”，带三身术语提示的转写为“法身和报身”；与原字幕同音、同序。保留 धर्मकाय 与 सम्भोगकाय。讲记本段的“色身”另在翻译报告注明。"
+    },
+    {
+      "cue": "285",
+      "type": "因明术语",
+      "source": "这叫做反体不同",
+      "draft_translation": "इसे वैचारिक भेद कहते हैं",
+      "description": "“反体不同”暂用可读的释义，指在概念上区分考察的方面。请校对结合第282–286条核定印地语术语。",
+      "evidence": "REF-JG16-001 H，《量理宝藏论释》第三品第19–23行；本课第286条紧接着说功德各有侧重。",
+      "status": "open"
+    }
+  ],
+  "notes": ""
+}

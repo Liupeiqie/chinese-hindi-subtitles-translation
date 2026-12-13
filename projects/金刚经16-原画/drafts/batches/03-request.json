@@ -1,0 +1,8260 @@
+{
+  "schema_version": 1,
+  "project": "E:\\视频翻译\\印地语\\翻译仓库\\projects\\金刚经16-原画",
+  "fingerprints": {
+    "source_sha256": "f8fcc63c7e5573073e10256d53270b3f5470e4ac55de1406576548ceb845d2c6",
+    "glossary_sha256": "ef12b1b7b430fd85c2576b3e1fd3ad2509f2a48268204c1c9169b406e96b36ac",
+    "candidate_sha256": "7d60d80cea11776fdd6868192af22a6ded8567b282ddb97f0f1b489288c77957",
+    "context_sha256": "160b3ff3063b178192cb1daa8acb716c8f2e885e0b428fe0f4f6600fdaad5a5e"
+  },
+  "start_position": 201,
+  "count": 69,
+  "instructions": "读取 prompts/translate.md 和 prompts/batch-translate.md；只返回译文及结构化记录，不复制时间码和中文；跨批语义移动须扩大本批范围",
+  "previous_context": [
+    {
+      "index": "196",
+      "timing": "00:07:02,840 --> 00:07:05,320",
+      "chinese": "对十八不共法讲得比较清楚",
+      "current_translation": "अठारह आवेणिक धर्मों की व्याख्या काफ़ी स्पष्ट है",
+      "translation_status": "working-draft-not-necessarily-reviewed"
+    },
+    {
+      "index": "197",
+      "timing": "00:07:05,320 --> 00:07:08,200",
+      "chinese": "只是每个论典强调的内容有些不同",
+      "current_translation": "बस हर शास्त्र कुछ अलग बात पर बल देता है",
+      "translation_status": "working-draft-not-necessarily-reviewed"
+    },
+    {
+      "index": "198",
+      "timing": "00:07:08,200 --> 00:07:10,480",
+      "chinese": "当时须菩提告诉世尊说",
+      "current_translation": "उस समय सुभूति ने भगवान से कहा",
+      "translation_status": "working-draft-not-necessarily-reviewed"
+    },
+    {
+      "index": "199",
+      "timing": "00:07:10,480 --> 00:07:12,160",
+      "chinese": "从胜义的角度来说",
+      "current_translation": "कि परमार्थ सत्य की दृष्टि से",
+      "translation_status": "working-draft-not-necessarily-reviewed"
+    },
+    {
+      "index": "200",
+      "timing": "00:07:12,160 --> 00:07:15,800",
+      "chinese": "用三十二相不能真正地见到如来的本相",
+      "current_translation": "बत्तीस लक्षणों से तथागत का वास्तविक स्वरूप सचमुच नहीं देखा जा सकता",
+      "translation_status": "working-draft-not-necessarily-reviewed"
+    }
+  ],
+  "cues": [
+    {
+      "index": "201",
+      "timing": "00:07:15,800 --> 00:07:17,920",
+      "chinese": "就像下面经文当中已经讲了",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "202",
+      "timing": "00:07:17,920 --> 00:07:20,240",
+      "chinese": "若以色见我 以音声求我",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "203",
+      "timing": "00:07:20,240 --> 00:07:22,320",
+      "chinese": "是人行邪道 不能见如来",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "204",
+      "timing": "00:07:22,320 --> 00:07:23,520",
+      "chinese": "为什么这样说呢",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "205",
+      "timing": "00:07:23,520 --> 00:07:27,040",
+      "chinese": "因为这些是在众生面前显现的色身功德",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "206",
+      "timing": "00:07:27,040 --> 00:07:27,920",
+      "chinese": "大家都知道",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "207",
+      "timing": "00:07:27,920 --> 00:07:30,640",
+      "chinese": "色身包括化身和报身",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "208",
+      "timing": "00:07:30,640 --> 00:07:33,440",
+      "chinese": "我们在讲法报化三身的时候说过",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "209",
+      "timing": "00:07:33,440 --> 00:07:35,960",
+      "chinese": "释迦牟尼佛是殊胜化身",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "210",
+      "timing": "00:07:35,960 --> 00:07:38,440",
+      "chinese": "他具足三十二相的功德",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "211",
+      "timing": "00:07:38,440 --> 00:07:40,320",
+      "chinese": "但是三十二相的功德",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "212",
+      "timing": "00:07:40,320 --> 00:07:42,800",
+      "chinese": "实际上不是真正的善逝如来",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "213",
+      "timing": "00:07:42,800 --> 00:07:45,040",
+      "chinese": "《般若八千颂》当中也是这样讲的",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "214",
+      "timing": "00:07:45,040 --> 00:07:48,600",
+      "chinese": "得色身者并非善逝 得法身者乃为善逝",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "215",
+      "timing": "00:07:48,600 --> 00:07:51,280",
+      "chinese": "意思就是说色身不是究竟的善逝",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "216",
+      "timing": "00:07:51,280 --> 00:07:53,360",
+      "chinese": "最究竟的善逝就是法身",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "217",
+      "timing": "00:07:53,360 --> 00:07:55,920",
+      "chinese": "所以这里说以三十二相不能见如来",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "218",
+      "timing": "00:07:55,920 --> 00:07:57,600",
+      "chinese": "为什么不能见如来呢",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "219",
+      "timing": "00:07:57,600 --> 00:07:59,200",
+      "chinese": "佛经当中已经说过了",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "220",
+      "timing": "00:07:59,200 --> 00:08:00,760",
+      "chinese": "所谓的三十二相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "221",
+      "timing": "00:08:00,760 --> 00:08:04,240",
+      "chinese": "只是在相续清净的菩萨和迷乱众生面前",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "222",
+      "timing": "00:08:04,240 --> 00:08:06,800",
+      "chinese": "显现的一种如梦幻般的现象",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "223",
+      "timing": "00:08:06,800 --> 00:08:09,320",
+      "chinese": "在了义的佛经当中都已经说过了",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "224",
+      "timing": "00:08:09,320 --> 00:08:10,800",
+      "chinese": "所谓的三十二相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "225",
+      "timing": "00:08:10,800 --> 00:08:12,680",
+      "chinese": "不是真正的三十二相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "226",
+      "timing": "00:08:12,680 --> 00:08:14,760",
+      "chinese": "《华严经》当中也是这么讲的",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "227",
+      "timing": "00:08:14,760 --> 00:08:17,840",
+      "chinese": "诸佛法身不思议 无色无形无影像",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "228",
+      "timing": "00:08:17,840 --> 00:08:19,640",
+      "chinese": "诸佛的法身不可思量",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "229",
+      "timing": "00:08:19,640 --> 00:08:22,640",
+      "chinese": "也没有形状 也没有颜色 也没有影像",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "230",
+      "timing": "00:08:22,640 --> 00:08:24,480",
+      "chinese": "这是最究竟的法身",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "231",
+      "timing": "00:08:24,480 --> 00:08:25,840",
+      "chinese": "我们讲如来",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "232",
+      "timing": "00:08:25,840 --> 00:08:28,680",
+      "chinese": "应该是法报化三身 三身圆满",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "233",
+      "timing": "00:08:28,680 --> 00:08:31,880",
+      "chinese": "三身圆满的相好应该称为三十二相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "234",
+      "timing": "00:08:31,880 --> 00:08:34,360",
+      "chinese": "但是实际上真正究竟观察的话",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "235",
+      "timing": "00:08:34,360 --> 00:08:36,400",
+      "chinese": "色身的本性就是法身",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "236",
+      "timing": "00:08:36,400 --> 00:08:38,080",
+      "chinese": "法身没有任何相好",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "237",
+      "timing": "00:08:38,080 --> 00:08:40,400",
+      "chinese": "这就是《华严经》当中讲到的道理",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "238",
+      "timing": "00:08:40,400 --> 00:08:43,040",
+      "chinese": "希望你们以后讲经也好 考试也好",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "239",
+      "timing": "00:08:43,040 --> 00:08:45,240",
+      "chinese": "还是要引用一些教证",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "240",
+      "timing": "00:08:45,240 --> 00:08:47,000",
+      "chinese": "这也是很有必要的",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "241",
+      "timing": "00:08:47,000 --> 00:08:48,720",
+      "chinese": "从名言上面来说",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "242",
+      "timing": "00:08:48,720 --> 00:08:50,640",
+      "chinese": "佛陀具足三十二相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "243",
+      "timing": "00:08:50,640 --> 00:08:52,760",
+      "chinese": "很多佛经当中也这么说过",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "244",
+      "timing": "00:08:52,760 --> 00:08:55,000",
+      "chinese": "比如《普贤行愿品》当中也是说",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "245",
+      "timing": "00:08:55,000 --> 00:08:56,720",
+      "chinese": "不久当如普贤菩萨",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "246",
+      "timing": "00:08:56,720 --> 00:09:00,840",
+      "chinese": "速得成就微妙色身 具三十二大丈夫相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "247",
+      "timing": "00:09:00,840 --> 00:09:03,360",
+      "chinese": "意思就是说 在很快的时间当中",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "248",
+      "timing": "00:09:03,360 --> 00:09:05,200",
+      "chinese": "获得了微妙的身相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "249",
+      "timing": "00:09:05,200 --> 00:09:07,040",
+      "chinese": "这就是名言当中讲到的",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "250",
+      "timing": "00:09:07,040 --> 00:09:08,840",
+      "chinese": "化身的相 报身的相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "251",
+      "timing": "00:09:08,840 --> 00:09:11,000",
+      "chinese": "具足三十二大丈夫的相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "252",
+      "timing": "00:09:11,000 --> 00:09:13,040",
+      "chinese": "大丈夫指的就是大世尊",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "253",
+      "timing": "00:09:13,040 --> 00:09:14,680",
+      "chinese": "大世尊的这种相好",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "254",
+      "timing": "00:09:14,680 --> 00:09:16,280",
+      "chinese": "在名言当中是有的",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "255",
+      "timing": "00:09:16,280 --> 00:09:18,880",
+      "chinese": "所以佛陀在很多佛经当中也说",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "256",
+      "timing": "00:09:18,880 --> 00:09:19,760",
+      "chinese": "在名言当中",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "257",
+      "timing": "00:09:19,760 --> 00:09:21,400",
+      "chinese": "佛陀具足这种相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "258",
+      "timing": "00:09:21,400 --> 00:09:22,480",
+      "chinese": "在胜义当中",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "259",
+      "timing": "00:09:22,480 --> 00:09:24,200",
+      "chinese": "根本不具足这种相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "260",
+      "timing": "00:09:24,200 --> 00:09:26,320",
+      "chinese": "胜义当中就是刚才讲的法身",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "261",
+      "timing": "00:09:26,320 --> 00:09:28,760",
+      "chinese": "所以法报化三身要分清楚",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "262",
+      "timing": "00:09:28,760 --> 00:09:31,160",
+      "chinese": "有些讲义把法身和报身分开讲了",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "263",
+      "timing": "00:09:31,160 --> 00:09:33,240",
+      "chinese": "但是这个地方是不能分开讲的",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "264",
+      "timing": "00:09:33,240 --> 00:09:34,600",
+      "chinese": "这里的意思就是说",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "265",
+      "timing": "00:09:34,600 --> 00:09:36,760",
+      "chinese": "色身的本性是法身",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "266",
+      "timing": "00:09:36,760 --> 00:09:38,120",
+      "chinese": "因为所谓的法身",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "267",
+      "timing": "00:09:38,120 --> 00:09:39,680",
+      "chinese": "是无际无边的身相",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "268",
+      "timing": "00:09:39,680 --> 00:09:41,440",
+      "chinese": "从这方面可以这样讲",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "269",
+      "timing": "00:09:41,440 --> 00:09:42,800",
+      "chinese": "这是一层意思",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    }
+  ],
+  "next_context": [
+    {
+      "index": "270",
+      "timing": "00:09:42,800 --> 00:09:44,760",
+      "chinese": "下面还有另一层意思",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "271",
+      "timing": "00:09:44,760 --> 00:09:47,560",
+      "chinese": "须菩提 若有善男子 善女人",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "272",
+      "timing": "00:09:47,560 --> 00:09:50,080",
+      "chinese": "以恒河沙等身命布施",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "273",
+      "timing": "00:09:50,080 --> 00:09:51,800",
+      "chinese": "若复有人 于此经中",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    },
+    {
+      "index": "274",
+      "timing": "00:09:51,800 --> 00:09:53,920",
+      "chinese": "乃至受持四句偈等",
+      "current_translation": "",
+      "translation_status": "untranslated"
+    }
+  ],
+  "glossary": [
+    {
+      "source": "《中观宝鬘论》",
+      "target": "रत्नावली",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 2"
+    },
+    {
+      "source": "《入行论》",
+      "target": "बोधिचर्यावतार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 3"
+    },
+    {
+      "source": "《入菩萨行论》",
+      "target": "बोधिचर्यावतार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 4"
+    },
+    {
+      "source": "《入中论》",
+      "target": "मध्यमकावतार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 5"
+    },
+    {
+      "source": "《君规教言论》",
+      "target": "राजा के लिए शिक्षा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 6"
+    },
+    {
+      "source": "《大乘入楞伽经》",
+      "target": "लंकावतार सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 7"
+    },
+    {
+      "source": "《大幻化网》",
+      "target": "महामायाजाल तंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 8"
+    },
+    {
+      "source": "《大般涅槃经》",
+      "target": "महापरिनिर्वाण सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 9"
+    },
+    {
+      "source": "《大鹏展翅》",
+      "target": "गरुड़ उड़ान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 10"
+    },
+    {
+      "source": "《学集论》",
+      "target": "शिक्षा समुच्चय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 11"
+    },
+    {
+      "source": "《快乐之歌》",
+      "target": "आनंद गीत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 12"
+    },
+    {
+      "source": "《杂宝藏经》",
+      "target": "संयुक्त रत्न भंडार सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 13"
+    },
+    {
+      "source": "《法界宝藏论》",
+      "target": "धर्मधातु रत्न कोष",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 14"
+    },
+    {
+      "source": "《维摩经义疏》",
+      "target": "विमलकीर्ति निर्देश सूत्र टीका",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 15"
+    },
+    {
+      "source": "《苦乐道用》",
+      "target": "दुःख और सुख का उपयोग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 16"
+    },
+    {
+      "source": "《修心七要》",
+      "target": "मन प्रशिक्षण के सात बिंदु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 17"
+    },
+    {
+      "source": "《定解宝灯论》",
+      "target": "निश्चय रत्न दीप शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 18"
+    },
+    {
+      "source": "《释尊广传》",
+      "target": "शाक्यमुनि विस्तृत जीवनी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 19"
+    },
+    {
+      "source": "《白莲花论》",
+      "target": "श्वेत पद्म शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 20"
+    },
+    {
+      "source": "《地藏经》",
+      "target": "क्षितिगर्भ सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 21"
+    },
+    {
+      "source": "《父母恩难报经》",
+      "target": "माता-पिता के उपकार का प्रतिदान कठिन है सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 22"
+    },
+    {
+      "source": "《出家功德经》",
+      "target": "प्रव्रज्या पुण्य सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 23"
+    },
+    {
+      "source": "《赞僧功德经》",
+      "target": "संघ स्तुति पुण्य सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 24"
+    },
+    {
+      "source": "《往生论》",
+      "target": "पुनर्जन्म शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 25"
+    },
+    {
+      "source": "《藏密问答录》",
+      "target": "तिब्बती तंत्र प्रश्नोत्तरी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 26"
+    },
+    {
+      "source": "《博士访谈录》",
+      "target": "डॉक्टर साक्षात्कार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 27"
+    },
+    {
+      "source": "《旅途脚印》",
+      "target": "यात्रा के पद-चिह्न",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 28"
+    },
+    {
+      "source": "《法华经》/《妙法莲华经》",
+      "target": "सद्धर्मपुण्डरीक सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 29"
+    },
+    {
+      "source": "《药师经》",
+      "target": "भैषज्यगुरु सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 30"
+    },
+    {
+      "source": "《十善业道经》",
+      "target": "दस कुशल कर्म मार्ग सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 31"
+    },
+    {
+      "source": "《胜法宝鬘论》",
+      "target": "उत्तम धर्म मणिमाला शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 32"
+    },
+    {
+      "source": "《益西喇嘛·大圆胜慧》",
+      "target": "येशे लामा महान पूर्णता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 33"
+    },
+    {
+      "source": "《水木格言》",
+      "target": "जल-काष्ठ नीति संग्रह",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 34"
+    },
+    {
+      "source": "《前行》",
+      "target": "ज़ोकचेन की प्रारंभिक साधनाएँ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 35"
+    },
+    {
+      "source": "《大圆满前行》",
+      "target": "ज़ोकचेन की प्रारंभिक साधनाएँ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 36"
+    },
+    {
+      "source": "《正法念处经》",
+      "target": "सद्धर्म स्मृति उपस्थान सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 37"
+    },
+    {
+      "source": "三宝",
+      "target": "त्रिरत्न",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 38"
+    },
+    {
+      "source": "上师",
+      "target": "गुरु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 39"
+    },
+    {
+      "source": "上师三宝",
+      "target": "गुरु और त्रिरत्न",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 40"
+    },
+    {
+      "source": "世俗",
+      "target": "संवृति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 41"
+    },
+    {
+      "source": "世亲论师",
+      "target": "वसुबंधु आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 42"
+    },
+    {
+      "source": "世间妙欲",
+      "target": "सांसारिक सुख",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 43"
+    },
+    {
+      "source": "业",
+      "target": "कर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 44"
+    },
+    {
+      "source": "业力",
+      "target": "कर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 45"
+    },
+    {
+      "source": "中观",
+      "target": "माध्यमिक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 46"
+    },
+    {
+      "source": "中观应成派",
+      "target": "माध्यमिक प्रासंगिक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 47"
+    },
+    {
+      "source": "串习",
+      "target": "अभ्यास",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 48"
+    },
+    {
+      "source": "丹毕尼玛",
+      "target": "दोद्रुपचेन तेनपाई निमा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 49"
+    },
+    {
+      "source": "二圣六庄严",
+      "target": "दो श्रेष्ठ और छह अलंकार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 50"
+    },
+    {
+      "source": "五大因",
+      "target": "पाँच महान युक्तियाँ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 51"
+    },
+    {
+      "source": "五浊恶世",
+      "target": "पंच कषाय काल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 52"
+    },
+    {
+      "source": "亲友",
+      "target": "मित्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 53"
+    },
+    {
+      "source": "伏藏法",
+      "target": "तेरमा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 54"
+    },
+    {
+      "source": "众生",
+      "target": "प्राणी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 55"
+    },
+    {
+      "source": "传承",
+      "target": "परंपरा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 56"
+    },
+    {
+      "source": "佛法僧",
+      "target": "बुद्ध धर्म और संघ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 57"
+    },
+    {
+      "source": "佛经",
+      "target": "बौद्ध सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 58"
+    },
+    {
+      "source": "佛教",
+      "target": "बौद्ध धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 59"
+    },
+    {
+      "source": "佛陀",
+      "target": "बुद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 60"
+    },
+    {
+      "source": "修法",
+      "target": "साधना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 61"
+    },
+    {
+      "source": "修行",
+      "target": "साधना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 62"
+    },
+    {
+      "source": "修行人",
+      "target": "साधक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 63"
+    },
+    {
+      "source": "修行法",
+      "target": "साधना विधि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 64"
+    },
+    {
+      "source": "修证",
+      "target": "साधना और साक्षात्कार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 65"
+    },
+    {
+      "source": "傲慢",
+      "target": "अहंकार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 66"
+    },
+    {
+      "source": "元晓禅师",
+      "target": "आचार्य वोनह्यो",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 67"
+    },
+    {
+      "source": "六根",
+      "target": "छह इंद्रियाँ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 68"
+    },
+    {
+      "source": "凡夫众生",
+      "target": "साधारण जीव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 69"
+    },
+    {
+      "source": "凡夫人",
+      "target": "साधारण व्यक्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 70"
+    },
+    {
+      "source": "出家",
+      "target": "प्रव्रज्या",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 71"
+    },
+    {
+      "source": "出家人",
+      "target": "प्रव्रजित",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 72"
+    },
+    {
+      "source": "僧人",
+      "target": "बौद्ध भिक्षु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 73"
+    },
+    {
+      "source": "出离",
+      "target": "वैराग्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 74"
+    },
+    {
+      "source": "出离心",
+      "target": "वैराग्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 75"
+    },
+    {
+      "source": "分别妄念",
+      "target": "विकल्प भ्रम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 76"
+    },
+    {
+      "source": "分别念",
+      "target": "विकल्प",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 77"
+    },
+    {
+      "source": "功德",
+      "target": "पुण्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 78"
+    },
+    {
+      "source": "加持",
+      "target": "आशीर्वाद",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 79"
+    },
+    {
+      "source": "助缘",
+      "target": "सहायक प्रत्यय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 80"
+    },
+    {
+      "source": "华智仁波切",
+      "target": "पत्रुल रिनपोछे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 81"
+    },
+    {
+      "source": "卫藏",
+      "target": "ऊ-त्संग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 82"
+    },
+    {
+      "source": "发愿",
+      "target": "प्रणिधान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 83"
+    },
+    {
+      "source": "厌离心",
+      "target": "विरक्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 84"
+    },
+    {
+      "source": "唯识",
+      "target": "विज्ञानवाद",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 85"
+    },
+    {
+      "source": "善有善报恶有恶报",
+      "target": "अच्छे कर्म का अच्छा फल बुरे कर्म का बुरा फल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 86"
+    },
+    {
+      "source": "善法",
+      "target": "कुशल धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 87"
+    },
+    {
+      "source": "善知识",
+      "target": "कल्याणमित्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 88"
+    },
+    {
+      "source": "恶知识",
+      "target": "पापमित्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 89"
+    },
+    {
+      "source": "善根",
+      "target": "कुशलमूल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 90"
+    },
+    {
+      "source": "善根资粮",
+      "target": "कुशलमूल संभार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 91"
+    },
+    {
+      "source": "善星比丘",
+      "target": "सुनक्षत्र भिक्षु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 92"
+    },
+    {
+      "source": "三藐尊者",
+      "target": "सम्यक् आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 93"
+    },
+    {
+      "source": "喇荣五明佛学院",
+      "target": "लारुंग पंचविद्या बौद्ध विद्यापीठ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 94"
+    },
+    {
+      "source": "嗔",
+      "target": "द्वेष",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 95"
+    },
+    {
+      "source": "嗔恨心",
+      "target": "क्रोध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 96"
+    },
+    {
+      "source": "回向",
+      "target": "परिणामना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 97"
+    },
+    {
+      "source": "因果",
+      "target": "कारण और फल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 98"
+    },
+    {
+      "source": "因明",
+      "target": "प्रमाणशास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 99"
+    },
+    {
+      "source": "因缘",
+      "target": "कारण और प्रत्यय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 100"
+    },
+    {
+      "source": "四大因",
+      "target": "चार महान युक्तियाँ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 101"
+    },
+    {
+      "source": "堪姆",
+      "target": "खेनमो",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 102"
+    },
+    {
+      "source": "堪布",
+      "target": "खेनपो",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 103"
+    },
+    {
+      "source": "索达吉堪布",
+      "target": "खेनपो सोदरग्ये",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 104"
+    },
+    {
+      "source": "增益",
+      "target": "समारोप",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 105"
+    },
+    {
+      "source": "外境",
+      "target": "बाह्य विषय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 106"
+    },
+    {
+      "source": "外缘",
+      "target": "बाहरी प्रत्यय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 107"
+    },
+    {
+      "source": "外魔",
+      "target": "बाहरी मार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 108"
+    },
+    {
+      "source": "大乘佛子",
+      "target": "महायान जिनपुत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 109"
+    },
+    {
+      "source": "大乘佛法",
+      "target": "महायान बौद्ध धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 110"
+    },
+    {
+      "source": "大威德",
+      "target": "यमान्तक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 111"
+    },
+    {
+      "source": "大悲心",
+      "target": "महाकरुणा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 112"
+    },
+    {
+      "source": "大悲菩提心",
+      "target": "महाकरुणा बोधिचित्त",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 113"
+    },
+    {
+      "source": "大鹏",
+      "target": "गरुड़",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 114"
+    },
+    {
+      "source": "大圆满",
+      "target": "ज़ोकचेन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 115"
+    },
+    {
+      "source": "如来",
+      "target": "तथागत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 116"
+    },
+    {
+      "source": "妄想执著",
+      "target": "भ्रम आसक्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 117"
+    },
+    {
+      "source": "妙色",
+      "target": "सुंदर रूप",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 118"
+    },
+    {
+      "source": "嫉妒",
+      "target": "ईर्ष्या",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 119"
+    },
+    {
+      "source": "嫉妒心",
+      "target": "ईर्ष्या",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 120"
+    },
+    {
+      "source": "宁玛巴",
+      "target": "न्यिंगमा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 121"
+    },
+    {
+      "source": "定解",
+      "target": "निश्चय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 122"
+    },
+    {
+      "source": "寂止",
+      "target": "शमथ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 123"
+    },
+    {
+      "source": "密宗",
+      "target": "वज्रयान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 124"
+    },
+    {
+      "source": "密法",
+      "target": "वज्रयान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 125"
+    },
+    {
+      "source": "对境",
+      "target": "आलम्बन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 126"
+    },
+    {
+      "source": "对治",
+      "target": "प्रतिपक्ष",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 127"
+    },
+    {
+      "source": "尸陀林",
+      "target": "श्मशान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 128"
+    },
+    {
+      "source": "尼提比丘",
+      "target": "भिक्षु निति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 129"
+    },
+    {
+      "source": "心本性",
+      "target": "मन का स्वभाव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 130"
+    },
+    {
+      "source": "心相续",
+      "target": "चित्त-संतान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 131"
+    },
+    {
+      "source": "怨敌",
+      "target": "शत्रु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 132"
+    },
+    {
+      "source": "恶心",
+      "target": "दुष्ट भावना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 133"
+    },
+    {
+      "source": "慈悲",
+      "target": "करुणा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 134"
+    },
+    {
+      "source": "文殊菩萨",
+      "target": "मंजुश्री",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 135"
+    },
+    {
+      "source": "方便",
+      "target": "उपाय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 136"
+    },
+    {
+      "source": "无垢光尊者",
+      "target": "पूज्य लोंगचेनपा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 137"
+    },
+    {
+      "source": "无常",
+      "target": "अनित्यता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 138"
+    },
+    {
+      "source": "无著菩萨",
+      "target": "आर्य असंग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 139"
+    },
+    {
+      "source": "显宗",
+      "target": "सूत्रयान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 140"
+    },
+    {
+      "source": "显现",
+      "target": "प्रकटन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 141"
+    },
+    {
+      "source": "晋美彭措",
+      "target": "जिग्मे फुन्त्सोक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 142"
+    },
+    {
+      "source": "智慧",
+      "target": "प्रज्ञा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 143"
+    },
+    {
+      "source": "智美奥色",
+      "target": "जिग्मे ओसेल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 144"
+    },
+    {
+      "source": "智者",
+      "target": "बुद्धिमान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 145"
+    },
+    {
+      "source": "曼茶盘",
+      "target": "मंडल की थाली",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 146"
+    },
+    {
+      "source": "有漏",
+      "target": "सास्रव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 147"
+    },
+    {
+      "source": "有情",
+      "target": "सचेतन प्राणी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 148"
+    },
+    {
+      "source": "来世",
+      "target": "परलोक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 149"
+    },
+    {
+      "source": "朗日塘巴",
+      "target": "लांग्रि थांगपा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 150"
+    },
+    {
+      "source": "果报",
+      "target": "फल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 151"
+    },
+    {
+      "source": "格西",
+      "target": "गेशे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 152"
+    },
+    {
+      "source": "格西玛",
+      "target": "गेशेमा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 153"
+    },
+    {
+      "source": "欲界",
+      "target": "कामधातु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 154"
+    },
+    {
+      "source": "正见",
+      "target": "सम्यक् दृष्टि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 155"
+    },
+    {
+      "source": "正知正念",
+      "target": "सम्प्रजन्य और स्मृति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 156"
+    },
+    {
+      "source": "法",
+      "target": "धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 157"
+    },
+    {
+      "source": "法供养",
+      "target": "धर्म अर्पण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 158"
+    },
+    {
+      "source": "法师",
+      "target": "आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 159"
+    },
+    {
+      "source": "法王",
+      "target": "धर्मराज",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 160"
+    },
+    {
+      "source": "法王如意宝",
+      "target": "धर्मराज चिन्तामणि जिग्मे फुन्त्सोक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 161"
+    },
+    {
+      "source": "活佛",
+      "target": "तुल्कु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 162"
+    },
+    {
+      "source": "浊世",
+      "target": "पंचकषाय युग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 163"
+    },
+    {
+      "source": "涅槃",
+      "target": "निर्वाण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 164"
+    },
+    {
+      "source": "清净刹土",
+      "target": "शुद्ध बुद्धक्षेत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 165"
+    },
+    {
+      "source": "清净心",
+      "target": "विशुद्ध चित्त",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 166"
+    },
+    {
+      "source": "灭法",
+      "target": "धर्म का विनाश",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 167"
+    },
+    {
+      "source": "火宅",
+      "target": "अग्नि गृह",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 168"
+    },
+    {
+      "source": "烦恼",
+      "target": "क्लेश",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 169"
+    },
+    {
+      "source": "玄奘法师",
+      "target": "ह्वेनत्सांग आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 170"
+    },
+    {
+      "source": "痛苦",
+      "target": "दुःख",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 171"
+    },
+    {
+      "source": "痴",
+      "target": "मोह",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 172"
+    },
+    {
+      "source": "白玛灯登/班玛登德",
+      "target": "पेमा दुदुल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 173"
+    },
+    {
+      "source": "皈依",
+      "target": "शरण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 174"
+    },
+    {
+      "source": "相续",
+      "target": "संतान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 175"
+    },
+    {
+      "source": "祈祷",
+      "target": "प्रार्थना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 176"
+    },
+    {
+      "source": "禅修",
+      "target": "ध्यान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 177"
+    },
+    {
+      "source": "禁护根门",
+      "target": "इंद्रियों की रक्षा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 178"
+    },
+    {
+      "source": "福报",
+      "target": "पुण्य फल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 179"
+    },
+    {
+      "source": "离苦得乐",
+      "target": "दुःख से मुक्त होकर सुख प्राप्त करना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 180"
+    },
+    {
+      "source": "空性",
+      "target": "शून्यता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 181"
+    },
+    {
+      "source": "窍诀",
+      "target": "मर्मोपदेश",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 182"
+    },
+    {
+      "source": "米拉日巴",
+      "target": "मिलारेपा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 183"
+    },
+    {
+      "source": "米拉日巴尊者",
+      "target": "मिलारेपा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 184"
+    },
+    {
+      "source": "第一世敦珠法王",
+      "target": "प्रथम दुद्जोम रिनपोछे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 185"
+    },
+    {
+      "source": "罪业",
+      "target": "पाप",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 186"
+    },
+    {
+      "source": "维萨/卫萨/色拉康卓空行母",
+      "target": "सेरा खांड्रो",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 187"
+    },
+    {
+      "source": "胜义",
+      "target": "परमार्थ सत्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 188"
+    },
+    {
+      "source": "苦因",
+      "target": "दुःख का कारण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 189"
+    },
+    {
+      "source": "苦果",
+      "target": "दुःख का फल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 190"
+    },
+    {
+      "source": "自他交换",
+      "target": "स्व-पर विनिमय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 191"
+    },
+    {
+      "source": "自证",
+      "target": "स्वसंवेदन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 192"
+    },
+    {
+      "source": "苦乐转为道用",
+      "target": "दुःख और सुख को मार्ग में रूपांतरित करना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 193"
+    },
+    {
+      "source": "苦海",
+      "target": "दुःख का सागर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 194"
+    },
+    {
+      "source": "荣森班智达",
+      "target": "रोंग्ज़ोम पंडित",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 195"
+    },
+    {
+      "source": "藏传佛教",
+      "target": "तिब्बती बौद्ध धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 196"
+    },
+    {
+      "source": "藏地",
+      "target": "तिब्बती क्षेत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 197"
+    },
+    {
+      "source": "藏文",
+      "target": "तिब्बती",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 198"
+    },
+    {
+      "source": "西藏",
+      "target": "तिब्बत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 199"
+    },
+    {
+      "source": "观世音菩萨",
+      "target": "अवलोकितेश्वर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 200"
+    },
+    {
+      "source": "观修",
+      "target": "भावना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 201"
+    },
+    {
+      "source": "解脱",
+      "target": "मोक्ष",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 202"
+    },
+    {
+      "source": "解脱道",
+      "target": "मोक्ष मार्ग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 203"
+    },
+    {
+      "source": "证悟",
+      "target": "बोध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 204"
+    },
+    {
+      "source": "证悟空性",
+      "target": "शून्यता का बोध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 205"
+    },
+    {
+      "source": "诸佛菩萨",
+      "target": "बुद्धों और बोधिसत्वों",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 206"
+    },
+    {
+      "source": "贪",
+      "target": "राग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 207"
+    },
+    {
+      "source": "贪嗔痴",
+      "target": "राग द्वेष मोह",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 208"
+    },
+    {
+      "source": "贪欲",
+      "target": "राग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 209"
+    },
+    {
+      "source": "转为道用",
+      "target": "मार्ग में रूपांतरण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 210"
+    },
+    {
+      "source": "轮回",
+      "target": "संसार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 211"
+    },
+    {
+      "source": "轮回众生",
+      "target": "संसारी प्राणी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 212"
+    },
+    {
+      "source": "远离四边八戏",
+      "target": "चतुष्कोटि और अष्ट प्रपंच से मुक्त",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 213"
+    },
+    {
+      "source": "违缘",
+      "target": "प्रतिकूलता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 214"
+    },
+    {
+      "source": "逆商",
+      "target": "प्रतिकूलता बुद्धि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 215"
+    },
+    {
+      "source": "逆缘",
+      "target": "प्रतिकूलता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 216"
+    },
+    {
+      "source": "遣除",
+      "target": "निवारण / उन्मूलन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 217"
+    },
+    {
+      "source": "道友",
+      "target": "धर्म मित्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 218"
+    },
+    {
+      "source": "道场",
+      "target": "साधना स्थल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 219"
+    },
+    {
+      "source": "道障",
+      "target": "मार्ग की बाधा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 220"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "target": "शाक्यमुनि बुद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 221"
+    },
+    {
+      "source": "闭关",
+      "target": "एकांतवास",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 222"
+    },
+    {
+      "source": "闻思修行",
+      "target": "श्रवण चिंतन साधना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 223"
+    },
+    {
+      "source": "阿弥陀佛",
+      "target": "अमिताभ बुद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 224"
+    },
+    {
+      "source": "德格",
+      "target": "देर्गे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 225"
+    },
+    {
+      "source": "非有情",
+      "target": "अचेतन वस्तु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 226"
+    },
+    {
+      "source": "顺缘",
+      "target": "अनुकूलता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 227"
+    },
+    {
+      "source": "鬼神",
+      "target": "भूत-प्रेत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 228"
+    },
+    {
+      "source": "麦彭仁波切",
+      "target": "मिफम रिनपोछे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 229"
+    },
+    {
+      "source": "噶举派",
+      "target": "कग्यू",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 230"
+    },
+    {
+      "source": "八苦",
+      "target": "अष्ट दुःख",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 231"
+    },
+    {
+      "source": "三界",
+      "target": "त्रिलोक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 232"
+    },
+    {
+      "source": "病魔",
+      "target": "रोग मार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 233"
+    },
+    {
+      "source": "病苦道用",
+      "target": "रोग को मार्ग में रूपांतरण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 234"
+    },
+    {
+      "source": "比丘尼巴莫",
+      "target": "भिक्षुणी पाल्मो",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 235"
+    },
+    {
+      "source": "多智钦·丹毕尼玛",
+      "target": "दोद्रुपचेन तेनपाई निमा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 236"
+    },
+    {
+      "source": "居士戒",
+      "target": "उपासक व्रत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 237"
+    },
+    {
+      "source": "在家人",
+      "target": "गृहस्थ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 238"
+    },
+    {
+      "source": "弘法利生",
+      "target": "धर्म-प्रचार एवं जगत-कल्याण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 239"
+    },
+    {
+      "source": "高僧大德",
+      "target": "महान आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 240"
+    },
+    {
+      "source": "应成派",
+      "target": "प्रासंगिक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 241"
+    },
+    {
+      "source": "前世",
+      "target": "पूर्वजन्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 242"
+    },
+    {
+      "source": "今生",
+      "target": "वर्तमान जन्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 243"
+    },
+    {
+      "source": "即生",
+      "target": "वर्तमान जन्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 244"
+    },
+    {
+      "source": "随顺众生",
+      "target": "प्राणियों के अनुकूल होना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 245"
+    },
+    {
+      "source": "开示",
+      "target": "प्रवचन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 246"
+    },
+    {
+      "source": "《大智度论》",
+      "target": "महाप्रज्ञापारमिता शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 247"
+    },
+    {
+      "source": "《金刚般若波罗蜜经》/《能断金刚般若波罗蜜经》",
+      "target": "वज्रच्छेदिका प्रज्ञापारमिता सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 248"
+    },
+    {
+      "source": "《金刚经》",
+      "target": "वज्रसूत्र / वज्रच्छेदिका प्रज्ञापारमिता सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 249"
+    },
+    {
+      "source": "戒贤大师",
+      "target": "आचार्य शीलभद्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 250"
+    },
+    {
+      "source": "提婆达多",
+      "target": "देवदत्त",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 251"
+    },
+    {
+      "source": "地狱",
+      "target": "नरक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 252"
+    },
+    {
+      "source": "饿鬼",
+      "target": "प्रेत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 253"
+    },
+    {
+      "source": "饿鬼道",
+      "target": "प्रेतलोक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 254"
+    },
+    {
+      "source": "天堂",
+      "target": "स्वर्ग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 255"
+    },
+    {
+      "source": "菩提心",
+      "target": "बोधिचित्त",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 256"
+    },
+    {
+      "source": "菩萨",
+      "target": "बोधिसत्व",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 257"
+    },
+    {
+      "source": "大乘菩萨",
+      "target": "महायान बोधिसत्व",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 258"
+    },
+    {
+      "source": "阿罗汉",
+      "target": "अर्हत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 259"
+    },
+    {
+      "source": "忏悔",
+      "target": "प्रायश्चित",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 260"
+    },
+    {
+      "source": "四对治力",
+      "target": "चार प्रतिपक्ष बल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 261"
+    },
+    {
+      "source": "重罪轻报",
+      "target": "भारी पाप का हल्का फल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 262"
+    },
+    {
+      "source": "慈心",
+      "target": "मैत्री",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 263"
+    },
+    {
+      "source": "悲心",
+      "target": "करुणा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 264"
+    },
+    {
+      "source": "六波罗蜜多",
+      "target": "षट्पारमिता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 265"
+    },
+    {
+      "source": "十波罗蜜多",
+      "target": "दश पारमिता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 266"
+    },
+    {
+      "source": "果位",
+      "target": "फल पद",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 267"
+    },
+    {
+      "source": "不善业",
+      "target": "अकुशल कर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 268"
+    },
+    {
+      "source": "恶业",
+      "target": "अकुशल कर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 269"
+    },
+    {
+      "source": "杀盗淫妄",
+      "target": "वध चोरी व्यभिचार झूठ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 270"
+    },
+    {
+      "source": "杀生",
+      "target": "प्राणातिपात",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 271"
+    },
+    {
+      "source": "偷盗",
+      "target": "चोरी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 272"
+    },
+    {
+      "source": "邪淫",
+      "target": "व्यभिचार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 273"
+    },
+    {
+      "source": "妄语",
+      "target": "झूठ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 274"
+    },
+    {
+      "source": "劫",
+      "target": "कल्प",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 275"
+    },
+    {
+      "source": "百千劫",
+      "target": "शत सहस्र कल्प",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 276"
+    },
+    {
+      "source": "转生",
+      "target": "पुनर्जन्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 277"
+    },
+    {
+      "source": "月称菩萨",
+      "target": "चंद्रकीर्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 278"
+    },
+    {
+      "source": "龙树菩萨",
+      "target": "आचार्य नागार्जुन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 279"
+    },
+    {
+      "source": "那烂陀寺",
+      "target": "नालंदा विहार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 280"
+    },
+    {
+      "source": "幸福",
+      "target": "सुख",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 281"
+    },
+    {
+      "source": "信心",
+      "target": "श्रद्धा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 282"
+    },
+    {
+      "source": "虔诚",
+      "target": "श्रद्धालु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 283"
+    },
+    {
+      "source": "四力忏悔",
+      "target": "चतुर्बल प्रायश्चित",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 284"
+    },
+    {
+      "source": "依止力",
+      "target": "आश्रय बल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 285"
+    },
+    {
+      "source": "追悔力",
+      "target": "पश्चाताप बल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 286"
+    },
+    {
+      "source": "对治力",
+      "target": "प्रतिपक्ष बल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 287"
+    },
+    {
+      "source": "誓愿力",
+      "target": "संकल्प बल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 288"
+    },
+    {
+      "source": "恶报",
+      "target": "दुष्फल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 289"
+    },
+    {
+      "source": "善报",
+      "target": "सुफल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 290"
+    },
+    {
+      "source": "成熟",
+      "target": "परिपक्व",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 291"
+    },
+    {
+      "source": "消业",
+      "target": "कर्म शुद्धि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 292"
+    },
+    {
+      "source": "忍辱",
+      "target": "क्षांति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 293"
+    },
+    {
+      "source": "布施",
+      "target": "दान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 294"
+    },
+    {
+      "source": "持戒",
+      "target": "शील",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 295"
+    },
+    {
+      "source": "精进",
+      "target": "वीर्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 296"
+    },
+    {
+      "source": "禅定",
+      "target": "ध्यान / समाधि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 297"
+    },
+    {
+      "source": "般若",
+      "target": "प्रज्ञा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 298"
+    },
+    {
+      "source": "执著",
+      "target": "आसक्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 299"
+    },
+    {
+      "source": "乐行王",
+      "target": "राजा सुखचारी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 300"
+    },
+    {
+      "source": "罗睺罗",
+      "target": "राहुल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 301"
+    },
+    {
+      "source": "恰译师",
+      "target": "छग लोत्सावा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 302"
+    },
+    {
+      "source": "恰罗扎瓦",
+      "target": "छग लोत्सावा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 303"
+    },
+    {
+      "source": "达玛斯瓦敏",
+      "target": "धर्मस्वामिन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 304"
+    },
+    {
+      "source": "龙猛菩萨",
+      "target": "आचार्य नागार्जुन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 305"
+    },
+    {
+      "source": "法尊法师",
+      "target": "फाजुन आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 306"
+    },
+    {
+      "source": "老和尚",
+      "target": "स्थविर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 307"
+    },
+    {
+      "source": "金刚座",
+      "target": "वज्रासन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 308"
+    },
+    {
+      "source": "恒河",
+      "target": "गंगा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 309"
+    },
+    {
+      "source": "道用",
+      "target": "मार्ग में रूपांतरण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 310"
+    },
+    {
+      "source": "空乐无二",
+      "target": "शून्यता-आनंद अद्वैत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 311"
+    },
+    {
+      "source": "区分有寂",
+      "target": "संसार-निर्वाण विभेद",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 312"
+    },
+    {
+      "source": "有寂",
+      "target": "संसार और निर्वाण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 313"
+    },
+    {
+      "source": "声闻",
+      "target": "श्रावक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 314"
+    },
+    {
+      "source": "缘觉",
+      "target": "प्रत्येकबुद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 315"
+    },
+    {
+      "source": "本尊",
+      "target": "इष्टदेवता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 316"
+    },
+    {
+      "source": "断法",
+      "target": "छोड",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 317"
+    },
+    {
+      "source": "施身法",
+      "target": "छोड",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 318"
+    },
+    {
+      "source": "护法神",
+      "target": "धर्मपाल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 319"
+    },
+    {
+      "source": "度母",
+      "target": "तारा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 320"
+    },
+    {
+      "source": "玛哈嘎啦",
+      "target": "महाकाल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 321"
+    },
+    {
+      "source": "觉受",
+      "target": "अनुभूति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 322"
+    },
+    {
+      "source": "验相",
+      "target": "सिद्धि लक्षण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 323"
+    },
+    {
+      "source": "教言",
+      "target": "उपदेश",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 324"
+    },
+    {
+      "source": "论典",
+      "target": "शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 325"
+    },
+    {
+      "source": "供养",
+      "target": "चढ़ावा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 326"
+    },
+    {
+      "source": "随喜",
+      "target": "अनुमोदना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 327"
+    },
+    {
+      "source": "随喜功德",
+      "target": "पुण्य अनुमोदना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 328"
+    },
+    {
+      "source": "虹身成就者",
+      "target": "इंद्रधनुष शरीर सिद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 329"
+    },
+    {
+      "source": "虹身",
+      "target": "इंद्रधनुष शरीर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 330"
+    },
+    {
+      "source": "天葬",
+      "target": "ज्हातोर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 331"
+    },
+    {
+      "source": "护身轮",
+      "target": "रक्षा चक्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 332"
+    },
+    {
+      "source": "罪障",
+      "target": "कर्मावरण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 333"
+    },
+    {
+      "source": "《宝鬘论》",
+      "target": "रत्नावली",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 334"
+    },
+    {
+      "source": "《格言》",
+      "target": "नीति शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 335"
+    },
+    {
+      "source": "《现观庄严论》",
+      "target": "अभिसमयालंकार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 336"
+    },
+    {
+      "source": "《大藏经》",
+      "target": "त्रिपिटक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 337"
+    },
+    {
+      "source": "寺院",
+      "target": "विहार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 338"
+    },
+    {
+      "source": "寺庙",
+      "target": "मंदिर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 339"
+    },
+    {
+      "source": "大法师",
+      "target": "महान आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 340"
+    },
+    {
+      "source": "大修行人",
+      "target": "महान साधक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 341"
+    },
+    {
+      "source": "修行成就",
+      "target": "साधना सिद्धि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 342"
+    },
+    {
+      "source": "善道",
+      "target": "सन्मार्ग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 343"
+    },
+    {
+      "source": "吽吽啪啪",
+      "target": "हुं हुं पे पे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 344"
+    },
+    {
+      "source": "索哈",
+      "target": "सोहा / स्वाहा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 345"
+    },
+    {
+      "source": "愦闹",
+      "target": "कोलाहल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 346"
+    },
+    {
+      "source": "阿兰若",
+      "target": "अरण्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 347"
+    },
+    {
+      "source": "寂静处",
+      "target": "एकांत स्थान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 348"
+    },
+    {
+      "source": "五加行",
+      "target": "पाँच प्रारंभिक साधनाएँ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 349"
+    },
+    {
+      "source": "打坐",
+      "target": "ध्यान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 350"
+    },
+    {
+      "source": "人身难得",
+      "target": "मानव जन्म की दुर्लभता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 351"
+    },
+    {
+      "source": "寿命无常",
+      "target": "आयु की अनित्यता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 352"
+    },
+    {
+      "source": "直断",
+      "target": "त्रेकछो",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 353"
+    },
+    {
+      "source": "任运自成",
+      "target": "स्वतःसिद्धता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 354"
+    },
+    {
+      "source": "灌顶",
+      "target": "अभिषेक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 355"
+    },
+    {
+      "source": "金刚上师",
+      "target": "वज्र गुरु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 356"
+    },
+    {
+      "source": "前行",
+      "target": "प्रारंभिक साधना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 357"
+    },
+    {
+      "source": "正行",
+      "target": "मुख्य साधना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 358"
+    },
+    {
+      "source": "持明者",
+      "target": "विद्याधर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 359"
+    },
+    {
+      "source": "八大尸陀林",
+      "target": "अष्ट महाश्मशान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 360"
+    },
+    {
+      "source": "禁行",
+      "target": "निषिद्ध आचरण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 361"
+    },
+    {
+      "source": "汉传佛教",
+      "target": "चीनी बौद्ध धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 362"
+    },
+    {
+      "source": "禅师",
+      "target": "चान आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 363"
+    },
+    {
+      "source": "香板",
+      "target": "ध्यान-अनुशासन पट्टिका",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 364"
+    },
+    {
+      "source": "纠察",
+      "target": "निरीक्षक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 365"
+    },
+    {
+      "source": "开悟",
+      "target": "बोध प्राप्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 366"
+    },
+    {
+      "source": "《唐高僧传》",
+      "target": "तांग के महान भिक्षुओं की जीवनी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 367"
+    },
+    {
+      "source": "《宋高僧传》",
+      "target": "सोंग के महान भिक्षुओं की जीवनी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 368"
+    },
+    {
+      "source": "《明高僧传》",
+      "target": "मिंग के महान भिक्षुओं की जीवनी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 369"
+    },
+    {
+      "source": "《佛子行》",
+      "target": "बोधिसत्व आचरण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 370"
+    },
+    {
+      "source": "堪能",
+      "target": "समर्थता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 371"
+    },
+    {
+      "source": "恶友",
+      "target": "बुरे मित्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 372"
+    },
+    {
+      "source": "受用",
+      "target": "भोग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 373"
+    },
+    {
+      "source": "佛学院",
+      "target": "बौद्ध विद्यापीठ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 374"
+    },
+    {
+      "source": "大和尚",
+      "target": "वरिष्ठ भिक्षु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 375"
+    },
+    {
+      "source": "弟子",
+      "target": "शिष्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 376"
+    },
+    {
+      "source": "贪心",
+      "target": "लोभ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 377"
+    },
+    {
+      "source": "降伏",
+      "target": "वश में करना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 378"
+    },
+    {
+      "source": "护身",
+      "target": "आत्मरक्षा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 379"
+    },
+    {
+      "source": "茅棚",
+      "target": "झोपड़ी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 380"
+    },
+    {
+      "source": "山洞",
+      "target": "गुफा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 381"
+    },
+    {
+      "source": "俱舍",
+      "target": "अभिधर्मकोश",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 382"
+    },
+    {
+      "source": "五部大论",
+      "target": "पाँच महान शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 383"
+    },
+    {
+      "source": "显密经论",
+      "target": "सूत्रयान और वज्रयान के ग्रंथ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 384"
+    },
+    {
+      "source": "邪见",
+      "target": "मिथ्या दृष्टि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 385"
+    },
+    {
+      "source": "邪分别念",
+      "target": "मिथ्या विकल्प",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 386"
+    },
+    {
+      "source": "习气熏染",
+      "target": "आदतों का संस्कार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 387"
+    },
+    {
+      "source": "颠倒习气",
+      "target": "विपरीत आदतें",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 388"
+    },
+    {
+      "source": "妙观察智慧",
+      "target": "विवेचनात्मक प्रज्ञा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 389"
+    },
+    {
+      "source": "净土",
+      "target": "शुद्ध भूमि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 390"
+    },
+    {
+      "source": "经堂",
+      "target": "बौद्ध सभागृह",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 391"
+    },
+    {
+      "source": "疾病",
+      "target": "रोग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 392"
+    },
+    {
+      "source": "器世界",
+      "target": "भौतिक संसार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 393"
+    },
+    {
+      "source": "有情世界",
+      "target": "सचेतन संसार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 394"
+    },
+    {
+      "source": "愚者",
+      "target": "मूर्ख",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 395"
+    },
+    {
+      "source": "断舍离",
+      "target": "त्याग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 396"
+    },
+    {
+      "source": "资粮",
+      "target": "संभार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 397"
+    },
+    {
+      "source": "积累资粮",
+      "target": "संभार संचित करना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 398"
+    },
+    {
+      "source": "善事",
+      "target": "कुशल कर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 399"
+    },
+    {
+      "source": "众生的痛苦",
+      "target": "प्राणियों का दुःख",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 400"
+    },
+    {
+      "source": "轮回的本性",
+      "target": "संसार का स्वभाव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 401"
+    },
+    {
+      "source": "欢喜心",
+      "target": "प्रसन्नता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 402"
+    },
+    {
+      "source": "悦意",
+      "target": "मनभावन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 403"
+    },
+    {
+      "source": "苦乐不定",
+      "target": "सुख-दुःख की अनिश्चितता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 404"
+    },
+    {
+      "source": "分别心",
+      "target": "विकल्प",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 405"
+    },
+    {
+      "source": "恶缘",
+      "target": "प्रतिकूलता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 406"
+    },
+    {
+      "source": "降临恶缘",
+      "target": "प्रतिकूलता आना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 407"
+    },
+    {
+      "source": "密宗持明者",
+      "target": "वज्रयान विद्याधर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 408"
+    },
+    {
+      "source": "《佛子行三十七颂》",
+      "target": "बोधिसत्व के सैंतीस आचरण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 409"
+    },
+    {
+      "source": "成就者",
+      "target": "सिद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 410"
+    },
+    {
+      "source": "大成就者",
+      "target": "महासिद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 411"
+    },
+    {
+      "source": "传承祖师",
+      "target": "परंपरा के गुरु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 412"
+    },
+    {
+      "source": "莲花生大士",
+      "target": "गुरु पद्मसंभव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 413"
+    },
+    {
+      "source": "莲师",
+      "target": "गुरु पद्मसंभव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 414"
+    },
+    {
+      "source": "喇荣",
+      "target": "लारुंग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 415"
+    },
+    {
+      "source": "作意",
+      "target": "मनसिकार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 416"
+    },
+    {
+      "source": "尸林",
+      "target": "श्मशान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 417"
+    },
+    {
+      "source": "信仰",
+      "target": "आस्था",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 418"
+    },
+    {
+      "source": "死者为大",
+      "target": "मृतक का सम्मान सर्वोपरि है",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 419"
+    },
+    {
+      "source": "普贤王如来",
+      "target": "समन्तभद्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 420"
+    },
+    {
+      "source": "《宝性论》",
+      "target": "रत्नगोत्रविभाग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 421"
+    },
+    {
+      "source": "《首楞严经》",
+      "target": "शूरंगम सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 422"
+    },
+    {
+      "source": "《西藏度亡经》",
+      "target": "बार्दो थोडोल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 423"
+    },
+    {
+      "source": "无间地狱",
+      "target": "अवीचि नरक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 424"
+    },
+    {
+      "source": "如来藏",
+      "target": "तथागतगर्भ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 425"
+    },
+    {
+      "source": "佛性",
+      "target": "बुद्ध-स्वभाव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 426"
+    },
+    {
+      "source": "万法",
+      "target": "सभी धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 427"
+    },
+    {
+      "source": "万法的真相",
+      "target": "धर्मता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 428"
+    },
+    {
+      "source": "现证",
+      "target": "साक्षात्कार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 429"
+    },
+    {
+      "source": "悦意对境",
+      "target": "मनभावन आलम्बन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 430"
+    },
+    {
+      "source": "以盲导盲",
+      "target": "अंधा अंधे को राह दिखाना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 431"
+    },
+    {
+      "source": "《中论》",
+      "target": "मध्यमक मूल शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 432"
+    },
+    {
+      "source": "《中观庄严论》",
+      "target": "मध्यमक अलंकार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 433"
+    },
+    {
+      "source": "《六十正理论》",
+      "target": "षष्टि युक्ति शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 434"
+    },
+    {
+      "source": "《七十空性论》",
+      "target": "सप्तति शून्यता शास्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 435"
+    },
+    {
+      "source": "《如意宝藏论》",
+      "target": "यिद बज़िन म्ज़ोद",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 436"
+    },
+    {
+      "source": "《遗教经》",
+      "target": "विदाई शिक्षा सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 437"
+    },
+    {
+      "source": "《宝积经》",
+      "target": "रत्नकूट सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 438"
+    },
+    {
+      "source": "《大集大虚空藏菩萨所问经》",
+      "target": "महा-आकाशगर्भ बोधिसत्व परिपृच्छा सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 439"
+    },
+    {
+      "source": "《旧杂譬喻经》",
+      "target": "प्राचीन दृष्टांत सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 440"
+    },
+    {
+      "source": "《宗镜录》",
+      "target": "ज़ोंगजिंगलू",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 441"
+    },
+    {
+      "source": "《修心七要》耳传略释",
+      "target": "मन प्रशिक्षण के सात बिंदु की श्रवण व्याख्या",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 442"
+    },
+    {
+      "source": "《萨迦格言》",
+      "target": "सक्या सुभाषित",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 443"
+    },
+    {
+      "source": "般若经",
+      "target": "प्रज्ञापारमिता सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 444"
+    },
+    {
+      "source": "知足少欲",
+      "target": "संतोष और अल्प इच्छा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 445"
+    },
+    {
+      "source": "凡夫",
+      "target": "साधारण व्यक्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 446"
+    },
+    {
+      "source": "四大",
+      "target": "चार महाभूत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 447"
+    },
+    {
+      "source": "气脉明点",
+      "target": "वायु नाड़ी और बिंदु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 448"
+    },
+    {
+      "source": "风（气）",
+      "target": "वायु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 449"
+    },
+    {
+      "source": "等持",
+      "target": "समाधि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 450"
+    },
+    {
+      "source": "一地菩萨",
+      "target": "प्रथम भूमि बोधिसत्व",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 451"
+    },
+    {
+      "source": "乐受",
+      "target": "सुख वेदना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 452"
+    },
+    {
+      "source": "五根",
+      "target": "पाँच इंद्रियाँ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 453"
+    },
+    {
+      "source": "眼识",
+      "target": "चक्षु विज्ञान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 454"
+    },
+    {
+      "source": "耳识",
+      "target": "श्रोत्र विज्ञान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 455"
+    },
+    {
+      "source": "鼻识",
+      "target": "घ्राण विज्ञान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 456"
+    },
+    {
+      "source": "身识",
+      "target": "काय विज्ञान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 457"
+    },
+    {
+      "source": "世俗谛",
+      "target": "संवृति सत्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 458"
+    },
+    {
+      "source": "胜义谛",
+      "target": "परमार्थ सत्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 459"
+    },
+    {
+      "source": "四生",
+      "target": "चार प्रकार के जन्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 460"
+    },
+    {
+      "source": "自生",
+      "target": "स्वजन्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 461"
+    },
+    {
+      "source": "他生",
+      "target": "परजन्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 462"
+    },
+    {
+      "source": "共生",
+      "target": "उभयजन्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 463"
+    },
+    {
+      "source": "无因生",
+      "target": "अहेतुजन्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 464"
+    },
+    {
+      "source": "无分微尘",
+      "target": "अखंड सूक्ष्म परमाणु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 465"
+    },
+    {
+      "source": "心识刹那",
+      "target": "विज्ञान क्षण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 466"
+    },
+    {
+      "source": "无分刹那",
+      "target": "अखंड क्षण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 467"
+    },
+    {
+      "source": "石女儿",
+      "target": "बांझ स्त्री का पुत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 468"
+    },
+    {
+      "source": "大手印",
+      "target": "महामुद्रा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 469"
+    },
+    {
+      "source": "魔",
+      "target": "मार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 470"
+    },
+    {
+      "source": "大鹏（金翅鸟）",
+      "target": "गरुड़",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 471"
+    },
+    {
+      "source": "旁生",
+      "target": "तिर्यक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 472"
+    },
+    {
+      "source": "有实宗",
+      "target": "भाववादी मत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 473"
+    },
+    {
+      "source": "如梦如幻",
+      "target": "स्वप्न और माया",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 474"
+    },
+    {
+      "source": "圆寂",
+      "target": "देहावसान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 475"
+    },
+    {
+      "source": "法融入心",
+      "target": "धर्म का चित्त में समाहित होना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 476"
+    },
+    {
+      "source": "寂天菩萨",
+      "target": "शांतिदेव बोधिसत्व",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 477"
+    },
+    {
+      "source": "阿底峡尊者",
+      "target": "अतीश दीपंकर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 478"
+    },
+    {
+      "source": "梦窗国师",
+      "target": "मुसो कोकुशी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 479"
+    },
+    {
+      "source": "圆观",
+      "target": "युआनगुआन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 480"
+    },
+    {
+      "source": "圆音",
+      "target": "युआनयिन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 481"
+    },
+    {
+      "source": "喇荣（五明佛学院）",
+      "target": "लारुंग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 482"
+    },
+    {
+      "source": "权力在他手 头发挂树上",
+      "target": "अधिकार दूसरे के हाथ में बाल पेड़ पर अटके",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 483"
+    },
+    {
+      "source": "天神劳累 鬼魅烦恼 自己痛苦",
+      "target": "देवता थके भूत-प्रेत व्यथित स्वयं दुखी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 484"
+    },
+    {
+      "source": "泥菩萨过河 自身难保",
+      "target": "मिट्टी का बोधिसत्व नदी पार करे स्वयं को भी बचा नहीं सकता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 485"
+    },
+    {
+      "source": "耍坝子",
+      "target": "पिकनिक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 486"
+    },
+    {
+      "source": "调柔",
+      "target": "प्रशमता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 487"
+    },
+    {
+      "source": "萨迦耶见",
+      "target": "सत्काय दृष्टि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 488"
+    },
+    {
+      "source": "轻安",
+      "target": "प्रश्रब्धि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 489"
+    },
+    {
+      "source": "轻安等持",
+      "target": "प्रश्रब्धि-समाधि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 490"
+    },
+    {
+      "source": "噶当派",
+      "target": "कदम्पा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 491"
+    },
+    {
+      "source": "噶当派大德",
+      "target": "कदम्पा महाविद्वान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 492"
+    },
+    {
+      "source": "世间八法",
+      "target": "अष्टलोकधर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 493"
+    },
+    {
+      "source": "八风",
+      "target": "अष्टलोकधर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 494"
+    },
+    {
+      "source": "苦受",
+      "target": "दुःख वेदना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 495"
+    },
+    {
+      "source": "南卓林寺",
+      "target": "नामड्रोलिंग बौद्ध संस्थान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 496"
+    },
+    {
+      "source": "南卓佛学院",
+      "target": "नामड्रोलिंग बौद्ध संस्थान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 497"
+    },
+    {
+      "source": "萨玛雅",
+      "target": "समय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 498"
+    },
+    {
+      "source": "居士",
+      "target": "उपासक / उपासिका",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 499"
+    },
+    {
+      "source": "尼众",
+      "target": "भिक्षुणी संघ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 500"
+    },
+    {
+      "source": "菩提迦耶",
+      "target": "बोधगया",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 501"
+    },
+    {
+      "source": "拘尸那罗",
+      "target": "कुशीनगर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 502"
+    },
+    {
+      "source": "我执",
+      "target": "आत्मग्राह",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 503"
+    },
+    {
+      "source": "利他心",
+      "target": "परोपकार की भावना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 504"
+    },
+    {
+      "source": "生老病死",
+      "target": "जन्म जरा व्याधि और मरण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 505"
+    },
+    {
+      "source": "究竟安乐",
+      "target": "परम सुख",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 506"
+    },
+    {
+      "source": "菩提本性",
+      "target": "बोधि का स्वभाव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 507"
+    },
+    {
+      "source": "内心平静",
+      "target": "आंतरिक शांति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 508"
+    },
+    {
+      "source": "自相续",
+      "target": "चित्त-संतान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 509"
+    },
+    {
+      "source": "发心清净",
+      "target": "शुद्ध भावना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 510"
+    },
+    {
+      "source": "暂时利益",
+      "target": "अस्थायी लाभ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 511"
+    },
+    {
+      "source": "修行增上",
+      "target": "साधना की उन्नति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 512"
+    },
+    {
+      "source": "了义",
+      "target": "नीतार्थ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 513"
+    },
+    {
+      "source": "不了义",
+      "target": "नेयार्थ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 514"
+    },
+    {
+      "source": "密意",
+      "target": "गूढ़ आशय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 515"
+    },
+    {
+      "source": "意趣",
+      "target": "अभिप्राय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 516"
+    },
+    {
+      "source": "六边四理",
+      "target": "षट्कोटि और चतुर्युक्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 517"
+    },
+    {
+      "source": "传承上师",
+      "target": "परंपरा के गुरु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 518"
+    },
+    {
+      "source": "依止善知识",
+      "target": "कल्याणमित्र का आश्रय लेना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 519"
+    },
+    {
+      "source": "窍诀引导",
+      "target": "मर्मोपदेश और मार्गदर्शन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 520"
+    },
+    {
+      "source": "北传佛教",
+      "target": "उत्तरी बौद्ध धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 521"
+    },
+    {
+      "source": "南传佛教",
+      "target": "दक्षिणी बौद्ध धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 522"
+    },
+    {
+      "source": "汉地",
+      "target": "चीन का हान क्षेत्र / हान क्षेत्र",
+      "note": "按整份字幕判断：首次使用 चीन का हान क्षेत्र；后续使用 हान क्षेत्र。target 中的斜杠表示两种用法，不输出斜杠。依据专业版 v5 第三节。",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 523"
+    },
+    {
+      "source": "色拉康卓空行母",
+      "target": "सेरा खांड्रो",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 524"
+    },
+    {
+      "source": "玛尔巴罗扎",
+      "target": "मार्पा लोत्सावा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 525"
+    },
+    {
+      "source": "龙钦巴",
+      "target": "लोंगचेनपा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 526"
+    },
+    {
+      "source": "革玛燃匝",
+      "target": "कुमाराराज",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 527"
+    },
+    {
+      "source": "托嘎如意宝",
+      "target": "तोगा चिन्तामणि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 528"
+    },
+    {
+      "source": "班玛登德/白玛灯登",
+      "target": "पेमा दुदुल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 529"
+    },
+    {
+      "source": "门措上师",
+      "target": "मुम्त्सो गुरु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 530"
+    },
+    {
+      "source": "全知麦彭",
+      "target": "सर्वज्ञ मिफम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 531"
+    },
+    {
+      "source": "次第",
+      "target": "क्रम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 532"
+    },
+    {
+      "source": "苦行",
+      "target": "तपस्या",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 533"
+    },
+    {
+      "source": "加行",
+      "target": "प्रारंभिक साधना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 534"
+    },
+    {
+      "source": "末法时代",
+      "target": "अंतिम धर्मकाल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 535"
+    },
+    {
+      "source": "讲学院",
+      "target": "शास्त्र विद्यालय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 536"
+    },
+    {
+      "source": "修行院",
+      "target": "साधना आश्रम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 537"
+    },
+    {
+      "source": "坛城",
+      "target": "मंडल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 538"
+    },
+    {
+      "source": "大幻化网坛城",
+      "target": "महामायाजाल मंडल",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 539"
+    },
+    {
+      "source": "极乐法会",
+      "target": "सुखावती पूजा सभा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 540"
+    },
+    {
+      "source": "供灯法会",
+      "target": "दीपदान सभा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 541"
+    },
+    {
+      "source": "哈达",
+      "target": "खादा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 542"
+    },
+    {
+      "source": "观音心咒",
+      "target": "अवलोकितेश्वर का हृदय मंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 543"
+    },
+    {
+      "source": "文殊心咒",
+      "target": "मंजुश्री का हृदय मंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 544"
+    },
+    {
+      "source": "南无阿弥陀佛",
+      "target": "नमो अमिताभ बुद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 545"
+    },
+    {
+      "source": "大智文殊师利菩萨",
+      "target": "महाज्ञानी मंजुश्री",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 546"
+    },
+    {
+      "source": "利根",
+      "target": "तीक्ष्णेन्द्रिय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 547"
+    },
+    {
+      "source": "根基",
+      "target": "आध्यात्मिक क्षमता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 548"
+    },
+    {
+      "source": "持咒",
+      "target": "मंत्र-जप",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 549"
+    },
+    {
+      "source": "意乐",
+      "target": "अभिरुचि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 550"
+    },
+    {
+      "source": "以心传心",
+      "target": "मन से मन में प्रेषण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 551"
+    },
+    {
+      "source": "正念禅修",
+      "target": "सम्यक् स्मृति ध्यान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 552"
+    },
+    {
+      "source": "往生净土",
+      "target": "शुद्ध बुद्धक्षेत्र में जन्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 553"
+    },
+    {
+      "source": "四大不调",
+      "target": "चार महाभूतों का असंतुलन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 554"
+    },
+    {
+      "source": "无有自性",
+      "target": "निःस्वभाव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 555"
+    },
+    {
+      "source": "心病",
+      "target": "मानसिक व्याधि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 556"
+    },
+    {
+      "source": "心结",
+      "target": "मानसिक ग्रंथि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 557"
+    },
+    {
+      "source": "无欲无求",
+      "target": "निष्काम निरपेक्षता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 558"
+    },
+    {
+      "source": "禅宗",
+      "target": "चान संप्रदाय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 559"
+    },
+    {
+      "source": "学会",
+      "target": "बौद्ध अध्ययन संस्था",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 560"
+    },
+    {
+      "source": "大恩上师",
+      "target": "महाकृपालु गुरु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 561"
+    },
+    {
+      "source": "扎西德勒",
+      "target": "तशि देलेक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 562"
+    },
+    {
+      "source": "巴楚仁波切",
+      "target": "पत्रुल रिनपोछे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 563"
+    },
+    {
+      "source": "无我",
+      "target": "अनात्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 564"
+    },
+    {
+      "source": "证悟无我",
+      "target": "अनात्म का साक्षात्कार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 565"
+    },
+    {
+      "source": "诸行无常",
+      "target": "सर्वे संस्काराः अनित्याः",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 566"
+    },
+    {
+      "source": "甚深法义",
+      "target": "गहन धर्मार्थ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 567"
+    },
+    {
+      "source": "自性",
+      "target": "स्वभाव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 568"
+    },
+    {
+      "source": "苦性",
+      "target": "दुःख-स्वभाव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 569"
+    },
+    {
+      "source": "习气",
+      "target": "वासना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 570"
+    },
+    {
+      "source": "嗔心",
+      "target": "द्वेष चित्त",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 571"
+    },
+    {
+      "source": "善心",
+      "target": "शुभ चित्त",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 572"
+    },
+    {
+      "source": "功德相",
+      "target": "पुण्य के लक्षण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 573"
+    },
+    {
+      "source": "造业",
+      "target": "कर्म संचय करना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 574"
+    },
+    {
+      "source": "增上",
+      "target": "उन्नति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 575"
+    },
+    {
+      "source": "弘法",
+      "target": "धर्म प्रसार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 576"
+    },
+    {
+      "source": "弘扬佛法",
+      "target": "बौद्ध धर्म का प्रसार करना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 577"
+    },
+    {
+      "source": "正道",
+      "target": "सम्यक् मार्ग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 578"
+    },
+    {
+      "source": "还俗",
+      "target": "गृहस्थ जीवन में वापसी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 579"
+    },
+    {
+      "source": "舍俗出家",
+      "target": "गृहस्थ जीवन छोड़कर प्रव्रज्या ग्रहण करना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 580"
+    },
+    {
+      "source": "僧众",
+      "target": "संघ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 581"
+    },
+    {
+      "source": "住持",
+      "target": "विहाराध्यक्ष",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 582"
+    },
+    {
+      "source": "舍己为人",
+      "target": "परोपकार के लिए आत्म-त्याग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 583"
+    },
+    {
+      "source": "热贡",
+      "target": "रेबगोंग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 584"
+    },
+    {
+      "source": "金光明沙",
+      "target": "सुवर्णप्रभास रेत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 585"
+    },
+    {
+      "source": "毗卢七法",
+      "target": "वैरोचन के सप्तधर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 586"
+    },
+    {
+      "source": "胜观",
+      "target": "विपश्यना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 587"
+    },
+    {
+      "source": "放生",
+      "target": "प्राणी मुक्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 588"
+    },
+    {
+      "source": "无明",
+      "target": "अविद्या",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 589"
+    },
+    {
+      "source": "无明烦恼",
+      "target": "अविद्याजनित क्लेश",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 590"
+    },
+    {
+      "source": "前辈大德",
+      "target": "पूर्ववर्ती सिद्धाचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 591"
+    },
+    {
+      "source": "本觉",
+      "target": "रिग्पा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 592"
+    },
+    {
+      "source": "《大乘宝王经》",
+      "target": "कारण्डव्यूह सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 593"
+    },
+    {
+      "source": "《楞严经》",
+      "target": "शूरंगम सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 594"
+    },
+    {
+      "source": "《心经》",
+      "target": "प्रज्ञापारमिता हृदय सूत्र / हृदय सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 595"
+    },
+    {
+      "source": "《三摩地王经》",
+      "target": "समाधिराज सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 596"
+    },
+    {
+      "source": "《普门品》",
+      "target": "समन्तमुख परिवर्त",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 597"
+    },
+    {
+      "source": "《初中末善语》",
+      "target": "आदि-मध्य-अन्त शुभ वचन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 598"
+    },
+    {
+      "source": "经典",
+      "target": "सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 599"
+    },
+    {
+      "source": "大藏经",
+      "target": "त्रिपिटक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 600"
+    },
+    {
+      "source": "六字真言",
+      "target": "षडक्षर महामंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 601"
+    },
+    {
+      "source": "六字大明咒",
+      "target": "षडक्षर महामंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 602"
+    },
+    {
+      "source": "嗡玛呢巴美吽",
+      "target": "ॐ मणि पद्मे हूँ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 603"
+    },
+    {
+      "source": "百字明",
+      "target": "वज्रसत्व शतक्षर मंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 604"
+    },
+    {
+      "source": "莲师心咒",
+      "target": "गुरु पद्मसंभव का हृदय मंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 605"
+    },
+    {
+      "source": "密咒",
+      "target": "गुह्य मंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 606"
+    },
+    {
+      "source": "心咒",
+      "target": "हृदय मंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 607"
+    },
+    {
+      "source": "四臂观音",
+      "target": "चतुर्भुज अवलोकितेश्वर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 608"
+    },
+    {
+      "source": "千手千眼观世音菩萨",
+      "target": "सहस्रभुज सहस्रनेत्र अवलोकितेश्वर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 609"
+    },
+    {
+      "source": "南无观世音菩萨",
+      "target": "नमो अवलोकितेश्वर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 610"
+    },
+    {
+      "source": "观世音",
+      "target": "अवलोकितेश्वर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 611"
+    },
+    {
+      "source": "闻思",
+      "target": "श्रवण-मनन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 612"
+    },
+    {
+      "source": "念经",
+      "target": "सूत्र पाठ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 613"
+    },
+    {
+      "source": "仪轨",
+      "target": "अनुष्ठान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 614"
+    },
+    {
+      "source": "会供",
+      "target": "गणचक्र पूजा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 615"
+    },
+    {
+      "source": "功课",
+      "target": "नित्य पाठ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 616"
+    },
+    {
+      "source": "生圆次第",
+      "target": "उत्पत्तिक्रम-संपन्नक्रम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 617"
+    },
+    {
+      "source": "法门",
+      "target": "साधना पद्धति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 618"
+    },
+    {
+      "source": "戒律",
+      "target": "शील",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 619"
+    },
+    {
+      "source": "菩萨戒",
+      "target": "बोधिसत्व शील",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 620"
+    },
+    {
+      "source": "别解脱戒",
+      "target": "प्रातिमोक्ष शील",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 621"
+    },
+    {
+      "source": "密乘戒",
+      "target": "समय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 622"
+    },
+    {
+      "source": "正法",
+      "target": "सद्धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 623"
+    },
+    {
+      "source": "不退转",
+      "target": "अविनिवर्तनीय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 624"
+    },
+    {
+      "source": "神通",
+      "target": "अभिज्ञा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 625"
+    },
+    {
+      "source": "共业",
+      "target": "सामूहिक कर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 626"
+    },
+    {
+      "source": "苦难",
+      "target": "दुःख",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 627"
+    },
+    {
+      "source": "道心",
+      "target": "धर्म संकल्प",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 628"
+    },
+    {
+      "source": "大慈大悲",
+      "target": "महामैत्री और महाकरुणा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 629"
+    },
+    {
+      "source": "佛法",
+      "target": "बौद्ध धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 630"
+    },
+    {
+      "source": "修持",
+      "target": "साधना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 631"
+    },
+    {
+      "source": "人身",
+      "target": "मानव शरीर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 632"
+    },
+    {
+      "source": "成就",
+      "target": "सिद्धि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 633"
+    },
+    {
+      "source": "喇嘛",
+      "target": "लामा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 634"
+    },
+    {
+      "source": "佛子",
+      "target": "जिनपुत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 635"
+    },
+    {
+      "source": "仁波切",
+      "target": "रिनपोछे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 636"
+    },
+    {
+      "source": "转经轮",
+      "target": "मणि चक्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 637"
+    },
+    {
+      "source": "念珠",
+      "target": "जपमाला",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 638"
+    },
+    {
+      "source": "法会",
+      "target": "धर्म सभा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 639"
+    },
+    {
+      "source": "僧衣",
+      "target": "भिक्षु वस्त्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 640"
+    },
+    {
+      "source": "大乘",
+      "target": "महायान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 641"
+    },
+    {
+      "source": "小乘",
+      "target": "श्रावकयान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 642"
+    },
+    {
+      "source": "耳根圆通",
+      "target": "श्रोत्रेन्द्रिय संपूर्ण अवबोध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 643"
+    },
+    {
+      "source": "康区",
+      "target": "खाम क्षेत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 644"
+    },
+    {
+      "source": "松赞干布",
+      "target": "सोंग्त्सेन गम्पो",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 645"
+    },
+    {
+      "source": "列绕朗巴",
+      "target": "लेरब लिंग्पा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 646"
+    },
+    {
+      "source": "伏藏大师",
+      "target": "तेरतोन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 647"
+    },
+    {
+      "source": "种子咒",
+      "target": "बीज मंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 648"
+    },
+    {
+      "source": "身语意",
+      "target": "काय-वाक्-चित्त",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 649"
+    },
+    {
+      "source": "如意宝",
+      "target": "चिन्तामणि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 650"
+    },
+    {
+      "source": "摩尼宝",
+      "target": "चिन्तामणि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 651"
+    },
+    {
+      "source": "唐卡",
+      "target": "थंगका",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 652"
+    },
+    {
+      "source": "亡者",
+      "target": "मृतक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 653"
+    },
+    {
+      "source": "经旗",
+      "target": "प्रार्थना ध्वज",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 654"
+    },
+    {
+      "source": "玛尼石",
+      "target": "मणि पत्थर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 655"
+    },
+    {
+      "source": "护身符",
+      "target": "रक्षा कवच",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 656"
+    },
+    {
+      "source": "善缘",
+      "target": "शुभ संबंध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 657"
+    },
+    {
+      "source": "共修",
+      "target": "सामूहिक साधना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 658"
+    },
+    {
+      "source": "清净",
+      "target": "विशुद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 659"
+    },
+    {
+      "source": "化身",
+      "target": "निर्माणकाय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 660"
+    },
+    {
+      "source": "安居",
+      "target": "वर्षावास",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 661"
+    },
+    {
+      "source": "观音庙",
+      "target": "अवलोकितेश्वर मंदिर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 662"
+    },
+    {
+      "source": "密乘",
+      "target": "वज्रयान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 663"
+    },
+    {
+      "source": "名号",
+      "target": "नाम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 664"
+    },
+    {
+      "source": "《八大菩萨传》",
+      "target": "अष्ट महाबोधिसत्व चरित",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 665"
+    },
+    {
+      "source": "《释尊仪轨》",
+      "target": "शाक्यमुनि साधना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 666"
+    },
+    {
+      "source": "《宝箧经》",
+      "target": "रत्नकरण्ड सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 667"
+    },
+    {
+      "source": "《玛尼全集》",
+      "target": "मणि कबुम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 668"
+    },
+    {
+      "source": "《不忘》",
+      "target": "अविस्मरण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 669"
+    },
+    {
+      "source": "阿弥陀",
+      "target": "अमिताभ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 670"
+    },
+    {
+      "source": "金刚萨埵",
+      "target": "वज्रसत्व",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 671"
+    },
+    {
+      "source": "金刚萨埵心咒",
+      "target": "वज्रसत्व हृदय मंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 672"
+    },
+    {
+      "source": "嗡班匝萨埵吽",
+      "target": "ॐ वज्र सत्व हूँ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 673"
+    },
+    {
+      "source": "嗡阿Ra巴匝那德",
+      "target": "ॐ अ र प च न ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 674"
+    },
+    {
+      "source": "《文殊真实名经》",
+      "target": "मंजुश्रीनामसंगीति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 675"
+    },
+    {
+      "source": "无漏",
+      "target": "अनास्रव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 676"
+    },
+    {
+      "source": "教法",
+      "target": "धर्म-शिक्षा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 677"
+    },
+    {
+      "source": "证法",
+      "target": "अनुभूत धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 678"
+    },
+    {
+      "source": "受戒",
+      "target": "शील ग्रहण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 679"
+    },
+    {
+      "source": "极地约嘎",
+      "target": "यांग ति योग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 680"
+    },
+    {
+      "source": "阿底约嘎",
+      "target": "अति योग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 681"
+    },
+    {
+      "source": "散乱",
+      "target": "विक्षेप",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 682"
+    },
+    {
+      "source": "慈善",
+      "target": "सेवा कार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 683"
+    },
+    {
+      "source": "《你的脆弱很正常》",
+      "target": "आपकी कमज़ोरी बहुत सामान्य है",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 684"
+    },
+    {
+      "source": "三世诸佛",
+      "target": "त्रिकाल के बुद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 685"
+    },
+    {
+      "source": "观想",
+      "target": "भावना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 686"
+    },
+    {
+      "source": "五台山",
+      "target": "वूताईशान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 687"
+    },
+    {
+      "source": "马尔康",
+      "target": "बारखाम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 688"
+    },
+    {
+      "source": "永明延寿大师",
+      "target": "योंगमिंग यानशोउ आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 689"
+    },
+    {
+      "source": "梦参老和尚",
+      "target": "मेंगचान वृद्ध आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 690"
+    },
+    {
+      "source": "星云大师",
+      "target": "शिंगयुन आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 691"
+    },
+    {
+      "source": "天息灾",
+      "target": "देवशान्तिक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 692"
+    },
+    {
+      "source": "戒疤",
+      "target": "शील चिह्न",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 693"
+    },
+    {
+      "source": "石刻玛尼",
+      "target": "मणि शिलालेख",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 694"
+    },
+    {
+      "source": "生起次第",
+      "target": "उत्पत्तिक्रम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 695"
+    },
+    {
+      "source": "圆满次第",
+      "target": "संपन्नक्रम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 696"
+    },
+    {
+      "source": "缘起",
+      "target": "प्रतीत्यसमुत्पाद",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 697"
+    },
+    {
+      "source": "十二缘起",
+      "target": "प्रतीत्यसमुत्पाद के बारह अंग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 698"
+    },
+    {
+      "source": "五蕴",
+      "target": "पंच स्कंध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 699"
+    },
+    {
+      "source": "转法轮",
+      "target": "धर्मचक्र प्रवर्तन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 700"
+    },
+    {
+      "source": "初转法轮",
+      "target": "प्रथम धर्मचक्र प्रवर्तन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 701"
+    },
+    {
+      "source": "二转法轮",
+      "target": "द्वितीय धर्मचक्र प्रवर्तन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 702"
+    },
+    {
+      "source": "三转法轮",
+      "target": "तृतीय धर्मचक्र प्रवर्तन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 703"
+    },
+    {
+      "source": "五无间罪",
+      "target": "पाँच आनन्तर्य पाप",
+      "note": "2026-11-30 用户确认更正拼写 अनन्तर्य→आनन्तर्य（ānantarya）",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 704"
+    },
+    {
+      "source": "近五无间罪",
+      "target": "पाँच आनन्तर्य पापों के निकट पाप",
+      "note": "2026-11-30 用户确认随“五无间罪”更正拼写",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 705"
+    },
+    {
+      "source": "江玛佛学院",
+      "target": "जांगमा बौद्ध विद्यापीठ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 706"
+    },
+    {
+      "source": "乔美仁波切",
+      "target": "चोग्मे रिनपोछे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 707"
+    },
+    {
+      "source": "明妃",
+      "target": "विद्या सहचरी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 708"
+    },
+    {
+      "source": "阿阇黎",
+      "target": "आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 709"
+    },
+    {
+      "source": "金刚阿阇黎",
+      "target": "वज्र आचार्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 710"
+    },
+    {
+      "source": "螺髻梵天",
+      "target": "शिखी ब्रह्मा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 711"
+    },
+    {
+      "source": "龙钦心滴",
+      "target": "लोंगचेन न्यिंगथिग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 712"
+    },
+    {
+      "source": "七宝藏",
+      "target": "सप्त रत्न कोष",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 713"
+    },
+    {
+      "source": "即生成就",
+      "target": "इसी जन्म में सिद्धि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 714"
+    },
+    {
+      "source": "即生成佛",
+      "target": "इसी जन्म में बुद्धत्व प्राप्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 715"
+    },
+    {
+      "source": "方便道",
+      "target": "उपाय मार्ग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 716"
+    },
+    {
+      "source": "开许",
+      "target": "अनुमति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 717"
+    },
+    {
+      "source": "四依",
+      "target": "चार निर्भरताएँ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 718"
+    },
+    {
+      "source": "《维摩诘经》",
+      "target": "विमलकीर्ति निर्देश सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 719"
+    },
+    {
+      "source": "《般舟三昧经》",
+      "target": "प्रत्युत्पन्न बुद्ध संमुखावस्थित समाधि सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 720"
+    },
+    {
+      "source": "《苏悉地经》",
+      "target": "सुसिद्धि सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 721"
+    },
+    {
+      "source": "《大日经》",
+      "target": "महावैरोचन सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 722"
+    },
+    {
+      "source": "《金刚顶经》",
+      "target": "वज्रशिखर सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 723"
+    },
+    {
+      "source": "宗喀巴",
+      "target": "ज़ोंगखापा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 724"
+    },
+    {
+      "source": "虚云老和尚",
+      "target": "शूयुन वृद्ध भिक्षु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 725"
+    },
+    {
+      "source": "汉族",
+      "target": "हान जाति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 726"
+    },
+    {
+      "source": "藏族",
+      "target": "तिब्बती जाति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 727"
+    },
+    {
+      "source": "佛教徒",
+      "target": "बौद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 728"
+    },
+    {
+      "source": "《法句经》",
+      "target": "धम्मपद",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 729"
+    },
+    {
+      "source": "《优陀那经》",
+      "target": "उदानवर्ग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 730"
+    },
+    {
+      "source": "讲义",
+      "target": "व्याख्या-ग्रंथ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 731"
+    },
+    {
+      "source": "注释",
+      "target": "टिप्पणी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 732"
+    },
+    {
+      "source": "注疏",
+      "target": "टीका / टीका-ग्रंथ",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 733"
+    },
+    {
+      "source": "和尚",
+      "target": "भिक्षु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 734"
+    },
+    {
+      "source": "《多哈道歌》",
+      "target": "दोहाकोश",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 735"
+    },
+    {
+      "source": "《一子续》",
+      "target": "एकपुत्र तंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 736"
+    },
+    {
+      "source": "《胜利道歌》",
+      "target": "विजय गीत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 737"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "target": "गुण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 738"
+    },
+    {
+      "source": "律典 / 毗奈耶",
+      "target": "विनय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 739"
+    },
+    {
+      "source": "佛陀入灭（般涅槃）",
+      "target": "परिनिर्वाण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 740"
+    },
+    {
+      "source": "具髻梵天",
+      "target": "शिखी ब्रह्मा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 741"
+    },
+    {
+      "source": "缘（因缘之缘）",
+      "target": "प्रत्यय",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 742"
+    },
+    {
+      "source": "主因",
+      "target": "मुख्य कारण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 743"
+    },
+    {
+      "source": "近取因",
+      "target": "उपादान कारण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 744"
+    },
+    {
+      "source": "本质因",
+      "target": "मूलभूत कारण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 745"
+    },
+    {
+      "source": "爱（十二缘起支）",
+      "target": "तृष्णा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 746"
+    },
+    {
+      "source": "诸法无我",
+      "target": "सभी धर्म अनात्म हैं",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 747"
+    },
+    {
+      "source": "心识",
+      "target": "चेतना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 748"
+    },
+    {
+      "source": "本来面目",
+      "target": "मूल स्वरूप",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 749"
+    },
+    {
+      "source": "法界",
+      "target": "धर्मधातु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 750"
+    },
+    {
+      "source": "名言",
+      "target": "व्यवहार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 751"
+    },
+    {
+      "source": "名言量",
+      "target": "व्यावहारिक प्रमाण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 752"
+    },
+    {
+      "source": "胜义量",
+      "target": "परमार्थ प्रमाण",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 753"
+    },
+    {
+      "source": "现量",
+      "target": "प्रत्यक्ष",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 754"
+    },
+    {
+      "source": "常法",
+      "target": "नित्य धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 755"
+    },
+    {
+      "source": "无常法",
+      "target": "अनित्य धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 756"
+    },
+    {
+      "source": "有实法",
+      "target": "भावरूप धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 757"
+    },
+    {
+      "source": "无实法",
+      "target": "अभावरूप धर्म",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 758"
+    },
+    {
+      "source": "俱生智慧",
+      "target": "सहज प्रज्ञा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 759"
+    },
+    {
+      "source": "俱生大乐智慧",
+      "target": "सहज महासुख की प्रज्ञा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 760"
+    },
+    {
+      "source": "真如",
+      "target": "तथता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 761"
+    },
+    {
+      "source": "隐蔽分",
+      "target": "परोक्ष",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 762"
+    },
+    {
+      "source": "二取",
+      "target": "ग्राहक और ग्राह्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 763"
+    },
+    {
+      "source": "能取所取",
+      "target": "ग्राहक और ग्राह्य",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 764"
+    },
+    {
+      "source": "离戏",
+      "target": "प्रपंच से परे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 765"
+    },
+    {
+      "source": "离边",
+      "target": "अंतों से परे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 766"
+    },
+    {
+      "source": "离八边离四边",
+      "target": "आठ और चार अंतों से परे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 767"
+    },
+    {
+      "source": "双运",
+      "target": "युगनद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 768"
+    },
+    {
+      "source": "现空无二",
+      "target": "प्रकटन और शून्यता की अभिन्नता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 769"
+    },
+    {
+      "source": "光明（心性光明）",
+      "target": "प्रभास्वरता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 770"
+    },
+    {
+      "source": "本来清净",
+      "target": "आद्य विशुद्धता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 771"
+    },
+    {
+      "source": "发菩提心",
+      "target": "बोधिचित्त उत्पन्न करना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 772"
+    },
+    {
+      "source": "发大乘心",
+      "target": "बोधिचित्त उत्पन्न करना",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 773"
+    },
+    {
+      "source": "刹土",
+      "target": "बुद्धक्षेत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 774"
+    },
+    {
+      "source": "佛土",
+      "target": "बुद्धक्षेत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 775"
+    },
+    {
+      "source": "授记",
+      "target": "भविष्यवाणी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 776"
+    },
+    {
+      "source": "心魔",
+      "target": "मन का मार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 777"
+    },
+    {
+      "source": "末学",
+      "target": "अल्पज्ञ साधक / साधिका",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 778"
+    },
+    {
+      "source": "本师",
+      "target": "शास्ता",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 779"
+    },
+    {
+      "source": "修法仪轨",
+      "target": "साधना-विधि",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 780"
+    },
+    {
+      "source": "六道轮回",
+      "target": "छह गतियों का संसार",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 781"
+    },
+    {
+      "source": "祖师（禅宗）",
+      "target": "कुलगुरु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 782"
+    },
+    {
+      "source": "萨绕哈巴",
+      "target": "सरहपा",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 783"
+    },
+    {
+      "source": "中箭（萨绕哈巴别称）",
+      "target": "लक्ष्यभेदी",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 784"
+    },
+    {
+      "source": "自生金刚（第三世噶玛巴）",
+      "target": "रंगजुंग दोर्जे",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 785"
+    },
+    {
+      "source": "法称论师",
+      "target": "आचार्य धर्मकीर्ति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 786"
+    },
+    {
+      "source": "大自在天",
+      "target": "महेश्वर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 787"
+    },
+    {
+      "source": "赤松德赞",
+      "target": "त्रिसोंग देत्सेन",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 788"
+    },
+    {
+      "source": "六祖惠能",
+      "target": "छठे चान कुलगुरु हुइनेंग",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 789"
+    },
+    {
+      "source": "五祖",
+      "target": "पाँचवें चान कुलगुरु",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 790"
+    },
+    {
+      "source": "鸠摩罗什",
+      "target": "कुमारजीव",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 791"
+    },
+    {
+      "source": "须菩提",
+      "target": "सुभूति",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 792"
+    },
+    {
+      "source": "燃灯佛",
+      "target": "दीपंकर बुद्ध",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 793"
+    },
+    {
+      "source": "娑婆世界",
+      "target": "सहा लोक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 794"
+    },
+    {
+      "source": "极乐世界",
+      "target": "सुखावती",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 795"
+    },
+    {
+      "source": "琉璃世界",
+      "target": "वैडूर्य लोक",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 796"
+    },
+    {
+      "source": "须弥山",
+      "target": "सुमेरु पर्वत",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 797"
+    },
+    {
+      "source": "阿修罗",
+      "target": "असुर",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 798"
+    },
+    {
+      "source": "南赡部洲",
+      "target": "दक्षिण जम्बूद्वीप",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 799"
+    },
+    {
+      "source": "《心性休息》",
+      "target": "चित्त के स्वभाव में विश्राम",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 800"
+    },
+    {
+      "source": "《大车疏》",
+      "target": "महारथ व्याख्या",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 801"
+    },
+    {
+      "source": "《大手印发愿文》",
+      "target": "महामुद्रा प्रणिधान",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 802"
+    },
+    {
+      "source": "《多哈道歌难释》",
+      "target": "दोहाकोश पञ्जिका",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 803"
+    },
+    {
+      "source": "《喜金刚》",
+      "target": "हेवज्र तंत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 804"
+    },
+    {
+      "source": "《六祖坛经》",
+      "target": "छठे चान कुलगुरु का मंच सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 805"
+    },
+    {
+      "source": "《华严经》",
+      "target": "बुद्धावतंसक सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 806"
+    },
+    {
+      "source": "《箭喻经》",
+      "target": "बाण दृष्टांत सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 807"
+    },
+    {
+      "source": "《龙王请问经》",
+      "target": "नागराज परिपृच्छा सूत्र",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 808"
+    },
+    {
+      "source": "应无所住而生其心",
+      "target": "कहीं भी टिके बिना चित्त उत्पन्न करना चाहिए",
+      "note": "",
+      "reference": "source/印地语术语表_20261111.csv，CSV 记录 809"
+    },
+    {
+      "source": "比丘",
+      "target": "भिक्षु",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "现行比丘专名词条及REF-JG13-002第十五品"
+    },
+    {
+      "source": "比丘戒",
+      "target": "भिक्षु शील",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "现行戒律=शील；REF-JG13-002第十五品"
+    },
+    {
+      "source": "福德",
+      "target": "पुण्य",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "现行功德=पुण्य；REF-JG13-001第十一品福德/功德同义叙述"
+    },
+    {
+      "source": "世尊",
+      "target": "भगवान",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "REF-JG13-001第十一品佛与须菩提问答；佛教尊称"
+    },
+    {
+      "source": "三千大千世界",
+      "target": "त्रिसाहस्र महासाहस्र लोकधातु",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "REF-JG13-001第十一品七宝布施段；佛教世界系统名称"
+    },
+    {
+      "source": "七宝",
+      "target": "सप्त रत्न",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "现行七宝藏=सप्त रत्न कोष；REF-JG13-001第十一品"
+    },
+    {
+      "source": "财布施",
+      "target": "आमिषदान",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "REF-JG13-001第十一品财布施与法布施对比段"
+    },
+    {
+      "source": "法布施",
+      "target": "धर्मदान",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "REF-JG13-001第十一品财布施与法布施对比段"
+    },
+    {
+      "source": "般若波罗蜜多",
+      "target": "प्रज्ञापारमिता",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "现行金刚般若波罗蜜经经名；REF-JG13-002经题"
+    },
+    {
+      "source": "智慧波罗蜜多",
+      "target": "प्रज्ञापारमिता",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "现行智慧=प्रज्ञा；REF-JG13-001第十一品智慧度"
+    },
+    {
+      "source": "善趣",
+      "target": "सुगति",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "REF-JG13-001第十一品引佛陀种性经"
+    },
+    {
+      "source": "菩提果位",
+      "target": "बोधि का फल पद",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "现行果位=फल पद；REF-JG13-001第十一品末段"
+    },
+    {
+      "source": "金刚语",
+      "target": "वज्र वचन",
+      "note": "2026-11-17 Codex（GPT-6）语义核验，未人工审定；允许必要词形变化",
+      "reference": "REF-JG13-001第十一品金刚语段；按原文比喻直译"
+    },
+    {
+      "source": "辞藻学",
+      "target": "अभिधानशास्त्र",
+      "note": "2026-11-19 用户校对确认，Claude（AI）提议；允许必要词形变化；小五明之一，异名之学，区别于诗学",
+      "reference": "REF-JG13-001第十一品「恒河」段；金刚经13-原画校对报告B3"
+    },
+    {
+      "source": "声明（五明之一）",
+      "target": "शब्दविद्या",
+      "note": "2026-11-19 用户校对确认，Claude（AI）提议；允许必要词形变化；声明学家译शब्दविद्या के विद्वान",
+      "reference": "REF-JG13-001第十一品「恒河」段；REF-JG13-003 #u19；校对报告B2"
+    },
+    {
+      "source": "《澄清宝珠论》",
+      "target": "केतक मणि शास्त्र",
+      "note": "2026-11-19 用户校对确认，Claude（AI）提议；允许必要词形变化；意译，对应Nor bu ke ta ka",
+      "reference": "金刚经13-原画校对报告B5"
+    },
+    {
+      "source": "一切智智",
+      "target": "सर्वज्ञज्ञान",
+      "note": "2026-11-19 用户校对确认，Claude（AI）提议；允许必要词形变化；对应sarvajñajñāna",
+      "reference": "金刚经13-原画校对报告C4"
+    },
+    {
+      "source": "佛学（指佛法教理）",
+      "target": "बौद्ध दर्शन",
+      "note": "2026-11-20 用户校对确认，Claude（AI）提议；允许必要词形变化；“佛学社”等机构名不适用",
+      "reference": "伦敦大学学院问答校对报告B1"
+    },
+    {
+      "source": "究竟（了义、终极）",
+      "target": "परम",
+      "note": "2026-11-20 用户校对确认，Claude（AI）提议；允许必要词形变化；参照究竟安乐→परम सुख",
+      "reference": "伦敦大学学院问答校对报告B3"
+    },
+    {
+      "source": "药师佛",
+      "target": "भैषज्यगुरु बुद्ध",
+      "note": "佛号简称，依原字幕不展开全称。",
+      "reference": "REF-KLDY02-002〈药师佛名号〉及〈药师佛心咒〉；主表《药师经》"
+    },
+    {
+      "source": "妄取",
+      "target": "मिथ्या ग्रहण",
+      "note": "2026-11-25 用户校对确认，Claude（AI）提议；允许必要词形变化；与“妄想执著→भ्रम आसक्ति”并用",
+      "reference": "苦乐道用02-v2校对报告A4；653、672—675"
+    },
+    {
+      "source": "业障病",
+      "target": "कर्मावरण से होने वाला रोग",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 12、39–49；来源区分见翻译报告"
+    },
+    {
+      "source": "金刚神",
+      "target": "वज्रधारी देव",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 25；来源区分见翻译报告"
+    },
+    {
+      "source": "阿耨多罗三藐三菩提",
+      "target": "अनुत्तर सम्यक्संबोधि",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 185；来源区分见翻译报告"
+    },
+    {
+      "source": "《极乐愿文》",
+      "target": "सुखावती प्रणिधान",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 190；来源区分见翻译报告"
+    },
+    {
+      "source": "《耳饰经》",
+      "target": "कर्णाभूषण सूत्र",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 191；来源区分见翻译报告"
+    },
+    {
+      "source": "《大乘密严经》",
+      "target": "महायान घनव्यूह सूत्र",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 207–222；来源区分见翻译报告"
+    },
+    {
+      "source": "《窍诀宝藏海》",
+      "target": "मर्मोपदेश रत्नकोष सागर",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 266；来源区分见翻译报告"
+    },
+    {
+      "source": "如理作意",
+      "target": "योनिशो मनसिकार",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 360、372、379；来源区分见翻译报告"
+    },
+    {
+      "source": "究竟通利",
+      "target": "पूरी तरह पारंगत होना",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 360、382–385；来源区分见翻译报告"
+    },
+    {
+      "source": "《金刚决疑》",
+      "target": "वज्रसूत्र की शंकाओं का समाधान",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 403；来源区分见翻译报告"
+    },
+    {
+      "source": "憨山大师",
+      "target": "आचार्य हानशान",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 403、421；来源区分见翻译报告"
+    },
+    {
+      "source": "大颠禅师",
+      "target": "दादियान चान आचार्य",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告C3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 433–436；来源区分见翻译报告"
+    },
+    {
+      "source": "义净",
+      "target": "इत्सिंग",
+      "note": "2026-11-30 用户校对确认（金刚经14-原画校对报告B3），Claude（AI）提议；允许必要词形变化",
+      "reference": "金刚经14-原画 364–368；来源区分见翻译报告"
+    },
+    {
+      "source": "萨迦派",
+      "target": "सक्या परंपरा",
+      "note": "2026-12-08 用户校对确认（金刚经15-原画校对报告B1），Claude（AI）提议；允许必要词形变化；与“《萨迦格言》→सक्या सुभाषित”拼写统一",
+      "reference": "金刚经15-原画 241、250；校对报告B1"
+    },
+    {
+      "source": "《四百论》",
+      "target": "चतुःशतक",
+      "note": "2026-12-08 用户校对确认（金刚经15-原画校对报告C1），Claude（AI）提议；允许必要词形变化",
+      "reference": "REF-JG15-001；47、405；《中观四百论》法尊译，第九品"
+    },
+    {
+      "source": "中阴",
+      "target": "अंतराभव",
+      "note": "2026-12-08 用户校对确认（金刚经15-原画校对报告C1），Claude（AI）提议；允许必要词形变化",
+      "reference": "REF-JG15-001；62–65；原字幕"
+    },
+    {
+      "source": "空行母",
+      "target": "डाकिनी",
+      "note": "2026-12-08 用户校对确认（金刚经15-原画校对报告C1），Claude（AI）提议；允许必要词形变化",
+      "reference": "REF-JG15-001；64；原字幕"
+    },
+    {
+      "source": "陈那",
+      "target": "दिङ्नाग",
+      "note": "2026-12-08 用户校对确认（金刚经15-原画校对报告C1），Claude（AI）提议；允许必要词形变化",
+      "reference": "REF-JG15-001；242；《现观庄严论总义》第253行"
+    },
+    {
+      "source": "《论语》",
+      "target": "कन्फ्यूशियस सूक्ति-संग्रह",
+      "note": "2026-12-09 用户校对确认（论语01校对报告C6），Claude（AI）提议；每课首次出现用全称 कन्फ्यूशियस सूक्ति-संग्रह，同课后续再次出现可简称 सूक्ति-संग्रह；依印地语已出版译本题名",
+      "reference": "论语01 3及后续；REF-LY01-02"
+    }
+  ],
+  "source_occurrences": {
+    "《入中论》": [
+      "193"
+    ],
+    "《白莲花论》": [
+      "317"
+    ],
+    "上师": [
+      "162"
+    ],
+    "业": [
+      "62",
+      "316"
+    ],
+    "业力": [
+      "62"
+    ],
+    "中观": [
+      "119"
+    ],
+    "众生": [
+      "62",
+      "135",
+      "136",
+      "137",
+      "186",
+      "205",
+      "221",
+      "390"
+    ],
+    "佛经": [
+      "219",
+      "223",
+      "243",
+      "255"
+    ],
+    "佛教": [
+      "6"
+    ],
+    "佛陀": [
+      "158",
+      "160",
+      "161",
+      "171",
+      "180",
+      "182",
+      "242",
+      "255",
+      "257"
+    ],
+    "凡夫人": [
+      "128",
+      "139"
+    ],
+    "出家": [
+      "397"
+    ],
+    "出家人": [
+      "397"
+    ],
+    "功德": [
+      "2",
+      "56",
+      "60",
+      "68",
+      "100",
+      "148",
+      "205",
+      "210",
+      "211",
+      "279",
+      "280",
+      "286",
+      "289",
+      "290",
+      "294",
+      "302",
+      "303",
+      "308",
+      "319",
+      "321",
+      "330",
+      "334",
+      "336",
+      "339",
+      "345",
+      "349",
+      "361",
+      "367",
+      "380",
+      "386",
+      "401",
+      "406"
+    ],
+    "因明": [
+      "284"
+    ],
+    "因缘": [
+      "162"
+    ],
+    "如来": [
+      "103",
+      "105",
+      "106",
+      "112",
+      "115",
+      "117",
+      "123",
+      "124",
+      "125",
+      "128",
+      "130",
+      "143",
+      "146",
+      "176",
+      "178",
+      "200",
+      "203",
+      "212",
+      "217",
+      "218",
+      "231"
+    ],
+    "妙色": [
+      "246"
+    ],
+    "对境": [
+      "138"
+    ],
+    "显现": [
+      "205",
+      "222"
+    ],
+    "智者": [
+      "190",
+      "195"
+    ],
+    "正见": [
+      "178"
+    ],
+    "法": [
+      "13",
+      "88",
+      "142",
+      "146",
+      "150",
+      "196",
+      "208",
+      "214",
+      "216",
+      "227",
+      "228",
+      "230",
+      "232",
+      "235",
+      "236",
+      "260",
+      "261",
+      "262",
+      "265",
+      "266",
+      "290",
+      "304",
+      "357",
+      "368",
+      "376"
+    ],
+    "相续": [
+      "221"
+    ],
+    "胜义": [
+      "119",
+      "122",
+      "172",
+      "199",
+      "258",
+      "260"
+    ],
+    "藏地": [
+      "341"
+    ],
+    "藏文": [
+      "393"
+    ],
+    "轮回": [
+      "145"
+    ],
+    "释迦牟尼佛": [
+      "110",
+      "153",
+      "155",
+      "174",
+      "209",
+      "276",
+      "331"
+    ],
+    "麦彭仁波切": [
+      "190",
+      "195"
+    ],
+    "《大智度论》": [
+      "189"
+    ],
+    "《金刚经》": [
+      "2",
+      "10",
+      "17",
+      "18",
+      "21",
+      "23",
+      "37",
+      "56",
+      "60",
+      "68",
+      "69",
+      "98",
+      "100",
+      "101",
+      "291",
+      "292",
+      "308",
+      "336",
+      "347",
+      "356",
+      "374",
+      "375",
+      "380",
+      "385",
+      "390",
+      "396",
+      "399",
+      "401",
+      "404"
+    ],
+    "菩萨": [
+      "141",
+      "221",
+      "245",
+      "329"
+    ],
+    "劫": [
+      "161"
+    ],
+    "转生": [
+      "57"
+    ],
+    "信心": [
+      "18"
+    ],
+    "布施": [
+      "161",
+      "272",
+      "278",
+      "282",
+      "283",
+      "288",
+      "290",
+      "296",
+      "297",
+      "298",
+      "299",
+      "300",
+      "301",
+      "303",
+      "304",
+      "311",
+      "319",
+      "320",
+      "322",
+      "324",
+      "326",
+      "327",
+      "329",
+      "330",
+      "332",
+      "333",
+      "334",
+      "360",
+      "367"
+    ],
+    "般若": [
+      "213"
+    ],
+    "执著": [
+      "135",
+      "144",
+      "170",
+      "171"
+    ],
+    "恒河": [
+      "272",
+      "278",
+      "283",
+      "288",
+      "301",
+      "333"
+    ],
+    "声闻": [
+      "128"
+    ],
+    "缘觉": [
+      "128"
+    ],
+    "论典": [
+      "197"
+    ],
+    "供养": [
+      "386"
+    ],
+    "《宝鬘论》": [
+      "193"
+    ],
+    "《现观庄严论》": [
+      "189"
+    ],
+    "寺院": [
+      "9"
+    ],
+    "禅师": [
+      "10",
+      "12",
+      "98"
+    ],
+    "作意": [
+      "394",
+      "395",
+      "398",
+      "400",
+      "403"
+    ],
+    "凡夫": [
+      "128",
+      "139"
+    ],
+    "等持": [
+      "92"
+    ],
+    "旁生": [
+      "57"
+    ],
+    "圆寂": [
+      "70",
+      "71",
+      "84"
+    ],
+    "居士": [
+      "397"
+    ],
+    "我执": [
+      "376"
+    ],
+    "了义": [
+      "167",
+      "223",
+      "387"
+    ],
+    "不了义": [
+      "387"
+    ],
+    "汉地": [
+      "81"
+    ],
+    "根基": [
+      "185"
+    ],
+    "习气": [
+      "136"
+    ],
+    "功德相": [
+      "336"
+    ],
+    "佛法": [
+      "227"
+    ],
+    "成就": [
+      "246"
+    ],
+    "仁波切": [
+      "190",
+      "195",
+      "371"
+    ],
+    "清净": [
+      "92",
+      "135",
+      "140",
+      "142",
+      "145",
+      "149",
+      "152",
+      "156",
+      "173",
+      "221"
+    ],
+    "化身": [
+      "207",
+      "209",
+      "250"
+    ],
+    "五蕴": [
+      "135",
+      "140"
+    ],
+    "讲义": [
+      "262"
+    ],
+    "名言": [
+      "126",
+      "149",
+      "151",
+      "157",
+      "173",
+      "241",
+      "249",
+      "254",
+      "256"
+    ],
+    "名言量": [
+      "157",
+      "173"
+    ],
+    "胜义量": [
+      "172"
+    ],
+    "刹土": [
+      "80",
+      "92"
+    ],
+    "本师": [
+      "153"
+    ],
+    "须菩提": [
+      "102",
+      "110",
+      "113",
+      "174",
+      "179",
+      "183",
+      "185",
+      "198",
+      "271",
+      "276",
+      "287"
+    ],
+    "《华严经》": [
+      "226",
+      "237"
+    ],
+    "福德": [
+      "162"
+    ],
+    "世尊": [
+      "104",
+      "114",
+      "134",
+      "184",
+      "198",
+      "252",
+      "253",
+      "388"
+    ],
+    "三千大千世界": [
+      "282"
+    ],
+    "七宝": [
+      "282"
+    ],
+    "财布施": [
+      "297",
+      "300"
+    ],
+    "法布施": [
+      "290",
+      "304"
+    ],
+    "如理作意": [
+      "394",
+      "395",
+      "398",
+      "400",
+      "403"
+    ]
+  },
+  "alignment": {
+    "1": {
+      "source_indices": [
+        "1",
+        "2"
+      ],
+      "note": "第1条先给出故事，第2条交代故事主题，连读对应原文开场。"
+    },
+    "2": {
+      "source_indices": [
+        "1",
+        "2"
+      ],
+      "note": "第1条先给出故事，第2条交代故事主题，连读对应原文开场。"
+    },
+    "3": {
+      "source_indices": [
+        "3"
+      ],
+      "note": ""
+    },
+    "4": {
+      "source_indices": [
+        "4"
+      ],
+      "note": ""
+    },
+    "5": {
+      "source_indices": [
+        "5"
+      ],
+      "note": ""
+    },
+    "6": {
+      "source_indices": [
+        "6"
+      ],
+      "note": ""
+    },
+    "7": {
+      "source_indices": [
+        "7"
+      ],
+      "note": ""
+    },
+    "8": {
+      "source_indices": [
+        "8"
+      ],
+      "note": ""
+    },
+    "9": {
+      "source_indices": [
+        "9"
+      ],
+      "note": ""
+    },
+    "10": {
+      "source_indices": [
+        "10"
+      ],
+      "note": ""
+    },
+    "11": {
+      "source_indices": [
+        "11"
+      ],
+      "note": ""
+    },
+    "12": {
+      "source_indices": [
+        "12"
+      ],
+      "note": ""
+    },
+    "13": {
+      "source_indices": [
+        "13"
+      ],
+      "note": ""
+    },
+    "14": {
+      "source_indices": [
+        "14"
+      ],
+      "note": ""
+    },
+    "15": {
+      "source_indices": [
+        "15"
+      ],
+      "note": ""
+    },
+    "16": {
+      "source_indices": [
+        "16"
+      ],
+      "note": ""
+    },
+    "17": {
+      "source_indices": [
+        "17"
+      ],
+      "note": ""
+    },
+    "18": {
+      "source_indices": [
+        "18"
+      ],
+      "note": ""
+    },
+    "19": {
+      "source_indices": [
+        "19"
+      ],
+      "note": ""
+    },
+    "20": {
+      "source_indices": [
+        "20"
+      ],
+      "note": ""
+    },
+    "21": {
+      "source_indices": [
+        "21"
+      ],
+      "note": ""
+    },
+    "22": {
+      "source_indices": [
+        "22"
+      ],
+      "note": ""
+    },
+    "23": {
+      "source_indices": [
+        "23"
+      ],
+      "note": ""
+    },
+    "24": {
+      "source_indices": [
+        "24"
+      ],
+      "note": ""
+    },
+    "25": {
+      "source_indices": [
+        "25"
+      ],
+      "note": ""
+    },
+    "26": {
+      "source_indices": [
+        "26"
+      ],
+      "note": ""
+    },
+    "27": {
+      "source_indices": [
+        "27"
+      ],
+      "note": ""
+    },
+    "28": {
+      "source_indices": [
+        "28"
+      ],
+      "note": ""
+    },
+    "29": {
+      "source_indices": [
+        "29"
+      ],
+      "note": ""
+    },
+    "30": {
+      "source_indices": [
+        "30"
+      ],
+      "note": ""
+    },
+    "31": {
+      "source_indices": [
+        "31"
+      ],
+      "note": ""
+    },
+    "32": {
+      "source_indices": [
+        "32"
+      ],
+      "note": ""
+    },
+    "33": {
+      "source_indices": [
+        "33"
+      ],
+      "note": ""
+    },
+    "34": {
+      "source_indices": [
+        "34"
+      ],
+      "note": ""
+    },
+    "35": {
+      "source_indices": [
+        "35"
+      ],
+      "note": ""
+    },
+    "36": {
+      "source_indices": [
+        "36"
+      ],
+      "note": ""
+    },
+    "37": {
+      "source_indices": [
+        "37"
+      ],
+      "note": ""
+    },
+    "38": {
+      "source_indices": [
+        "38"
+      ],
+      "note": ""
+    },
+    "39": {
+      "source_indices": [
+        "39"
+      ],
+      "note": ""
+    },
+    "40": {
+      "source_indices": [
+        "40"
+      ],
+      "note": ""
+    },
+    "41": {
+      "source_indices": [
+        "41"
+      ],
+      "note": ""
+    },
+    "42": {
+      "source_indices": [
+        "42"
+      ],
+      "note": ""
+    },
+    "43": {
+      "source_indices": [
+        "43"
+      ],
+      "note": ""
+    },
+    "44": {
+      "source_indices": [
+        "44"
+      ],
+      "note": ""
+    },
+    "45": {
+      "source_indices": [
+        "45"
+      ],
+      "note": ""
+    },
+    "46": {
+      "source_indices": [
+        "46"
+      ],
+      "note": ""
+    },
+    "47": {
+      "source_indices": [
+        "47"
+      ],
+      "note": ""
+    },
+    "48": {
+      "source_indices": [
+        "48"
+      ],
+      "note": ""
+    },
+    "49": {
+      "source_indices": [
+        "49"
+      ],
+      "note": ""
+    },
+    "50": {
+      "source_indices": [
+        "50"
+      ],
+      "note": ""
+    },
+    "51": {
+      "source_indices": [
+        "51"
+      ],
+      "note": ""
+    },
+    "52": {
+      "source_indices": [
+        "52"
+      ],
+      "note": ""
+    },
+    "53": {
+      "source_indices": [
+        "53"
+      ],
+      "note": ""
+    },
+    "54": {
+      "source_indices": [
+        "54"
+      ],
+      "note": ""
+    },
+    "55": {
+      "source_indices": [
+        "55"
+      ],
+      "note": ""
+    },
+    "56": {
+      "source_indices": [
+        "56"
+      ],
+      "note": ""
+    },
+    "57": {
+      "source_indices": [
+        "57"
+      ],
+      "note": ""
+    },
+    "58": {
+      "source_indices": [
+        "58"
+      ],
+      "note": ""
+    },
+    "59": {
+      "source_indices": [
+        "59"
+      ],
+      "note": ""
+    },
+    "60": {
+      "source_indices": [
+        "60"
+      ],
+      "note": ""
+    },
+    "61": {
+      "source_indices": [
+        "61"
+      ],
+      "note": ""
+    },
+    "62": {
+      "source_indices": [
+        "62"
+      ],
+      "note": ""
+    },
+    "63": {
+      "source_indices": [
+        "63"
+      ],
+      "note": ""
+    },
+    "64": {
+      "source_indices": [
+        "64"
+      ],
+      "note": ""
+    },
+    "65": {
+      "source_indices": [
+        "65"
+      ],
+      "note": ""
+    },
+    "66": {
+      "source_indices": [
+        "66"
+      ],
+      "note": ""
+    },
+    "67": {
+      "source_indices": [
+        "67"
+      ],
+      "note": ""
+    },
+    "68": {
+      "source_indices": [
+        "68"
+      ],
+      "note": ""
+    },
+    "69": {
+      "source_indices": [
+        "69"
+      ],
+      "note": ""
+    },
+    "70": {
+      "source_indices": [
+        "70"
+      ],
+      "note": ""
+    },
+    "71": {
+      "source_indices": [
+        "71"
+      ],
+      "note": ""
+    },
+    "72": {
+      "source_indices": [
+        "72"
+      ],
+      "note": ""
+    },
+    "73": {
+      "source_indices": [
+        "73"
+      ],
+      "note": ""
+    },
+    "74": {
+      "source_indices": [
+        "74"
+      ],
+      "note": ""
+    },
+    "75": {
+      "source_indices": [
+        "75"
+      ],
+      "note": ""
+    },
+    "76": {
+      "source_indices": [
+        "76"
+      ],
+      "note": ""
+    },
+    "77": {
+      "source_indices": [
+        "77"
+      ],
+      "note": ""
+    },
+    "78": {
+      "source_indices": [
+        "78"
+      ],
+      "note": ""
+    },
+    "79": {
+      "source_indices": [
+        "79"
+      ],
+      "note": ""
+    },
+    "80": {
+      "source_indices": [
+        "80"
+      ],
+      "note": ""
+    },
+    "81": {
+      "source_indices": [
+        "81"
+      ],
+      "note": ""
+    },
+    "82": {
+      "source_indices": [
+        "82"
+      ],
+      "note": ""
+    },
+    "83": {
+      "source_indices": [
+        "83"
+      ],
+      "note": ""
+    },
+    "84": {
+      "source_indices": [
+        "84"
+      ],
+      "note": ""
+    },
+    "85": {
+      "source_indices": [
+        "85"
+      ],
+      "note": ""
+    },
+    "86": {
+      "source_indices": [
+        "86"
+      ],
+      "note": ""
+    },
+    "87": {
+      "source_indices": [
+        "87"
+      ],
+      "note": ""
+    },
+    "88": {
+      "source_indices": [
+        "88"
+      ],
+      "note": ""
+    },
+    "89": {
+      "source_indices": [
+        "89"
+      ],
+      "note": ""
+    },
+    "90": {
+      "source_indices": [
+        "90"
+      ],
+      "note": ""
+    },
+    "91": {
+      "source_indices": [
+        "91"
+      ],
+      "note": ""
+    },
+    "92": {
+      "source_indices": [
+        "92"
+      ],
+      "note": ""
+    },
+    "93": {
+      "source_indices": [
+        "93"
+      ],
+      "note": ""
+    },
+    "94": {
+      "source_indices": [
+        "94"
+      ],
+      "note": ""
+    },
+    "95": {
+      "source_indices": [
+        "95"
+      ],
+      "note": ""
+    },
+    "96": {
+      "source_indices": [
+        "96"
+      ],
+      "note": ""
+    },
+    "97": {
+      "source_indices": [
+        "97"
+      ],
+      "note": ""
+    },
+    "98": {
+      "source_indices": [
+        "98"
+      ],
+      "note": ""
+    },
+    "99": {
+      "source_indices": [
+        "99"
+      ],
+      "note": ""
+    },
+    "100": {
+      "source_indices": [
+        "100"
+      ],
+      "note": ""
+    },
+    "101": {
+      "source_indices": [
+        "101"
+      ],
+      "note": ""
+    },
+    "102": {
+      "source_indices": [
+        "102"
+      ],
+      "note": ""
+    },
+    "103": {
+      "source_indices": [
+        "103"
+      ],
+      "note": ""
+    },
+    "104": {
+      "source_indices": [
+        "104"
+      ],
+      "note": ""
+    },
+    "105": {
+      "source_indices": [
+        "105"
+      ],
+      "note": ""
+    },
+    "106": {
+      "source_indices": [
+        "106"
+      ],
+      "note": ""
+    },
+    "107": {
+      "source_indices": [
+        "107"
+      ],
+      "note": ""
+    },
+    "108": {
+      "source_indices": [
+        "108"
+      ],
+      "note": ""
+    },
+    "109": {
+      "source_indices": [
+        "109"
+      ],
+      "note": ""
+    },
+    "110": {
+      "source_indices": [
+        "110"
+      ],
+      "note": ""
+    },
+    "111": {
+      "source_indices": [
+        "111"
+      ],
+      "note": ""
+    },
+    "112": {
+      "source_indices": [
+        "112"
+      ],
+      "note": ""
+    },
+    "113": {
+      "source_indices": [
+        "113"
+      ],
+      "note": ""
+    },
+    "114": {
+      "source_indices": [
+        "114"
+      ],
+      "note": ""
+    },
+    "115": {
+      "source_indices": [
+        "115"
+      ],
+      "note": ""
+    },
+    "116": {
+      "source_indices": [
+        "116"
+      ],
+      "note": ""
+    },
+    "117": {
+      "source_indices": [
+        "117"
+      ],
+      "note": ""
+    },
+    "118": {
+      "source_indices": [
+        "118"
+      ],
+      "note": ""
+    },
+    "119": {
+      "source_indices": [
+        "119"
+      ],
+      "note": ""
+    },
+    "120": {
+      "source_indices": [
+        "120"
+      ],
+      "note": ""
+    },
+    "121": {
+      "source_indices": [
+        "121"
+      ],
+      "note": ""
+    },
+    "122": {
+      "source_indices": [
+        "122"
+      ],
+      "note": ""
+    },
+    "123": {
+      "source_indices": [
+        "123"
+      ],
+      "note": ""
+    },
+    "124": {
+      "source_indices": [
+        "124"
+      ],
+      "note": ""
+    },
+    "125": {
+      "source_indices": [
+        "125"
+      ],
+      "note": ""
+    },
+    "126": {
+      "source_indices": [
+        "126"
+      ],
+      "note": ""
+    },
+    "127": {
+      "source_indices": [
+        "127"
+      ],
+      "note": ""
+    },
+    "128": {
+      "source_indices": [
+        "128"
+      ],
+      "note": ""
+    },
+    "129": {
+      "source_indices": [
+        "129"
+      ],
+      "note": ""
+    },
+    "130": {
+      "source_indices": [
+        "130"
+      ],
+      "note": ""
+    },
+    "131": {
+      "source_indices": [
+        "131",
+        "132"
+      ],
+      "note": "把“解释起来比较简单”的不定式与判断放在第132条，保持同一语义范围。"
+    },
+    "132": {
+      "source_indices": [
+        "131",
+        "132"
+      ],
+      "note": "把“解释起来比较简单”的不定式与判断放在第132条，保持同一语义范围。"
+    },
+    "133": {
+      "source_indices": [
+        "133"
+      ],
+      "note": ""
+    },
+    "134": {
+      "source_indices": [
+        "134"
+      ],
+      "note": ""
+    },
+    "135": {
+      "source_indices": [
+        "135"
+      ],
+      "note": ""
+    },
+    "136": {
+      "source_indices": [
+        "136"
+      ],
+      "note": ""
+    },
+    "137": {
+      "source_indices": [
+        "137"
+      ],
+      "note": ""
+    },
+    "138": {
+      "source_indices": [
+        "138"
+      ],
+      "note": ""
+    },
+    "139": {
+      "source_indices": [
+        "139"
+      ],
+      "note": ""
+    },
+    "140": {
+      "source_indices": [
+        "140"
+      ],
+      "note": ""
+    },
+    "141": {
+      "source_indices": [
+        "141"
+      ],
+      "note": ""
+    },
+    "142": {
+      "source_indices": [
+        "142"
+      ],
+      "note": ""
+    },
+    "143": {
+      "source_indices": [
+        "143"
+      ],
+      "note": ""
+    },
+    "144": {
+      "source_indices": [
+        "144"
+      ],
+      "note": ""
+    },
+    "145": {
+      "source_indices": [
+        "145"
+      ],
+      "note": ""
+    },
+    "146": {
+      "source_indices": [
+        "146"
+      ],
+      "note": ""
+    },
+    "147": {
+      "source_indices": [
+        "147"
+      ],
+      "note": ""
+    },
+    "148": {
+      "source_indices": [
+        "148"
+      ],
+      "note": ""
+    },
+    "149": {
+      "source_indices": [
+        "149"
+      ],
+      "note": ""
+    },
+    "150": {
+      "source_indices": [
+        "150"
+      ],
+      "note": ""
+    },
+    "151": {
+      "source_indices": [
+        "151"
+      ],
+      "note": ""
+    },
+    "152": {
+      "source_indices": [
+        "152"
+      ],
+      "note": ""
+    },
+    "153": {
+      "source_indices": [
+        "153"
+      ],
+      "note": ""
+    },
+    "154": {
+      "source_indices": [
+        "154"
+      ],
+      "note": ""
+    },
+    "155": {
+      "source_indices": [
+        "155"
+      ],
+      "note": ""
+    },
+    "156": {
+      "source_indices": [
+        "156"
+      ],
+      "note": ""
+    },
+    "157": {
+      "source_indices": [
+        "157"
+      ],
+      "note": ""
+    },
+    "158": {
+      "source_indices": [
+        "158"
+      ],
+      "note": ""
+    },
+    "159": {
+      "source_indices": [
+        "159"
+      ],
+      "note": ""
+    },
+    "160": {
+      "source_indices": [
+        "160"
+      ],
+      "note": ""
+    },
+    "161": {
+      "source_indices": [
+        "161"
+      ],
+      "note": ""
+    },
+    "162": {
+      "source_indices": [
+        "162"
+      ],
+      "note": ""
+    },
+    "163": {
+      "source_indices": [
+        "163"
+      ],
+      "note": ""
+    },
+    "164": {
+      "source_indices": [
+        "164"
+      ],
+      "note": ""
+    },
+    "165": {
+      "source_indices": [
+        "165"
+      ],
+      "note": ""
+    },
+    "166": {
+      "source_indices": [
+        "166"
+      ],
+      "note": ""
+    },
+    "167": {
+      "source_indices": [
+        "167"
+      ],
+      "note": ""
+    },
+    "168": {
+      "source_indices": [
+        "168"
+      ],
+      "note": ""
+    },
+    "169": {
+      "source_indices": [
+        "169"
+      ],
+      "note": ""
+    },
+    "170": {
+      "source_indices": [
+        "170"
+      ],
+      "note": ""
+    },
+    "171": {
+      "source_indices": [
+        "171"
+      ],
+      "note": ""
+    },
+    "172": {
+      "source_indices": [
+        "172"
+      ],
+      "note": ""
+    },
+    "173": {
+      "source_indices": [
+        "173"
+      ],
+      "note": ""
+    },
+    "174": {
+      "source_indices": [
+        "174"
+      ],
+      "note": ""
+    },
+    "175": {
+      "source_indices": [
+        "175"
+      ],
+      "note": ""
+    },
+    "176": {
+      "source_indices": [
+        "176"
+      ],
+      "note": ""
+    },
+    "177": {
+      "source_indices": [
+        "177"
+      ],
+      "note": ""
+    },
+    "178": {
+      "source_indices": [
+        "178"
+      ],
+      "note": ""
+    },
+    "179": {
+      "source_indices": [
+        "179"
+      ],
+      "note": ""
+    },
+    "180": {
+      "source_indices": [
+        "180"
+      ],
+      "note": ""
+    },
+    "181": {
+      "source_indices": [
+        "181"
+      ],
+      "note": ""
+    },
+    "182": {
+      "source_indices": [
+        "182"
+      ],
+      "note": ""
+    },
+    "183": {
+      "source_indices": [
+        "183"
+      ],
+      "note": ""
+    },
+    "184": {
+      "source_indices": [
+        "184"
+      ],
+      "note": ""
+    },
+    "185": {
+      "source_indices": [
+        "185"
+      ],
+      "note": ""
+    },
+    "186": {
+      "source_indices": [
+        "186"
+      ],
+      "note": ""
+    },
+    "187": {
+      "source_indices": [
+        "187"
+      ],
+      "note": ""
+    },
+    "188": {
+      "source_indices": [
+        "188"
+      ],
+      "note": ""
+    },
+    "189": {
+      "source_indices": [
+        "189"
+      ],
+      "note": ""
+    },
+    "190": {
+      "source_indices": [
+        "190"
+      ],
+      "note": ""
+    },
+    "191": {
+      "source_indices": [
+        "191"
+      ],
+      "note": ""
+    },
+    "192": {
+      "source_indices": [
+        "192"
+      ],
+      "note": ""
+    },
+    "193": {
+      "source_indices": [
+        "193"
+      ],
+      "note": ""
+    },
+    "194": {
+      "source_indices": [
+        "194"
+      ],
+      "note": ""
+    },
+    "195": {
+      "source_indices": [
+        "195"
+      ],
+      "note": ""
+    },
+    "196": {
+      "source_indices": [
+        "196"
+      ],
+      "note": ""
+    },
+    "197": {
+      "source_indices": [
+        "197"
+      ],
+      "note": ""
+    },
+    "198": {
+      "source_indices": [
+        "198"
+      ],
+      "note": ""
+    },
+    "199": {
+      "source_indices": [
+        "199"
+      ],
+      "note": ""
+    },
+    "200": {
+      "source_indices": [
+        "200"
+      ],
+      "note": ""
+    }
+  },
+  "term_usage": [
+    {
+      "source": "法",
+      "cue": "13",
+      "actual_target": "धर्म",
+      "basis": "“有为法”是由条件形成的法；与一般操作方法有别。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "转生",
+      "cue": "57",
+      "actual_target": "पुनर्जन्म",
+      "basis": "佛教受生语境，与旁生道连读。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "业力",
+      "cue": "62",
+      "actual_target": "कर्म का बल",
+      "basis": "主表 कर्म 依原句补足“力”，所指为众生业力。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "62",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 的复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "汉地",
+      "cue": "81",
+      "actual_target": "चीन के हान क्षेत्र",
+      "basis": "全课首次出现，主表首次长式按后置词的格变形。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "92",
+      "actual_target": "विशुद्ध",
+      "basis": "清净佛土的限定语。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "2",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "56",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "60",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "68",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "100",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "2",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛教",
+      "cue": "6",
+      "actual_target": "बौद्ध धर्म",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "寺院",
+      "cue": "9",
+      "actual_target": "विहार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "10",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "禅师",
+      "cue": "10",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "禅师",
+      "cue": "12",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "17",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "18",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "18",
+      "actual_target": "श्रद्धा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "21",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "23",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "37",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "56",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "旁生",
+      "cue": "57",
+      "actual_target": "तिर्यक",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "60",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "68",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "69",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "圆寂",
+      "cue": "70",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "圆寂",
+      "cue": "71",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "刹土",
+      "cue": "80",
+      "actual_target": "बुद्धक्षेत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "圆寂",
+      "cue": "84",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "等持",
+      "cue": "92",
+      "actual_target": "समाधि",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "刹土",
+      "cue": "92",
+      "actual_target": "बुद्धक्षेत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "98",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "禅师",
+      "cue": "98",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "100",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "104",
+      "actual_target": "भगवन्",
+      "basis": "भगवान 用于对佛直接呼告，变为呼格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "114",
+      "actual_target": "भगवन्",
+      "basis": "भगवान 用于对佛直接呼告，变为呼格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "184",
+      "actual_target": "भगवन्",
+      "basis": "भगवान 用于对佛直接呼告，变为呼格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义",
+      "cue": "119",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "与名言层面的观察区别。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义",
+      "cue": "122",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "与名言层面的观察区别。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义",
+      "cue": "199",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "与名言层面的观察区别。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言",
+      "cue": "126",
+      "actual_target": "व्यवहार",
+      "basis": "名言或世俗认知层面。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言",
+      "cue": "149",
+      "actual_target": "व्यवहार",
+      "basis": "名言或世俗认知层面。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言",
+      "cue": "151",
+      "actual_target": "व्यवहार",
+      "basis": "名言或世俗认知层面。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "135",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "136",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "137",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "186",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 按复数斜格使用。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "习气",
+      "cue": "136",
+      "actual_target": "वासनाएँ",
+      "basis": "वासना 的复数主格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "五蕴",
+      "cue": "135",
+      "actual_target": "पंच स्कंधों",
+      "basis": "格变化配合后置词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "135",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "144",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "170",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "171",
+      "actual_target": "आसक्ति",
+      "basis": "所取对象有别，均指执著。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "cue": "148",
+      "actual_target": "गुण",
+      "basis": "如来具足的德能；主表义项及第15课校对记录 B10。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "142",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "149",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "152",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "156",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "173",
+      "actual_target": "विशुद्ध",
+      "basis": "指圣者所见、身相或清净认知。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "劫",
+      "cue": "161",
+      "actual_target": "कल्पों",
+      "basis": "कल्प 的复数斜格。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "福德",
+      "cue": "162",
+      "actual_target": "पुण्य",
+      "basis": "与供师布施所得福德连读。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "101",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "102",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "103",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "105",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "106",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "110",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "110",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "112",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "113",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "115",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "117",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "123",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "124",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "125",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "凡夫人",
+      "cue": "128",
+      "actual_target": "साधारण व्यक्ति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "128",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "声闻",
+      "cue": "128",
+      "actual_target": "श्रावक",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "缘觉",
+      "cue": "128",
+      "actual_target": "प्रत्येकबुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "130",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "134",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "对境",
+      "cue": "138",
+      "actual_target": "आलम्बन",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "凡夫人",
+      "cue": "139",
+      "actual_target": "साधारण व्यक्ति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "五蕴",
+      "cue": "140",
+      "actual_target": "पंच स्कंध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "菩萨",
+      "cue": "141",
+      "actual_target": "बोधिसत्व",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "143",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "轮回",
+      "cue": "145",
+      "actual_target": "संसार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "146",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "153",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "本师",
+      "cue": "153",
+      "actual_target": "शास्ता",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "155",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言量",
+      "cue": "157",
+      "actual_target": "व्यावहारिक प्रमाण",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "158",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "160",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "161",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "161",
+      "actual_target": "दान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "上师",
+      "cue": "162",
+      "actual_target": "गुरु",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "因缘",
+      "cue": "162",
+      "actual_target": "कारण और प्रत्यय",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "了义",
+      "cue": "167",
+      "actual_target": "नीतार्थ",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "171",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义量",
+      "cue": "172",
+      "actual_target": "परमार्थ प्रमाण",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "名言量",
+      "cue": "173",
+      "actual_target": "व्यावहारिक प्रमाण",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "174",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "174",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "176",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "178",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "179",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "180",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "182",
+      "actual_target": "बुद्ध",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "183",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "根基",
+      "cue": "185",
+      "actual_target": "आध्यात्मिक क्षमता",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "185",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《大智度论》",
+      "cue": "189",
+      "actual_target": "महाप्रज्ञापारमिता शास्त्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《现观庄严论》",
+      "cue": "189",
+      "actual_target": "अभिसमयालंकार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "麦彭仁波切",
+      "cue": "190",
+      "actual_target": "मिफम रिनपोछे",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《入中论》",
+      "cue": "193",
+      "actual_target": "मध्यमकावतार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《宝鬘论》",
+      "cue": "193",
+      "actual_target": "रत्नावली",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "麦彭仁波切",
+      "cue": "195",
+      "actual_target": "मिफम रिनपोछे",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "论典",
+      "cue": "197",
+      "actual_target": "शास्त्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "198",
+      "actual_target": "सुभूति",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "198",
+      "actual_target": "भगवान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "200",
+      "actual_target": "तथागत",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。",
+      "status": "used-not-language-verified"
+    }
+  ],
+  "open_issues": [
+    {
+      "cue": "5",
+      "type": "称谓音写",
+      "source": "有一个人叫朱进士",
+      "draft_translation": "वहाँ झू नाम के एक व्यक्ति थे जिन्हें जिनशी की उपाधि मिली थी",
+      "description": "“进士”为科举称号。初出用 झू 与 जिनशी की उपाधि，后文简称 झू；请核定面向印地语观众的姓名及称谓写法。",
+      "evidence": "REF-JG16-001 C，《金刚经感应传》〈朱进士〉。",
+      "status": "open"
+    },
+    {
+      "cue": "149",
+      "type": "二谛与量论",
+      "source": "当然在名言清净量面前",
+      "draft_translation": "निस्संदेह व्यवहार को विशुद्ध रूप में जानने वाले प्रमाण की दृष्टि से",
+      "description": "“名言清净量”暂释作能见清净显现的世俗有效认知。请连读第157、172–173条，核定两处自然且相互对应的表述。",
+      "evidence": "REF-JG16-001 A，讲记第119–125行；主表名言量、胜义量。",
+      "status": "open"
+    }
+  ],
+  "references": [
+    {
+      "name": "catalog.csv",
+      "path": "references/c8e087bae6bb31f226b22ecb4b538ac8a5baffacecdeb580dca2cc5c3fc3742e_catalog.csv",
+      "sha256": "c8e087bae6bb31f226b22ecb4b538ac8a5baffacecdeb580dca2cc5c3fc3742e"
+    },
+    {
+      "name": "REF-JG16-001.md",
+      "path": "references/772d28e4acea280d142ed9c70b21530fc641b2b601367234034f160d510d19eb_REF-JG16-001.md",
+      "sha256": "772d28e4acea280d142ed9c70b21530fc641b2b601367234034f160d510d19eb"
+    }
+  ]
+}

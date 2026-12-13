@@ -1,0 +1,1041 @@
+{
+  "translations": [
+    {
+      "index": "1",
+      "text": "आज पहले मैं आपको एक कथा संक्षेप में सुनाता हूँ",
+      "source_indices": [
+        "1",
+        "2"
+      ],
+      "alignment_note": "第1条先给出故事，第2条交代故事主题，连读对应原文开场。"
+    },
+    {
+      "index": "2",
+      "text": "यह वज्रसूत्र के पाठ से मिलने वाले पुण्य की कथा है",
+      "source_indices": [
+        "1",
+        "2"
+      ],
+      "alignment_note": "第1条先给出故事，第2条交代故事主题，连读对应原文开场。"
+    },
+    {
+      "index": "3",
+      "text": "सोंग राजवंश के समय",
+      "source_indices": [
+        "3"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "4",
+      "text": "सूझोउ के इलाके में एक सच्ची घटना घटी",
+      "source_indices": [
+        "4"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "5",
+      "text": "वहाँ झू नाम के एक व्यक्ति थे जिन्हें जिनशी की उपाधि मिली थी",
+      "source_indices": [
+        "5"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "6",
+      "text": "आज के कुछ लोगों की तरह वे भी बौद्ध धर्म में विश्वास नहीं करते थे",
+      "source_indices": [
+        "6"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "7",
+      "text": "जब वे लोगों को बुद्ध को प्रणाम करते देखते",
+      "source_indices": [
+        "7"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "8",
+      "text": "तो उन्हें यह बड़ी मूर्खता लगती और इसमें कोई खास अर्थ नहीं दिखता था",
+      "source_indices": [
+        "8"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "9",
+      "text": "लेकिन एक दिन वे घूमते हुए एक विहार पहुँचे",
+      "source_indices": [
+        "9"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "10",
+      "text": "वहाँ चान आचार्य फ़ोयिन सबको वज्रसूत्र समझा रहे थे",
+      "source_indices": [
+        "10"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "11",
+      "text": "वे भी पास ही रुककर थोड़ी देर सुनने लगे",
+      "source_indices": [
+        "11"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "12",
+      "text": "उन्होंने चान आचार्य फ़ोयिन को ये पंक्तियाँ समझाते सुना",
+      "source_indices": [
+        "12"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "13",
+      "text": "सभी संस्कृत धर्म स्वप्न माया बुलबुले और छाया जैसे हैं",
+      "source_indices": [
+        "13"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "14",
+      "text": "ओस और बिजली जैसे हैं उन्हें इसी प्रकार देखना चाहिए",
+      "source_indices": [
+        "14"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "15",
+      "text": "जब व्याख्या इस अंश तक पहुँची",
+      "source_indices": [
+        "15"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "16",
+      "text": "तो झू को लगा कि इन बातों में गहरा अर्थ है",
+      "source_indices": [
+        "16"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "17",
+      "text": "उन्हें वज्रसूत्र की बातें बहुत गहन लगीं",
+      "source_indices": [
+        "17"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "18",
+      "text": "और वज्रसूत्र के प्रति उनके मन में श्रद्धा जागी",
+      "source_indices": [
+        "18"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "19",
+      "text": "उन्होंने एक प्रण भी किया",
+      "source_indices": [
+        "19"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "20",
+      "text": "चाहे जो हो जाए",
+      "source_indices": [
+        "20"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "21",
+      "text": "मैं जीवन भर वज्रसूत्र का विशेष रूप से अध्ययन करूँगा",
+      "source_indices": [
+        "21"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "22",
+      "text": "यह संकल्प करने के बाद",
+      "source_indices": [
+        "22"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "23",
+      "text": "वे रोज़ वज्रसूत्र का पाठ करने लगे",
+      "source_indices": [
+        "23"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "24",
+      "text": "फिर एक दिन दोपहर को",
+      "source_indices": [
+        "24"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "25",
+      "text": "झपकी लेते समय उन्होंने एक सपना देखा",
+      "source_indices": [
+        "25"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "26",
+      "text": "सपने में वे किसी जगह जा पहुँचे",
+      "source_indices": [
+        "26"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "27",
+      "text": "उन्हें लगा कि वे एक बड़ी सड़क से गुज़रे",
+      "source_indices": [
+        "27"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "28",
+      "text": "बड़ी सड़क पार करके वे एक गली में मुड़ गए",
+      "source_indices": [
+        "28"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "29",
+      "text": "फिर उन्हें एक घर दिखाई दिया",
+      "source_indices": [
+        "29"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "30",
+      "text": "उस घर में एक रसोई थी",
+      "source_indices": [
+        "30"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "31",
+      "text": "उस समय उनके साथ पाँच और लोग थे",
+      "source_indices": [
+        "31"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "32",
+      "text": "जब वे छहों एक साथ अंदर गए",
+      "source_indices": [
+        "32"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "33",
+      "text": "तो रसोई में उन्हें पानी से भरी एक बाल्टी दिखी",
+      "source_indices": [
+        "33"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "34",
+      "text": "बाकी पाँचों ने पानी पी लिया",
+      "source_indices": [
+        "34"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "35",
+      "text": "वे भी पानी पीने ही वाले थे",
+      "source_indices": [
+        "35"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "36",
+      "text": "कि पास खड़े एक कारिंदे ने उनसे कहा",
+      "source_indices": [
+        "36"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "37",
+      "text": "आप वज्रसूत्र का पाठ कर चुके हैं",
+      "source_indices": [
+        "37"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "38",
+      "text": "आपको यह पानी नहीं पीना चाहिए",
+      "source_indices": [
+        "38"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "39",
+      "text": "इसलिए उन्होंने पानी नहीं पिया",
+      "source_indices": [
+        "39"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "40",
+      "text": "जब झू की नींद खुली",
+      "source_indices": [
+        "40"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "41",
+      "text": "तो उन्हें यह सपना कुछ विचित्र लगा",
+      "source_indices": [
+        "41"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "42",
+      "text": "फिर वे ज़रा बाहर टहलने निकले",
+      "source_indices": [
+        "42"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "43",
+      "text": "जब वे सड़क पर पहुँचे",
+      "source_indices": [
+        "43"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "44",
+      "text": "तो उसी बड़ी सड़क और गली से होते हुए चले जिन्हें अभी सपने में देखा था",
+      "source_indices": [
+        "44"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "45",
+      "text": "आखिर उन्हें सचमुच वह घर मिल गया",
+      "source_indices": [
+        "45"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "46",
+      "text": "सब कुछ वैसा ही था जैसा उन्होंने सपने में देखा था",
+      "source_indices": [
+        "46"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "47",
+      "text": "यह देखकर उन्हें कुछ अचरज हुआ",
+      "source_indices": [
+        "47"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "48",
+      "text": "उन्होंने सोचा कि इस घर की रसोई भी देखकर आऊँ",
+      "source_indices": [
+        "48"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "49",
+      "text": "क्योंकि सपने में वे छहों रसोई में गए थे",
+      "source_indices": [
+        "49"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "50",
+      "text": "उन्होंने पूछा आपकी रसोई में आखिर है क्या?",
+      "source_indices": [
+        "50"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "51",
+      "text": "घर के मालिक ने उनसे कहा",
+      "source_indices": [
+        "51"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "52",
+      "text": "हमारी रसोई में कुछ खास नहीं है",
+      "source_indices": [
+        "52"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "53",
+      "text": "बस अभी एक कुतिया ने छह पिल्लों को जन्म दिया है",
+      "source_indices": [
+        "53"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "54",
+      "text": "एक मरा हुआ है और पाँच जीवित हैं",
+      "source_indices": [
+        "54"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "55",
+      "text": "तब झू को गहराई से समझ में आया",
+      "source_indices": [
+        "55"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "56",
+      "text": "कि वज्रसूत्र के पाठ का पुण्य क्या है",
+      "source_indices": [
+        "56"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "57",
+      "text": "वरना अब तक उनका पुनर्जन्म तिर्यक योनि में हो चुका होता",
+      "source_indices": [
+        "57"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "58",
+      "text": "यदि उन्होंने सपने में सचमुच वह पानी पी लिया होता",
+      "source_indices": [
+        "58"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "59",
+      "text": "तो वे दुर्गति में जन्म ले चुके होते",
+      "source_indices": [
+        "59"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "60",
+      "text": "लेकिन वज्रसूत्र के पाठ के पुण्य के कारण",
+      "source_indices": [
+        "60"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "61",
+      "text": "उन्होंने पानी नहीं पिया",
+      "source_indices": [
+        "61"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "62",
+      "text": "प्राणियों के कर्म का बल सचमुच अचिन्त्य है",
+      "source_indices": [
+        "62"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "63",
+      "text": "ऐसी घटना होना बिल्कुल संभव है",
+      "source_indices": [
+        "63"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "64",
+      "text": "मान लीजिए कि सपने में ही उनकी अचानक मृत्यु हो गई होती",
+      "source_indices": [
+        "64"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "65",
+      "text": "और कुछ ही देर में उन्होंने कुत्ते के रूप में जन्म ले लिया होता",
+      "source_indices": [
+        "65"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "66",
+      "text": "ऐसा होना पूरी तरह संभव है",
+      "source_indices": [
+        "66"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "67",
+      "text": "उस दिन से वे सचमुच गहराई से जान गए",
+      "source_indices": [
+        "67"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "68",
+      "text": "कि वज्रसूत्र के पाठ में कितना पुण्य है",
+      "source_indices": [
+        "68"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "69",
+      "text": "और फिर जीवन भर वज्रसूत्र का पाठ करते रहे",
+      "source_indices": [
+        "69"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "70",
+      "text": "नवासी वर्ष की आयु में आठवें महीने की पंद्रहवीं तिथि को उनका देहावसान हुआ",
+      "source_indices": [
+        "70"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "71",
+      "text": "देहावसान के समय वे एक बड़े पेड़ पर थे",
+      "source_indices": [
+        "71"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "72",
+      "text": "वहाँ वे लोगों के लिए एक कविता छोड़ गए",
+      "source_indices": [
+        "72"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "73",
+      "text": "उस कविता में उन्होंने क्या कहा?",
+      "source_indices": [
+        "73"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "74",
+      "text": "नवासी बरस का यह झू दोनों हाथों से आकाश चीर गया",
+      "source_indices": [
+        "74"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "75",
+      "text": "पाँवों तले बादल चूर हुए बोधिवृक्ष के पूर्व में खड़े खड़े प्राण छूटे",
+      "source_indices": [
+        "75"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "76",
+      "text": "इसका भाव यह है",
+      "source_indices": [
+        "76"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "77",
+      "text": "मैं नवासी वर्ष जी चुका हूँ",
+      "source_indices": [
+        "77"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "78",
+      "text": "दोनों हाथों से आकाश चीर चुका हूँ",
+      "source_indices": [
+        "78"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "79",
+      "text": "मेरे पाँव बादलों पर पड़ चुके हैं",
+      "source_indices": [
+        "79"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "80",
+      "text": "अब मैं पूर्व के बुद्धक्षेत्र की ओर जाने को तैयार हूँ",
+      "source_indices": [
+        "80"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "81",
+      "text": "शायद चीन के हान क्षेत्र के बहुत से ग्रंथ इसकी ऐसी व्याख्या न करते हों",
+      "source_indices": [
+        "81"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "82",
+      "text": "लेकिन मेरा अनुमान है कि अंतिम दो पंक्तियों का यही अर्थ है",
+      "source_indices": [
+        "82"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "83",
+      "text": "अर्थात जब वे नवासी वर्ष के हुए",
+      "source_indices": [
+        "83"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "84",
+      "text": "तो उनके देहावसान का समय आ गया था",
+      "source_indices": [
+        "84"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "85",
+      "text": "फिर जब वे विदा हुए",
+      "source_indices": [
+        "85"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "86",
+      "text": "तो मानो उन्होंने दोनों हाथों से आकाश चीर दिया",
+      "source_indices": [
+        "86"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "87",
+      "text": "सामान्यतः आकाश का कोई दृश्य रूप नहीं होता",
+      "source_indices": [
+        "87"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "88",
+      "text": "उसे दोनों हाथों से चीरना संभव नहीं",
+      "source_indices": [
+        "88"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "89",
+      "text": "पर वे आकाश जैसी अवस्था का साक्षात्कार कर चुके थे",
+      "source_indices": [
+        "89"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "90",
+      "text": "उनके पाँव बादलों पर पड़ चुके थे",
+      "source_indices": [
+        "90"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "91",
+      "text": "वे बिना किसी बाधा के आकाश में चल सकते थे",
+      "source_indices": [
+        "91"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "92",
+      "text": "इस समाधि के सहारे वे पूर्व के विशुद्ध बुद्धक्षेत्र की ओर चले",
+      "source_indices": [
+        "92"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "93",
+      "text": "संभवतः इसका यही अर्थ है",
+      "source_indices": [
+        "93"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "94",
+      "text": "बड़ी रोचक कथा है न?",
+      "source_indices": [
+        "94"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "95",
+      "text": "यह भी एक सच्ची घटना है",
+      "source_indices": [
+        "95"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "96",
+      "text": "कुछ ग्रंथों में कहा गया है",
+      "source_indices": [
+        "96"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "97",
+      "text": "कि वे सू दोंगपो के समकालीन थे",
+      "source_indices": [
+        "97"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "98",
+      "text": "उन्होंने चान आचार्य फ़ोयिन से वज्रसूत्र की व्याख्या सुनी थी",
+      "source_indices": [
+        "98"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "99",
+      "text": "इसलिए समय की दृष्टि से भी यह बात ठीक बैठती है",
+      "source_indices": [
+        "99"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "100",
+      "text": "वज्रसूत्र के पाठ के पुण्य का यह संक्षिप्त परिचय था",
+      "source_indices": [
+        "100"
+      ],
+      "alignment_note": ""
+    }
+  ],
+  "issues": [
+    {
+      "cue": "5",
+      "type": "称谓音写",
+      "source": "有一个人叫朱进士",
+      "draft_translation": "वहाँ झू नाम के एक व्यक्ति थे जिन्हें जिनशी की उपाधि मिली थी",
+      "description": "“进士”为科举称号。初出用 झू 与 जिनशी की उपाधि，后文简称 झू；请核定面向印地语观众的姓名及称谓写法。",
+      "evidence": "REF-JG16-001 C，《金刚经感应传》〈朱进士〉。",
+      "status": "open"
+    }
+  ],
+  "term_usage": [
+    {
+      "source": "法",
+      "cue": "13",
+      "actual_target": "धर्म",
+      "basis": "“有为法”是由条件形成的法；与一般操作方法有别。"
+    },
+    {
+      "source": "转生",
+      "cue": "57",
+      "actual_target": "पुनर्जन्म",
+      "basis": "佛教受生语境，与旁生道连读。"
+    },
+    {
+      "source": "业力",
+      "cue": "62",
+      "actual_target": "कर्म का बल",
+      "basis": "主表 कर्म 依原句补足“力”，所指为众生业力。"
+    },
+    {
+      "source": "众生",
+      "cue": "62",
+      "actual_target": "प्राणियों",
+      "basis": "प्राणी 的复数斜格。"
+    },
+    {
+      "source": "汉地",
+      "cue": "81",
+      "actual_target": "चीन के हान क्षेत्र",
+      "basis": "全课首次出现，主表首次长式按后置词的格变形。"
+    },
+    {
+      "source": "清净",
+      "cue": "92",
+      "actual_target": "विशुद्ध",
+      "basis": "清净佛土的限定语。"
+    },
+    {
+      "source": "功德",
+      "cue": "2",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。"
+    },
+    {
+      "source": "功德",
+      "cue": "56",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。"
+    },
+    {
+      "source": "功德",
+      "cue": "60",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。"
+    },
+    {
+      "source": "功德",
+      "cue": "68",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。"
+    },
+    {
+      "source": "功德",
+      "cue": "100",
+      "actual_target": "पुण्य",
+      "basis": "指读诵所得福德，用主表 पुण्य。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "2",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "佛教",
+      "cue": "6",
+      "actual_target": "बौद्ध धर्म",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "寺院",
+      "cue": "9",
+      "actual_target": "विहार",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "10",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "禅师",
+      "cue": "10",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "禅师",
+      "cue": "12",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "17",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "18",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "信心",
+      "cue": "18",
+      "actual_target": "श्रद्धा",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "21",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "23",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "37",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "56",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "旁生",
+      "cue": "57",
+      "actual_target": "तिर्यक",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "60",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "68",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "69",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "圆寂",
+      "cue": "70",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "圆寂",
+      "cue": "71",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "刹土",
+      "cue": "80",
+      "actual_target": "बुद्धक्षेत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "圆寂",
+      "cue": "84",
+      "actual_target": "देहावसान",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "等持",
+      "cue": "92",
+      "actual_target": "समाधि",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "刹土",
+      "cue": "92",
+      "actual_target": "बुद्धक्षेत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "98",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "禅师",
+      "cue": "98",
+      "actual_target": "चान आचार्य",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "100",
+      "actual_target": "वज्रसूत्र",
+      "basis": "项目术语表指定译法；核对本条中文及印地语实际用词。"
+    }
+  ]
+}
