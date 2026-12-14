@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-14T16:53:45+08:00",
+  "output": "已校对/金刚经16-原画",
+  "candidate_sha256": "941852aa10b6631bcb5b7a525c564308ed2eaa8fc263d4cb867bfe7ee8de8bdb",
+  "source_cues": 408,
+  "candidate_cues": 408,
+  "delivered_file": "金刚经16-原画_hi-zh_v2.srt",
+  "delivered_file_name_valid": true,
+  "draft_and_delivery_identical": true,
+  "report_candidate_matches": true,
+  "report_and_notes_copies_identical": true,
+  "preprocessed_source_unchanged": true,
+  "current_review_bound": true,
+  "current_readability_report_bound": true,
+  "proofreading_reports": [
+    "proofreading-report-v1.md"
+  ],
+  "proofreading_report_copies_identical": true,
+  "note": "第2版：按用户校对意见改印地语4条，主表新增14条"
+}

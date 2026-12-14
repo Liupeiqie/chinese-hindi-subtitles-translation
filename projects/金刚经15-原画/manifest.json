@@ -6,7 +6,7 @@
   "target_language": "hi",
   "layout": "hi-then-zh",
   "source_sha256": "ef26b9b132d1c5d30b7f59f6141e909d65e445ec87fedcd8cbcda4f3ed8e49f2",
-  "glossary_sha256": "6c320930a7c80c4219af6b1721d580c7504e9dfac4d96d26c933256c9a94da84",
+  "glossary_sha256": "6c8c888ecb5f013c896c82f076dc5ebf5cae3b00d18149733b463e7a52c0cf21",
   "references": [
     {
       "name": "catalog.csv",
@@ -18,5 +18,6 @@
       "path": "references/5e45ce8e03334e4fc091a188ebf24f5b490aa5bbc6c4e542acc8615100308fc0_REF-JG15-001.md",
       "sha256": "5e45ce8e03334e4fc091a188ebf24f5b490aa5bbc6c4e542acc8615100308fc0"
     }
-  ]
+  ],
+  "inputs_updated_at": "2026-12-08T07:48:19+00:00"
 }

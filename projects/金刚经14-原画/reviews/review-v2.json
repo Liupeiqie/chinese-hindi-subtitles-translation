@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-30T05:50:23+00:00",
+  "source_sha256": "edf59b531bf65ac89a25103ee34918f6bbff81713c201b2b13bbfea8b508289b",
+  "glossary_sha256": "6c320930a7c80c4219af6b1721d580c7504e9dfac4d96d26c933256c9a94da84",
+  "candidate_sha256": "6eae354c74474d7ead30b5a50b3fea458448ea750c6c154a5fa5ccc7bd57ad00",
+  "context_sha256": "248b58c4a41796dc9fba4db2f22f41f947fab276e17aaf685e8f95a9f7f5e102",
+  "reviewer": "Claude（AI）；校对意见由用户逐条确认",
+  "reviewed_at": "2026-11-30T14:00:00+08:00",
+  "checks": {
+    "meaning": false,
+    "terminology": true,
+    "reference_consistency": false,
+    "hindi_language": true,
+    "numbers_and_names": true,
+    "readability": false,
+    "source_integrity": true
+  },
+  "issues": [
+    {
+      "cue": "266",
+      "description": "A1 增译：删去 अपने ग्रंथ（他自己的著作）；原文只说“在《窍诀宝藏海》当中也说过”。用户同意；阅读速度 5.15→4.41 词/秒。",
+      "status": "resolved"
+    },
+    {
+      "cue": "311",
+      "description": "A2：“邪魔外道”的外道由 विरोधी मत का साधक 改为 अन्य मत का अनुयायी，与 318 统一。用户同意。",
+      "status": "resolved"
+    },
+    {
+      "cue": "217",
+      "description": "B1：五无间罪更正为 पाँच आनन्तर्य पाप；主表同步更正“五无间罪”“近五无间罪”拼写。用户同意并采纳；拼写依据为校对者所知的梵文 ānantarya，未在项目资料中核对。",
+      "status": "resolved"
+    },
+    {
+      "cue": "346",
+      "description": "B2：“世尊修法”指麦彭仁波切所造修法仪轨，अपनी साधना 改为 साधना-विधि。用户同意。",
+      "status": "resolved"
+    },
+    {
+      "cue": "364、367",
+      "description": "B3：义净由 यीचिंग 改为 इत्सिंग，并入主表。用户同意并采纳；写法依据为校对者所知。",
+      "status": "resolved"
+    },
+    {
+      "cue": "192",
+      "description": "C1：偈文“末法五百世”由 पाँच सौ पीढ़ियों（五百代人）改为 पाँच सौ वर्षों，与讲者在194的“五百年”解释一致。用户同意修改；经文原典未核。",
+      "status": "resolved"
+    },
+    {
+      "cue": "12、25、185、190—191、207、266、360、364、403、433",
+      "description": "C3：本课13条书名、人名、术语候选经用户确认入主表（义净按B3改为 इत्सिंग）。",
+      "status": "resolved"
+    },
+    {
+      "cue": "408",
+      "description": "C2：“法身波罗蜜多的本体”为讲者口述，讲记未逐字收录，现译暂按关联结构处理；用户本轮未填意见。",
+      "status": "open"
+    },
+    {
+      "cue": "5、68、85、87、138、174、228、318、336、356、357、366、368、369、429",
+      "description": "C4：阅读速度超过6词/秒（最高356条7.55），未看画面；用户本轮未填意见。",
+      "status": "open"
+    }
+  ],
+  "notes": "第一轮校对：Claude 逐条通读全部523条，用户在在线报告中填写意见（A1、A2、B2 同意；B1、B3 同意并采纳；C1 同意修改；C3 确认入表；C2、C4 未填）。第2版改7行印地语，主表更正2条、新增13条并经 sync-inputs 采纳。check 通过，与第1版逐行比对确认仅印地语行变化。REF-JG14-001 只摘录第十二品讲记，未听原声、未看画面；不是人工审核或定稿授权。"
+}
