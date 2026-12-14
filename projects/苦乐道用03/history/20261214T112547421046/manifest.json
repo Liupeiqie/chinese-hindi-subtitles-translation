@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "name": "苦乐道用03",
+  "created_at": "2026-12-07T21:06:59+08:00",
+  "source_language": "zh",
+  "target_language": "hi",
+  "layout": "hi-then-zh",
+  "source_sha256": "b752e5147f1b1401ad44019954c636a5a4d20c706033a4181cfabe71d21642ea",
+  "glossary_sha256": "6c320930a7c80c4219af6b1721d580c7504e9dfac4d96d26c933256c9a94da84",
+  "references": [
+    {
+      "name": "catalog.csv",
+      "path": "references/35c863bc3642779c3be0add551ad6c58a2c1a85162c8f8ef316432678d93d2cd_catalog.csv",
+      "sha256": "35c863bc3642779c3be0add551ad6c58a2c1a85162c8f8ef316432678d93d2cd"
+    },
+    {
+      "name": "REF-KLDY03-001.md",
+      "path": "references/6403a074105ec142b48397463a139b0ebfd4c614661f185a455a23bf6ee410ca_REF-KLDY03-001.md",
+      "sha256": "6403a074105ec142b48397463a139b0ebfd4c614661f185a455a23bf6ee410ca"
+    }
+  ],
+  "chinese_layout": "single-line",
+  "inputs_updated_at": "2026-12-07T21:21:41+08:00"
+}
