@@ -1,0 +1,5883 @@
+{
+  "schema_version": 1,
+  "issues": [
+    {
+      "cue": "33",
+      "type": "称谓",
+      "source": "到了中阴阎罗法王那里",
+      "draft_translation": "तो अंतराभव में वह धर्मराज यम के पास पहुँचा",
+      "description": "中阴与阎罗法王按处境和称谓分开，待核称名顺序。",
+      "evidence": "原稿33、41，第15课中阴已有候选译法。",
+      "status": "open"
+    },
+    {
+      "cue": "74",
+      "type": "书名",
+      "source": "这些公案在汉传佛教的《金刚经感应传》",
+      "draft_translation": "चीनी बौद्ध धर्म में वज्रसूत्र के प्रभाव की कथाएँ",
+      "description": "第74–75条两部汉籍按内容暂译书名，请核对有无通行印地语书名。",
+      "evidence": "原稿74–75，未找到可核实的印地语定译。",
+      "status": "open"
+    },
+    {
+      "cue": "81",
+      "type": "品名",
+      "source": "第十四品 离相寂灭",
+      "draft_translation": "चौदहवाँ अध्याय लक्षणों से मुक्ति और परम शांति",
+      "description": "离相寂灭采用释义，需复核与全系列品名体例是否一致。",
+      "evidence": "REF-JG17-001 A、B 第十四品。",
+      "status": "open"
+    },
+    {
+      "cue": "93",
+      "type": "专名",
+      "source": "南怀瑾说须菩提大声地哭了",
+      "draft_translation": "नान हुआइचिन का कहना है कि सुभूति ज़ोर ज़ोर से रो पड़े थे",
+      "description": "南怀瑾按中文姓名暂译，请核对系列用字。",
+      "evidence": "原稿93，讲记对照段未提此人。",
+      "status": "open"
+    },
+    {
+      "cue": "111",
+      "type": "术语",
+      "source": "我从昔来所得慧眼",
+      "draft_translation": "जब से मुझे प्रज्ञाचक्षु प्राप्त हुआ है",
+      "description": "慧眼暂用 प्रज्ञाचक्षु，注意与后文肉眼的对比。",
+      "evidence": "REF-JG17-001 A 第27–33行。",
+      "status": "open"
+    },
+    {
+      "cue": "118",
+      "type": "术语",
+      "source": "他从预流果开始就已经获得了慧眼",
+      "draft_translation": "उन्हें तो स्रोतापत्ति फल की प्राप्ति के समय ही प्रज्ञाचक्षु मिल गया था",
+      "description": "预流果暂作 स्रोतापत्ति फल，核对系列译法。",
+      "evidence": "REF-JG17-001 A 第31行。",
+      "status": "open"
+    },
+    {
+      "cue": "122",
+      "type": "经义",
+      "source": "信心清净 则生实相",
+      "draft_translation": "और उसकी श्रद्धा विशुद्ध हो तो उसे वास्तविक स्वरूप का बोध होगा",
+      "description": "实相用 वास्तविक स्वरूप，随讲解将生实相译为生起对实相的证悟。请连读373–409条复核否定范围。",
+      "evidence": "REF-JG17-001 A 第39–49、55–65行及 B 第129行。",
+      "status": "open"
+    },
+    {
+      "cue": "185",
+      "type": "拆字",
+      "source": "受 指领受经文的意义",
+      "draft_translation": "ग्रहण करने का मतलब है सूत्र का अर्थ हृदयंगम करना",
+      "description": "第185、189条分释受与持，采用领会和持守两层，需连同148条复核。",
+      "evidence": "REF-JG17-001 C 第147–151行及第16课用例。",
+      "status": "open"
+    },
+    {
+      "cue": "245",
+      "type": "原文疑误",
+      "source": "所以我们有时候可能也会留下",
+      "draft_translation": "इसीलिए कभी कभी हमारी आँखों से भी",
+      "description": "留下结合眼泪暂按流下处理，保留中文原字，待听音。",
+      "evidence": "第245–246条及 REF-JG17-001 A 第15、19行。",
+      "status": "open"
+    },
+    {
+      "cue": "281",
+      "type": "人名",
+      "source": "嘎玛拉西拉也是说",
+      "draft_translation": "कमलशील ने भी कहा है",
+      "description": "嘎玛拉西拉采用 कमलशील，未在字幕中增添头衔。请复核系列写法。",
+      "evidence": "索达吉堪布《中观庄严论讲解》第5课第25行明示即莲花戒论师。",
+      "status": "open"
+    },
+    {
+      "cue": "295",
+      "type": "经名",
+      "source": "现在翻译了《金刚功德经》",
+      "draft_translation": "अब मैंने वज्रसूत्र के पुण्य पर सूत्र का अनुवाद किया है",
+      "description": "沿用第13课《金刚功德经》的描述性译题，尚未确认规范印地语题名。",
+      "evidence": "第13课 v3 第1–5条及术语候选表。",
+      "status": "open"
+    },
+    {
+      "cue": "310",
+      "type": "术语",
+      "source": "只要把系解脱戴在身上",
+      "draft_translation": "कि मोक्ष दिलाने वाली उस वस्तु को शरीर पर बाँध भर लें",
+      "description": "系解脱暂依原话译为佩带能令解脱之物，不具体指定物件或经咒。",
+      "evidence": "原稿309–312，未查到本次所引教言的确切出处。",
+      "status": "open"
+    },
+    {
+      "cue": "361",
+      "type": "相邻同文",
+      "source": "现在世间上的很多人觉得",
+      "draft_translation": "आज दुनिया में बहुत से लोग सोचते हैं",
+      "description": "361与362相同，保留两次起句，请听音核实。",
+      "evidence": "原始 SRT 第361–362条，未核原声。",
+      "status": "open"
+    },
+    {
+      "cue": "370",
+      "type": "相邻同文",
+      "source": "成就了世间第一稀有的功德",
+      "draft_translation": "तभी संसार का सबसे दुर्लभ पुण्य अर्जित होता है",
+      "description": "370与371相同，按原条数保留两次，请听音核实。",
+      "evidence": "原始 SRT 第370–371条，未核原声。",
+      "status": "open"
+    },
+    {
+      "cue": "380",
+      "type": "人名",
+      "source": "炯尼夏智仁波切说",
+      "draft_translation": "च्योंगनी श्याची रिनपोछे ने कहा है",
+      "description": "沿用第16课炯尼夏智的音译及仁波切的表列译法，未查实藏文原名。",
+      "evidence": "第16课已校对 v2 及第13课术语候选。",
+      "status": "open"
+    },
+    {
+      "cue": "404",
+      "type": "术语",
+      "source": "远离八边的境界是真正的实相",
+      "draft_translation": "आठों अंतों से परे की अवस्था ही वास्तविक स्वरूप है",
+      "description": "八边按术语表组合词中八边部分处理，未增加四边或各边解释。",
+      "evidence": "术语表离八边离四边，原稿404。",
+      "status": "open"
+    },
+    {
+      "cue": "410",
+      "type": "篇名",
+      "source": "就像《智慧品》当中说的",
+      "draft_translation": "जैसा कि प्रज्ञा अध्याय में कहा गया है",
+      "description": "只译智慧品的简称，不将完整书名加进译句。",
+      "evidence": "REF-JG17-001 A 第63行，指《入行论·智慧品》。",
+      "status": "open"
+    },
+    {
+      "cue": "426",
+      "type": "相邻同文",
+      "source": "今天就讲到这里",
+      "draft_translation": "आज यहीं तक",
+      "description": "426与427同文且各约半秒，保留两次，配音前建议听音确认。",
+      "evidence": "原始 SRT 第426–427条，未核原声。",
+      "status": "open"
+    }
+  ],
+  "term_usage": [
+    {
+      "source": "《金刚经》",
+      "cue": "1",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "1",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "7",
+      "actual_target": "प्राणियों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "汉传佛教",
+      "cue": "8",
+      "actual_target": "चीनी बौद्ध धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛法",
+      "cue": "10",
+      "actual_target": "बौद्ध धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "11",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "汉传佛教",
+      "cue": "13",
+      "actual_target": "चीनी बौद्ध धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "藏地",
+      "cue": "14",
+      "actual_target": "तिब्बती क्षेत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "正法",
+      "cue": "15",
+      "actual_target": "सद्धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "汉传佛教",
+      "cue": "17",
+      "actual_target": "चीनी बौद्ध धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "藏传佛教",
+      "cue": "18",
+      "actual_target": "तिब्बती बौद्ध धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "藏传佛教",
+      "cue": "19",
+      "actual_target": "तिब्बती बौद्ध धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "大乘佛法",
+      "cue": "20",
+      "actual_target": "महायान बौद्ध धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "发愿",
+      "cue": "24",
+      "actual_target": "प्रणिधान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "发愿",
+      "cue": "25",
+      "actual_target": "प्रणिधान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "26",
+      "actual_target": "प्राणियों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "28",
+      "actual_target": "प्राणियों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "30",
+      "actual_target": "प्राणियों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "31",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法王",
+      "cue": "33",
+      "actual_target": "धर्मराज",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法王",
+      "cue": "34",
+      "actual_target": "धर्मराज",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "罪业",
+      "cue": "34",
+      "actual_target": "पाप",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "地狱",
+      "cue": "35",
+      "actual_target": "नरक",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "36",
+      "actual_target": "प्राणी",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "地狱",
+      "cue": "36",
+      "actual_target": "नरक",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "痛苦",
+      "cue": "37",
+      "actual_target": "दुःख",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "40",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法王",
+      "cue": "41",
+      "actual_target": "धर्मराज",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "42",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "地狱",
+      "cue": "43",
+      "actual_target": "नरक",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "痛苦",
+      "cue": "44",
+      "actual_target": "दुःख",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "45",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "善根",
+      "cue": "45",
+      "actual_target": "कुशलमूल",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "罪业",
+      "cue": "46",
+      "actual_target": "पाप",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "52",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "52",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "53",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《法华经》/《妙法莲华经》",
+      "cue": "54",
+      "actual_target": "सद्धर्मपुण्डरीक सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "55",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "贪欲",
+      "cue": "60",
+      "actual_target": "राग",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "痛苦",
+      "cue": "62",
+      "actual_target": "दुःख",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "地狱",
+      "cue": "62",
+      "actual_target": "नरक",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "63",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "寺院",
+      "cue": "64",
+      "actual_target": "विहार",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "65",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "僧人",
+      "cue": "65",
+      "actual_target": "बौद्ध भिक्षुओं",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "67",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "67",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "地狱",
+      "cue": "68",
+      "actual_target": "नरक",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "70",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "70",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "汉传佛教",
+      "cue": "74",
+      "actual_target": "चीनी बौद्ध धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "77",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "77",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "79",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "80",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "82",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "84",
+      "actual_target": "भगवन्",
+      "basis": "经中当面称呼，采用呼格",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "85",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "85",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "87",
+      "actual_target": "दान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "恒河",
+      "cue": "87",
+      "actual_target": "गंगा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "88",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "88",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "89",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "90",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "90",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "90",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "91",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "密意",
+      "cue": "91",
+      "actual_target": "गूढ़ आशय",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "93",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "95",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "欢喜心",
+      "cue": "96",
+      "actual_target": "प्रसन्नता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "欢喜心",
+      "cue": "97",
+      "actual_target": "प्रसन्नता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "98",
+      "actual_target": "भगवन्",
+      "basis": "经中当面称呼，采用呼格",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "藏文",
+      "cue": "99",
+      "actual_target": "तिब्बती",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "玄奘法师",
+      "cue": "100",
+      "actual_target": "ह्वेनत्सांग आचार्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "102",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法",
+      "cue": "102",
+      "actual_target": "धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "106",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "107",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "109",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "110",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "113",
+      "actual_target": "बुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "114",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "116",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "阿罗汉",
+      "cue": "117",
+      "actual_target": "अर्हत",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "117",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "般若经",
+      "cue": "120",
+      "actual_target": "प्रज्ञापारमिता सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "121",
+      "actual_target": "भगवन्",
+      "basis": "经中当面称呼，采用呼格",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "122",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "122",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "123",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "124",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "124",
+      "actual_target": "भगवन्",
+      "basis": "经中当面称呼，采用呼格",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "125",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法",
+      "cue": "125",
+      "actual_target": "धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "126",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "福报",
+      "cue": "128",
+      "actual_target": "पुण्य फल",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "129",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "131",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "131",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "心相续",
+      "cue": "132",
+      "actual_target": "चित्त-संतान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "132",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "132",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "133",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "成就",
+      "cue": "136",
+      "actual_target": "सिद्धि",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "凡夫人",
+      "cue": "140",
+      "actual_target": "साधारण व्यक्ति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "心相续",
+      "cue": "141",
+      "actual_target": "चित्त-संतान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "智慧",
+      "cue": "142",
+      "actual_target": "प्रज्ञा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "143",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "146",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "了义",
+      "cue": "146",
+      "actual_target": "नीतार्थ",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "密意",
+      "cue": "146",
+      "actual_target": "गूढ़ आशय",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "148",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "148",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "149",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "149",
+      "actual_target": "दान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如理作意",
+      "cue": "152",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如理作意",
+      "cue": "154",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "156",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "157",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "了义",
+      "cue": "158",
+      "actual_target": "नीतार्थ",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "159",
+      "actual_target": "प्राणियों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "160",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛法",
+      "cue": "161",
+      "actual_target": "बौद्ध धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "162",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "163",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "164",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如理作意",
+      "cue": "167",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "168",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "散乱",
+      "cue": "168",
+      "actual_target": "विक्षेप",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "169",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "了义",
+      "cue": "171",
+      "actual_target": "नीतार्थ",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "173",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "善法",
+      "cue": "174",
+      "actual_target": "कुशल धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "高僧大德",
+      "cue": "176",
+      "actual_target": "महान आचार्यों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如理作意",
+      "cue": "177",
+      "actual_target": "योनिशो मनसिकार",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "181",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "188",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "193",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "布施",
+      "cue": "197",
+      "actual_target": "दान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "恒河",
+      "cue": "197",
+      "actual_target": "गंगा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "198",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "199",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "199",
+      "actual_target": "बुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "200",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "202",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "202",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "203",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "204",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "204",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "了义",
+      "cue": "204",
+      "actual_target": "नीतार्थ",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "205",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "206",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "密意",
+      "cue": "206",
+      "actual_target": "गूढ़ आशय",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "207",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法门",
+      "cue": "207",
+      "actual_target": "साधना पद्धति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《入中论》",
+      "cue": "208",
+      "actual_target": "मध्यमकावतार",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "209",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "月称菩萨",
+      "cue": "211",
+      "actual_target": "चंद्रकीर्ति",
+      "basis": "取人名部分，论师按本句称呼",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "211",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法门",
+      "cue": "211",
+      "actual_target": "साधना पद्धति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "215",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "216",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "216",
+      "actual_target": "बुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "217",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "217",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "218",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "219",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "220",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "221",
+      "actual_target": "प्राणी",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "221",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "轮回",
+      "cue": "221",
+      "actual_target": "संसार",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "三界",
+      "cue": "221",
+      "actual_target": "त्रिलोक",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "222",
+      "actual_target": "प्राणियों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "222",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "大悲心",
+      "cue": "223",
+      "actual_target": "महाकरुणा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "大悲心",
+      "cue": "225",
+      "actual_target": "महाकरुणा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "菩萨",
+      "cue": "225",
+      "actual_target": "बोधिसत्वों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "大悲心",
+      "cue": "226",
+      "actual_target": "महाकरुणा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "智慧",
+      "cue": "226",
+      "actual_target": "प्रज्ञा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "227",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "228",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "228",
+      "actual_target": "भगवन्",
+      "basis": "经中当面称呼，采用呼格",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "230",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "凡夫人",
+      "cue": "231",
+      "actual_target": "साधारण व्यक्ति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "心相续",
+      "cue": "231",
+      "actual_target": "चित्त-संतान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "善根",
+      "cue": "231",
+      "actual_target": "कुशलमूल",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "轮回",
+      "cue": "232",
+      "actual_target": "संसार",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "遣除",
+      "cue": "233",
+      "actual_target": "निवारण",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "237",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "237",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "240",
+      "actual_target": "प्राणियों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "240",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "243",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "244",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "大悲心",
+      "cue": "246",
+      "actual_target": "महाकरुणा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "246",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "246",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "248",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "249",
+      "actual_target": "बुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "249",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "众生",
+      "cue": "254",
+      "actual_target": "प्राणियों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "一地菩萨",
+      "cue": "257",
+      "actual_target": "प्रथम भूमि के बोधिसत्व",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德（长处、价值）",
+      "cue": "258",
+      "actual_target": "गुण",
+      "basis": "此处指德能与特质",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "俱舍",
+      "cue": "259",
+      "actual_target": "अभिधर्मकोश",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "260",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "261",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "阿罗汉",
+      "cue": "262",
+      "actual_target": "अर्हत",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "阿罗汉",
+      "cue": "263",
+      "actual_target": "अर्हत",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "小乘",
+      "cue": "263",
+      "actual_target": "श्रावकयान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "264",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "智慧",
+      "cue": "265",
+      "actual_target": "प्रज्ञा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "菩萨",
+      "cue": "265",
+      "actual_target": "बोधिसत्व",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "267",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "声闻",
+      "cue": "267",
+      "actual_target": "श्रावकों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "268",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "菩萨",
+      "cue": "268",
+      "actual_target": "बोधिसत्वों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "270",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "270",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "声闻",
+      "cue": "270",
+      "actual_target": "श्रावकों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "271",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "271",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "菩萨",
+      "cue": "271",
+      "actual_target": "बोधिसत्वों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟空性",
+      "cue": "273",
+      "actual_target": "शून्यता का बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "阿罗汉",
+      "cue": "273",
+      "actual_target": "अर्हतों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "声闻",
+      "cue": "273",
+      "actual_target": "श्रावक",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "274",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "274",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "275",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "佛陀",
+      "cue": "275",
+      "actual_target": "बुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法",
+      "cue": "278",
+      "actual_target": "धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "大乘",
+      "cue": "280",
+      "actual_target": "महायान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法",
+      "cue": "280",
+      "actual_target": "धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "283",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "声闻",
+      "cue": "283",
+      "actual_target": "श्रावक",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "缘觉",
+      "cue": "283",
+      "actual_target": "प्रत्येकबुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "284",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "284",
+      "actual_target": "आसक्ति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法",
+      "cue": "285",
+      "actual_target": "धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "286",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "286",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "小乘",
+      "cue": "287",
+      "actual_target": "श्रावकयान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "288",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "288",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "289",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法",
+      "cue": "289",
+      "actual_target": "धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "道友",
+      "cue": "291",
+      "actual_target": "धर्म मित्रों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法",
+      "cue": "291",
+      "actual_target": "धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "293",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "293",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "295",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "296",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "297",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "298",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法师",
+      "cue": "298",
+      "actual_target": "आचार्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "汉地",
+      "cue": "298",
+      "actual_target": "चीन के हान क्षेत्र",
+      "basis": "全课首次，属格随 क्षेत्र 处于斜格",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "299",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "弟子",
+      "cue": "299",
+      "actual_target": "शिष्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "300",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "301",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "302",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "304",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "皈依",
+      "cue": "305",
+      "actual_target": "शरण",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "大圆满",
+      "cue": "306",
+      "actual_target": "ज़ोकचेन",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "307",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "大圆满",
+      "cue": "308",
+      "actual_target": "ज़ोकचेन",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "无垢光尊者",
+      "cue": "309",
+      "actual_target": "पूज्य लोंगचेनपा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "解脱",
+      "cue": "310",
+      "actual_target": "मोक्ष",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "解脱",
+      "cue": "311",
+      "actual_target": "मोक्ष",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "密宗",
+      "cue": "312",
+      "actual_target": "वज्रयान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "方便",
+      "cue": "312",
+      "actual_target": "उपाय",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "显宗",
+      "cue": "313",
+      "actual_target": "सूत्रयान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "经典",
+      "cue": "314",
+      "actual_target": "सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "须菩提",
+      "cue": "315",
+      "actual_target": "सुभूति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "密宗",
+      "cue": "315",
+      "actual_target": "वज्रयान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "显宗",
+      "cue": "315",
+      "actual_target": "सूत्रयान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "317",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "317",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "317",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "318",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "319",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "320",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "320",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "320",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "321",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "321",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "322",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "324",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "324",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "325",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "326",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "327",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "328",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "329",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "330",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "330",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "330",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "心相续",
+      "cue": "331",
+      "actual_target": "चित्त-संतान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "333",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "了义",
+      "cue": "333",
+      "actual_target": "नीतार्थ",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "334",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "334",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "334",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "因缘",
+      "cue": "335",
+      "actual_target": "कारण और प्रत्यय",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "菩萨",
+      "cue": "336",
+      "actual_target": "बोधिसत्व",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义谛",
+      "cue": "337",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "337",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "337",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义谛",
+      "cue": "338",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "338",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "338",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "338",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "339",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《华严经》",
+      "cue": "340",
+      "actual_target": "बुद्धावतंसक सूत्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "341",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "342",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "343",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "344",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "345",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "清净",
+      "cue": "345",
+      "actual_target": "विशुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "心相续",
+      "cue": "346",
+      "actual_target": "चित्त-संतान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "智慧",
+      "cue": "347",
+      "actual_target": "प्रज्ञा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "347",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "348",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "353",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "正法",
+      "cue": "353",
+      "actual_target": "सद्धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "修持",
+      "cue": "353",
+      "actual_target": "साधना",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "355",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "烦恼",
+      "cue": "357",
+      "actual_target": "क्लेशों",
+      "basis": "根据本句语境选择表列义项或调整数、格及连接词",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "三宝",
+      "cue": "358",
+      "actual_target": "त्रिरत्न",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "上师",
+      "cue": "358",
+      "actual_target": "गुरु",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "358",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "359",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "成就",
+      "cue": "360",
+      "actual_target": "सिद्धि",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "神通",
+      "cue": "363",
+      "actual_target": "अभिज्ञा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "六祖惠能",
+      "cue": "366",
+      "actual_target": "छठे चान कुलगुरु",
+      "basis": "原话只称六祖，沿用上课称谓而不补姓名",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《金刚经》",
+      "cue": "367",
+      "actual_target": "वज्रसूत्र",
+      "basis": "采用主表首个书名，与前课一致",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "信心",
+      "cue": "367",
+      "actual_target": "श्रद्धा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "心相续",
+      "cue": "368",
+      "actual_target": "चित्त-संतान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "证悟",
+      "cue": "368",
+      "actual_target": "बोध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "370",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "功德",
+      "cue": "371",
+      "actual_target": "पुण्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世尊",
+      "cue": "373",
+      "actual_target": "भगवन्",
+      "basis": "经中当面称呼，采用呼格",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "374",
+      "actual_target": "तथागत",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "藏文",
+      "cue": "375",
+      "actual_target": "तिब्बती",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "玄奘法师",
+      "cue": "376",
+      "actual_target": "ह्वेनत्सांग आचार्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "心相续",
+      "cue": "377",
+      "actual_target": "चित्त-संतान",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "仁波切",
+      "cue": "380",
+      "actual_target": "रिनपोछे",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "凡夫人",
+      "cue": "384",
+      "actual_target": "साधारण व्यक्ति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "贪嗔痴",
+      "cue": "384",
+      "actual_target": "राग द्वेष मोह",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "386",
+      "actual_target": "आसक्ति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "《中论》",
+      "cue": "392",
+      "actual_target": "मध्यमक मूल शास्त्र",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法",
+      "cue": "394",
+      "actual_target": "धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "智慧",
+      "cue": "395",
+      "actual_target": "प्रज्ञा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "401",
+      "actual_target": "आसक्ति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "中观",
+      "cue": "403",
+      "actual_target": "माध्यमिक",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义谛",
+      "cue": "407",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "智慧",
+      "cue": "410",
+      "actual_target": "प्रज्ञा",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "411",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "执著",
+      "cue": "412",
+      "actual_target": "आसक्ति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "空性",
+      "cue": "413",
+      "actual_target": "शून्यता",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "离戏",
+      "cue": "414",
+      "actual_target": "प्रपंच से परे",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "释迦牟尼佛",
+      "cue": "417",
+      "actual_target": "शाक्यमुनि बुद्ध",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "了义",
+      "cue": "417",
+      "actual_target": "नीतार्थ",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "胜义",
+      "cue": "418",
+      "actual_target": "परमार्थ सत्य",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如梦如幻",
+      "cue": "420",
+      "actual_target": "स्वप्न और माया",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "世俗",
+      "cue": "420",
+      "actual_target": "संवृति",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "422",
+      "actual_target": "तथागत",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "423",
+      "actual_target": "तथागत",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "法",
+      "cue": "423",
+      "actual_target": "धर्म",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    },
+    {
+      "source": "如来",
+      "cue": "424",
+      "actual_target": "तथागत",
+      "basis": "按项目术语表使用指定译法",
+      "status": "used-not-language-verified"
+    }
+  ],
+  "alignment": {
+    "1": {
+      "source_indices": [
+        "1"
+      ],
+      "note": ""
+    },
+    "2": {
+      "source_indices": [
+        "2"
+      ],
+      "note": ""
+    },
+    "3": {
+      "source_indices": [
+        "3"
+      ],
+      "note": ""
+    },
+    "4": {
+      "source_indices": [
+        "4"
+      ],
+      "note": ""
+    },
+    "5": {
+      "source_indices": [
+        "5"
+      ],
+      "note": ""
+    },
+    "6": {
+      "source_indices": [
+        "6"
+      ],
+      "note": ""
+    },
+    "7": {
+      "source_indices": [
+        "7"
+      ],
+      "note": ""
+    },
+    "8": {
+      "source_indices": [
+        "8"
+      ],
+      "note": ""
+    },
+    "9": {
+      "source_indices": [
+        "9"
+      ],
+      "note": ""
+    },
+    "10": {
+      "source_indices": [
+        "10"
+      ],
+      "note": ""
+    },
+    "11": {
+      "source_indices": [
+        "11"
+      ],
+      "note": ""
+    },
+    "12": {
+      "source_indices": [
+        "12"
+      ],
+      "note": ""
+    },
+    "13": {
+      "source_indices": [
+        "13"
+      ],
+      "note": ""
+    },
+    "14": {
+      "source_indices": [
+        "14",
+        "15",
+        "16"
+      ],
+      "note": "将希望的内容按一方面与另一方面连读"
+    },
+    "15": {
+      "source_indices": [
+        "14",
+        "15",
+        "16"
+      ],
+      "note": "将希望的内容按一方面与另一方面连读"
+    },
+    "16": {
+      "source_indices": [
+        "14",
+        "15",
+        "16"
+      ],
+      "note": "将希望的内容按一方面与另一方面连读"
+    },
+    "17": {
+      "source_indices": [
+        "17"
+      ],
+      "note": ""
+    },
+    "18": {
+      "source_indices": [
+        "18"
+      ],
+      "note": ""
+    },
+    "19": {
+      "source_indices": [
+        "19"
+      ],
+      "note": ""
+    },
+    "20": {
+      "source_indices": [
+        "20"
+      ],
+      "note": ""
+    },
+    "21": {
+      "source_indices": [
+        "21"
+      ],
+      "note": ""
+    },
+    "22": {
+      "source_indices": [
+        "22"
+      ],
+      "note": ""
+    },
+    "23": {
+      "source_indices": [
+        "23"
+      ],
+      "note": ""
+    },
+    "24": {
+      "source_indices": [
+        "24"
+      ],
+      "note": ""
+    },
+    "25": {
+      "source_indices": [
+        "25"
+      ],
+      "note": ""
+    },
+    "26": {
+      "source_indices": [
+        "26"
+      ],
+      "note": ""
+    },
+    "27": {
+      "source_indices": [
+        "27"
+      ],
+      "note": ""
+    },
+    "28": {
+      "source_indices": [
+        "28"
+      ],
+      "note": ""
+    },
+    "29": {
+      "source_indices": [
+        "29"
+      ],
+      "note": ""
+    },
+    "30": {
+      "source_indices": [
+        "30"
+      ],
+      "note": ""
+    },
+    "31": {
+      "source_indices": [
+        "31"
+      ],
+      "note": ""
+    },
+    "32": {
+      "source_indices": [
+        "32"
+      ],
+      "note": ""
+    },
+    "33": {
+      "source_indices": [
+        "33"
+      ],
+      "note": ""
+    },
+    "34": {
+      "source_indices": [
+        "34"
+      ],
+      "note": ""
+    },
+    "35": {
+      "source_indices": [
+        "35"
+      ],
+      "note": ""
+    },
+    "36": {
+      "source_indices": [
+        "36"
+      ],
+      "note": ""
+    },
+    "37": {
+      "source_indices": [
+        "37"
+      ],
+      "note": ""
+    },
+    "38": {
+      "source_indices": [
+        "38"
+      ],
+      "note": ""
+    },
+    "39": {
+      "source_indices": [
+        "39"
+      ],
+      "note": ""
+    },
+    "40": {
+      "source_indices": [
+        "40"
+      ],
+      "note": ""
+    },
+    "41": {
+      "source_indices": [
+        "41"
+      ],
+      "note": ""
+    },
+    "42": {
+      "source_indices": [
+        "42"
+      ],
+      "note": ""
+    },
+    "43": {
+      "source_indices": [
+        "43",
+        "44"
+      ],
+      "note": "依印地语语序将受苦的谓语置后"
+    },
+    "44": {
+      "source_indices": [
+        "43",
+        "44"
+      ],
+      "note": "依印地语语序将受苦的谓语置后"
+    },
+    "45": {
+      "source_indices": [
+        "45"
+      ],
+      "note": ""
+    },
+    "46": {
+      "source_indices": [
+        "46"
+      ],
+      "note": ""
+    },
+    "47": {
+      "source_indices": [
+        "47"
+      ],
+      "note": ""
+    },
+    "48": {
+      "source_indices": [
+        "48"
+      ],
+      "note": ""
+    },
+    "49": {
+      "source_indices": [
+        "49"
+      ],
+      "note": ""
+    },
+    "50": {
+      "source_indices": [
+        "50"
+      ],
+      "note": ""
+    },
+    "51": {
+      "source_indices": [
+        "51"
+      ],
+      "note": ""
+    },
+    "52": {
+      "source_indices": [
+        "52"
+      ],
+      "note": ""
+    },
+    "53": {
+      "source_indices": [
+        "53"
+      ],
+      "note": ""
+    },
+    "54": {
+      "source_indices": [
+        "54",
+        "55",
+        "56"
+      ],
+      "note": "两部经的数量先列出，印刷与赠送的动作放在后面"
+    },
+    "55": {
+      "source_indices": [
+        "54",
+        "55",
+        "56"
+      ],
+      "note": "两部经的数量先列出，印刷与赠送的动作放在后面"
+    },
+    "56": {
+      "source_indices": [
+        "54",
+        "55",
+        "56"
+      ],
+      "note": "两部经的数量先列出，印刷与赠送的动作放在后面"
+    },
+    "57": {
+      "source_indices": [
+        "57"
+      ],
+      "note": ""
+    },
+    "58": {
+      "source_indices": [
+        "58"
+      ],
+      "note": ""
+    },
+    "59": {
+      "source_indices": [
+        "59"
+      ],
+      "note": ""
+    },
+    "60": {
+      "source_indices": [
+        "60"
+      ],
+      "note": ""
+    },
+    "61": {
+      "source_indices": [
+        "61"
+      ],
+      "note": ""
+    },
+    "62": {
+      "source_indices": [
+        "62"
+      ],
+      "note": ""
+    },
+    "63": {
+      "source_indices": [
+        "63"
+      ],
+      "note": ""
+    },
+    "64": {
+      "source_indices": [
+        "64"
+      ],
+      "note": ""
+    },
+    "65": {
+      "source_indices": [
+        "65"
+      ],
+      "note": ""
+    },
+    "66": {
+      "source_indices": [
+        "66"
+      ],
+      "note": ""
+    },
+    "67": {
+      "source_indices": [
+        "67"
+      ],
+      "note": ""
+    },
+    "68": {
+      "source_indices": [
+        "68"
+      ],
+      "note": ""
+    },
+    "69": {
+      "source_indices": [
+        "69"
+      ],
+      "note": ""
+    },
+    "70": {
+      "source_indices": [
+        "70"
+      ],
+      "note": ""
+    },
+    "71": {
+      "source_indices": [
+        "71"
+      ],
+      "note": ""
+    },
+    "72": {
+      "source_indices": [
+        "72"
+      ],
+      "note": ""
+    },
+    "73": {
+      "source_indices": [
+        "73"
+      ],
+      "note": ""
+    },
+    "74": {
+      "source_indices": [
+        "74",
+        "75"
+      ],
+      "note": "两部书名先列出，主句谓语后置"
+    },
+    "75": {
+      "source_indices": [
+        "74",
+        "75"
+      ],
+      "note": "两部书名先列出，主句谓语后置"
+    },
+    "76": {
+      "source_indices": [
+        "76"
+      ],
+      "note": ""
+    },
+    "77": {
+      "source_indices": [
+        "77"
+      ],
+      "note": ""
+    },
+    "78": {
+      "source_indices": [
+        "78"
+      ],
+      "note": ""
+    },
+    "79": {
+      "source_indices": [
+        "79"
+      ],
+      "note": ""
+    },
+    "80": {
+      "source_indices": [
+        "80"
+      ],
+      "note": ""
+    },
+    "81": {
+      "source_indices": [
+        "81"
+      ],
+      "note": ""
+    },
+    "82": {
+      "source_indices": [
+        "82"
+      ],
+      "note": ""
+    },
+    "83": {
+      "source_indices": [
+        "83"
+      ],
+      "note": ""
+    },
+    "84": {
+      "source_indices": [
+        "84"
+      ],
+      "note": ""
+    },
+    "85": {
+      "source_indices": [
+        "85",
+        "86",
+        "87",
+        "88"
+      ],
+      "note": "比较两种功德，条件在前，比较结论在后"
+    },
+    "86": {
+      "source_indices": [
+        "85",
+        "86",
+        "87",
+        "88"
+      ],
+      "note": "比较两种功德，条件在前，比较结论在后"
+    },
+    "87": {
+      "source_indices": [
+        "85",
+        "86",
+        "87",
+        "88"
+      ],
+      "note": "比较两种功德，条件在前，比较结论在后"
+    },
+    "88": {
+      "source_indices": [
+        "85",
+        "86",
+        "87",
+        "88"
+      ],
+      "note": "比较两种功德，条件在前，比较结论在后"
+    },
+    "89": {
+      "source_indices": [
+        "89"
+      ],
+      "note": ""
+    },
+    "90": {
+      "source_indices": [
+        "90"
+      ],
+      "note": ""
+    },
+    "91": {
+      "source_indices": [
+        "91"
+      ],
+      "note": ""
+    },
+    "92": {
+      "source_indices": [
+        "92"
+      ],
+      "note": ""
+    },
+    "93": {
+      "source_indices": [
+        "93"
+      ],
+      "note": ""
+    },
+    "94": {
+      "source_indices": [
+        "94"
+      ],
+      "note": ""
+    },
+    "95": {
+      "source_indices": [
+        "95"
+      ],
+      "note": ""
+    },
+    "96": {
+      "source_indices": [
+        "96"
+      ],
+      "note": ""
+    },
+    "97": {
+      "source_indices": [
+        "97"
+      ],
+      "note": ""
+    },
+    "98": {
+      "source_indices": [
+        "98"
+      ],
+      "note": ""
+    },
+    "99": {
+      "source_indices": [
+        "99"
+      ],
+      "note": ""
+    },
+    "100": {
+      "source_indices": [
+        "100"
+      ],
+      "note": ""
+    },
+    "101": {
+      "source_indices": [
+        "101"
+      ],
+      "note": ""
+    },
+    "102": {
+      "source_indices": [
+        "102"
+      ],
+      "note": ""
+    },
+    "103": {
+      "source_indices": [
+        "103"
+      ],
+      "note": ""
+    },
+    "104": {
+      "source_indices": [
+        "104"
+      ],
+      "note": ""
+    },
+    "105": {
+      "source_indices": [
+        "105"
+      ],
+      "note": ""
+    },
+    "106": {
+      "source_indices": [
+        "106"
+      ],
+      "note": ""
+    },
+    "107": {
+      "source_indices": [
+        "107"
+      ],
+      "note": ""
+    },
+    "108": {
+      "source_indices": [
+        "108"
+      ],
+      "note": ""
+    },
+    "109": {
+      "source_indices": [
+        "109"
+      ],
+      "note": ""
+    },
+    "110": {
+      "source_indices": [
+        "110"
+      ],
+      "note": ""
+    },
+    "111": {
+      "source_indices": [
+        "111"
+      ],
+      "note": ""
+    },
+    "112": {
+      "source_indices": [
+        "112"
+      ],
+      "note": ""
+    },
+    "113": {
+      "source_indices": [
+        "113",
+        "114"
+      ],
+      "note": "把宣说的宾语接在称呼之后，谓语落在114条"
+    },
+    "114": {
+      "source_indices": [
+        "113",
+        "114"
+      ],
+      "note": "把宣说的宾语接在称呼之后，谓语落在114条"
+    },
+    "115": {
+      "source_indices": [
+        "115"
+      ],
+      "note": ""
+    },
+    "116": {
+      "source_indices": [
+        "116"
+      ],
+      "note": ""
+    },
+    "117": {
+      "source_indices": [
+        "117"
+      ],
+      "note": ""
+    },
+    "118": {
+      "source_indices": [
+        "118"
+      ],
+      "note": ""
+    },
+    "119": {
+      "source_indices": [
+        "119"
+      ],
+      "note": ""
+    },
+    "120": {
+      "source_indices": [
+        "120"
+      ],
+      "note": ""
+    },
+    "121": {
+      "source_indices": [
+        "121",
+        "122",
+        "123"
+      ],
+      "note": "条件、证悟与功德判断按引文连续表达"
+    },
+    "122": {
+      "source_indices": [
+        "121",
+        "122",
+        "123"
+      ],
+      "note": "条件、证悟与功德判断按引文连续表达"
+    },
+    "123": {
+      "source_indices": [
+        "121",
+        "122",
+        "123"
+      ],
+      "note": "条件、证悟与功德判断按引文连续表达"
+    },
+    "124": {
+      "source_indices": [
+        "124"
+      ],
+      "note": ""
+    },
+    "125": {
+      "source_indices": [
+        "125"
+      ],
+      "note": ""
+    },
+    "126": {
+      "source_indices": [
+        "126"
+      ],
+      "note": ""
+    },
+    "127": {
+      "source_indices": [
+        "127"
+      ],
+      "note": ""
+    },
+    "128": {
+      "source_indices": [
+        "128"
+      ],
+      "note": ""
+    },
+    "129": {
+      "source_indices": [
+        "129"
+      ],
+      "note": ""
+    },
+    "130": {
+      "source_indices": [
+        "130"
+      ],
+      "note": ""
+    },
+    "131": {
+      "source_indices": [
+        "131"
+      ],
+      "note": ""
+    },
+    "132": {
+      "source_indices": [
+        "132"
+      ],
+      "note": ""
+    },
+    "133": {
+      "source_indices": [
+        "133"
+      ],
+      "note": ""
+    },
+    "134": {
+      "source_indices": [
+        "134"
+      ],
+      "note": ""
+    },
+    "135": {
+      "source_indices": [
+        "135",
+        "136"
+      ],
+      "note": "先交代范围，再落到获得殊胜成就"
+    },
+    "136": {
+      "source_indices": [
+        "135",
+        "136"
+      ],
+      "note": "先交代范围，再落到获得殊胜成就"
+    },
+    "137": {
+      "source_indices": [
+        "137"
+      ],
+      "note": ""
+    },
+    "138": {
+      "source_indices": [
+        "138"
+      ],
+      "note": ""
+    },
+    "139": {
+      "source_indices": [
+        "139"
+      ],
+      "note": ""
+    },
+    "140": {
+      "source_indices": [
+        "140"
+      ],
+      "note": ""
+    },
+    "141": {
+      "source_indices": [
+        "141"
+      ],
+      "note": ""
+    },
+    "142": {
+      "source_indices": [
+        "142"
+      ],
+      "note": ""
+    },
+    "143": {
+      "source_indices": [
+        "143"
+      ],
+      "note": ""
+    },
+    "144": {
+      "source_indices": [
+        "144"
+      ],
+      "note": ""
+    },
+    "145": {
+      "source_indices": [
+        "145"
+      ],
+      "note": ""
+    },
+    "146": {
+      "source_indices": [
+        "146"
+      ],
+      "note": ""
+    },
+    "147": {
+      "source_indices": [
+        "147"
+      ],
+      "note": ""
+    },
+    "148": {
+      "source_indices": [
+        "148"
+      ],
+      "note": ""
+    },
+    "149": {
+      "source_indices": [
+        "149"
+      ],
+      "note": ""
+    },
+    "150": {
+      "source_indices": [
+        "150"
+      ],
+      "note": ""
+    },
+    "151": {
+      "source_indices": [
+        "151",
+        "152",
+        "153"
+      ],
+      "note": "总述与递进并列，强调句放在结尾"
+    },
+    "152": {
+      "source_indices": [
+        "151",
+        "152",
+        "153"
+      ],
+      "note": "总述与递进并列，强调句放在结尾"
+    },
+    "153": {
+      "source_indices": [
+        "151",
+        "152",
+        "153"
+      ],
+      "note": "总述与递进并列，强调句放在结尾"
+    },
+    "154": {
+      "source_indices": [
+        "154"
+      ],
+      "note": ""
+    },
+    "155": {
+      "source_indices": [
+        "155"
+      ],
+      "note": ""
+    },
+    "156": {
+      "source_indices": [
+        "156"
+      ],
+      "note": ""
+    },
+    "157": {
+      "source_indices": [
+        "157"
+      ],
+      "note": ""
+    },
+    "158": {
+      "source_indices": [
+        "158"
+      ],
+      "note": ""
+    },
+    "159": {
+      "source_indices": [
+        "159"
+      ],
+      "note": ""
+    },
+    "160": {
+      "source_indices": [
+        "160"
+      ],
+      "note": ""
+    },
+    "161": {
+      "source_indices": [
+        "161"
+      ],
+      "note": ""
+    },
+    "162": {
+      "source_indices": [
+        "162"
+      ],
+      "note": ""
+    },
+    "163": {
+      "source_indices": [
+        "163"
+      ],
+      "note": ""
+    },
+    "164": {
+      "source_indices": [
+        "164"
+      ],
+      "note": ""
+    },
+    "165": {
+      "source_indices": [
+        "165"
+      ],
+      "note": ""
+    },
+    "166": {
+      "source_indices": [
+        "166"
+      ],
+      "note": ""
+    },
+    "167": {
+      "source_indices": [
+        "167"
+      ],
+      "note": ""
+    },
+    "168": {
+      "source_indices": [
+        "168"
+      ],
+      "note": ""
+    },
+    "169": {
+      "source_indices": [
+        "169"
+      ],
+      "note": ""
+    },
+    "170": {
+      "source_indices": [
+        "170"
+      ],
+      "note": ""
+    },
+    "171": {
+      "source_indices": [
+        "171"
+      ],
+      "note": ""
+    },
+    "172": {
+      "source_indices": [
+        "172"
+      ],
+      "note": ""
+    },
+    "173": {
+      "source_indices": [
+        "173"
+      ],
+      "note": ""
+    },
+    "174": {
+      "source_indices": [
+        "174"
+      ],
+      "note": ""
+    },
+    "175": {
+      "source_indices": [
+        "175"
+      ],
+      "note": ""
+    },
+    "176": {
+      "source_indices": [
+        "176"
+      ],
+      "note": ""
+    },
+    "177": {
+      "source_indices": [
+        "177"
+      ],
+      "note": ""
+    },
+    "178": {
+      "source_indices": [
+        "178"
+      ],
+      "note": ""
+    },
+    "179": {
+      "source_indices": [
+        "179"
+      ],
+      "note": ""
+    },
+    "180": {
+      "source_indices": [
+        "180"
+      ],
+      "note": ""
+    },
+    "181": {
+      "source_indices": [
+        "181"
+      ],
+      "note": ""
+    },
+    "182": {
+      "source_indices": [
+        "182"
+      ],
+      "note": ""
+    },
+    "183": {
+      "source_indices": [
+        "183"
+      ],
+      "note": ""
+    },
+    "184": {
+      "source_indices": [
+        "184"
+      ],
+      "note": ""
+    },
+    "185": {
+      "source_indices": [
+        "185"
+      ],
+      "note": ""
+    },
+    "186": {
+      "source_indices": [
+        "186"
+      ],
+      "note": ""
+    },
+    "187": {
+      "source_indices": [
+        "187"
+      ],
+      "note": ""
+    },
+    "188": {
+      "source_indices": [
+        "188"
+      ],
+      "note": ""
+    },
+    "189": {
+      "source_indices": [
+        "189"
+      ],
+      "note": ""
+    },
+    "190": {
+      "source_indices": [
+        "190"
+      ],
+      "note": ""
+    },
+    "191": {
+      "source_indices": [
+        "191"
+      ],
+      "note": ""
+    },
+    "192": {
+      "source_indices": [
+        "192"
+      ],
+      "note": ""
+    },
+    "193": {
+      "source_indices": [
+        "193"
+      ],
+      "note": ""
+    },
+    "194": {
+      "source_indices": [
+        "194"
+      ],
+      "note": ""
+    },
+    "195": {
+      "source_indices": [
+        "195"
+      ],
+      "note": ""
+    },
+    "196": {
+      "source_indices": [
+        "196",
+        "197"
+      ],
+      "note": "比较结论在前，关系从句连同千百万劫和布施对象后置"
+    },
+    "197": {
+      "source_indices": [
+        "196",
+        "197"
+      ],
+      "note": "比较结论在前，关系从句连同千百万劫和布施对象后置"
+    },
+    "198": {
+      "source_indices": [
+        "198"
+      ],
+      "note": ""
+    },
+    "199": {
+      "source_indices": [
+        "199",
+        "200"
+      ],
+      "note": "亲闻置前，闻法的谓语在后"
+    },
+    "200": {
+      "source_indices": [
+        "199",
+        "200"
+      ],
+      "note": "亲闻置前，闻法的谓语在后"
+    },
+    "201": {
+      "source_indices": [
+        "201"
+      ],
+      "note": ""
+    },
+    "202": {
+      "source_indices": [
+        "202"
+      ],
+      "note": ""
+    },
+    "203": {
+      "source_indices": [
+        "203",
+        "204"
+      ],
+      "note": "将宣说的动作放在宾语之后"
+    },
+    "204": {
+      "source_indices": [
+        "203",
+        "204"
+      ],
+      "note": "将宣说的动作放在宾语之后"
+    },
+    "205": {
+      "source_indices": [
+        "205"
+      ],
+      "note": ""
+    },
+    "206": {
+      "source_indices": [
+        "206"
+      ],
+      "note": ""
+    },
+    "207": {
+      "source_indices": [
+        "207"
+      ],
+      "note": ""
+    },
+    "208": {
+      "source_indices": [
+        "208"
+      ],
+      "note": ""
+    },
+    "209": {
+      "source_indices": [
+        "209",
+        "210"
+      ],
+      "note": "同一偈颂的条件与两种表现连读"
+    },
+    "210": {
+      "source_indices": [
+        "209",
+        "210"
+      ],
+      "note": "同一偈颂的条件与两种表现连读"
+    },
+    "211": {
+      "source_indices": [
+        "211"
+      ],
+      "note": ""
+    },
+    "212": {
+      "source_indices": [
+        "212"
+      ],
+      "note": ""
+    },
+    "213": {
+      "source_indices": [
+        "213"
+      ],
+      "note": ""
+    },
+    "214": {
+      "source_indices": [
+        "214",
+        "215"
+      ],
+      "note": "将受法者前置，宣讲动作放在句末"
+    },
+    "215": {
+      "source_indices": [
+        "214",
+        "215"
+      ],
+      "note": "将受法者前置，宣讲动作放在句末"
+    },
+    "216": {
+      "source_indices": [
+        "216"
+      ],
+      "note": ""
+    },
+    "217": {
+      "source_indices": [
+        "217"
+      ],
+      "note": ""
+    },
+    "218": {
+      "source_indices": [
+        "218"
+      ],
+      "note": ""
+    },
+    "219": {
+      "source_indices": [
+        "219"
+      ],
+      "note": ""
+    },
+    "220": {
+      "source_indices": [
+        "220"
+      ],
+      "note": ""
+    },
+    "221": {
+      "source_indices": [
+        "221"
+      ],
+      "note": ""
+    },
+    "222": {
+      "source_indices": [
+        "222"
+      ],
+      "note": ""
+    },
+    "223": {
+      "source_indices": [
+        "223"
+      ],
+      "note": ""
+    },
+    "224": {
+      "source_indices": [
+        "224"
+      ],
+      "note": ""
+    },
+    "225": {
+      "source_indices": [
+        "225"
+      ],
+      "note": ""
+    },
+    "226": {
+      "source_indices": [
+        "226"
+      ],
+      "note": ""
+    },
+    "227": {
+      "source_indices": [
+        "227"
+      ],
+      "note": ""
+    },
+    "228": {
+      "source_indices": [
+        "228"
+      ],
+      "note": ""
+    },
+    "229": {
+      "source_indices": [
+        "229"
+      ],
+      "note": ""
+    },
+    "230": {
+      "source_indices": [
+        "230"
+      ],
+      "note": ""
+    },
+    "231": {
+      "source_indices": [
+        "231"
+      ],
+      "note": ""
+    },
+    "232": {
+      "source_indices": [
+        "232"
+      ],
+      "note": ""
+    },
+    "233": {
+      "source_indices": [
+        "233"
+      ],
+      "note": ""
+    },
+    "234": {
+      "source_indices": [
+        "234"
+      ],
+      "note": ""
+    },
+    "235": {
+      "source_indices": [
+        "235"
+      ],
+      "note": ""
+    },
+    "236": {
+      "source_indices": [
+        "236"
+      ],
+      "note": ""
+    },
+    "237": {
+      "source_indices": [
+        "237"
+      ],
+      "note": ""
+    },
+    "238": {
+      "source_indices": [
+        "238"
+      ],
+      "note": ""
+    },
+    "239": {
+      "source_indices": [
+        "239"
+      ],
+      "note": ""
+    },
+    "240": {
+      "source_indices": [
+        "240"
+      ],
+      "note": ""
+    },
+    "241": {
+      "source_indices": [
+        "241"
+      ],
+      "note": ""
+    },
+    "242": {
+      "source_indices": [
+        "242"
+      ],
+      "note": ""
+    },
+    "243": {
+      "source_indices": [
+        "243"
+      ],
+      "note": ""
+    },
+    "244": {
+      "source_indices": [
+        "244"
+      ],
+      "note": ""
+    },
+    "245": {
+      "source_indices": [
+        "245",
+        "246"
+      ],
+      "note": "眼泪的来源和流泪的动作合成一个印地语句子"
+    },
+    "246": {
+      "source_indices": [
+        "245",
+        "246"
+      ],
+      "note": "眼泪的来源和流泪的动作合成一个印地语句子"
+    },
+    "247": {
+      "source_indices": [
+        "247"
+      ],
+      "note": ""
+    },
+    "248": {
+      "source_indices": [
+        "248"
+      ],
+      "note": ""
+    },
+    "249": {
+      "source_indices": [
+        "249",
+        "250"
+      ],
+      "note": "先引出说话内容，保留讲者插入解释前未完的引语"
+    },
+    "250": {
+      "source_indices": [
+        "249",
+        "250"
+      ],
+      "note": "先引出说话内容，保留讲者插入解释前未完的引语"
+    },
+    "251": {
+      "source_indices": [
+        "251"
+      ],
+      "note": ""
+    },
+    "252": {
+      "source_indices": [
+        "252"
+      ],
+      "note": ""
+    },
+    "253": {
+      "source_indices": [
+        "253"
+      ],
+      "note": ""
+    },
+    "254": {
+      "source_indices": [
+        "254"
+      ],
+      "note": ""
+    },
+    "255": {
+      "source_indices": [
+        "255"
+      ],
+      "note": ""
+    },
+    "256": {
+      "source_indices": [
+        "256"
+      ],
+      "note": ""
+    },
+    "257": {
+      "source_indices": [
+        "257"
+      ],
+      "note": ""
+    },
+    "258": {
+      "source_indices": [
+        "258"
+      ],
+      "note": ""
+    },
+    "259": {
+      "source_indices": [
+        "259"
+      ],
+      "note": ""
+    },
+    "260": {
+      "source_indices": [
+        "260"
+      ],
+      "note": ""
+    },
+    "261": {
+      "source_indices": [
+        "261"
+      ],
+      "note": ""
+    },
+    "262": {
+      "source_indices": [
+        "262"
+      ],
+      "note": ""
+    },
+    "263": {
+      "source_indices": [
+        "263"
+      ],
+      "note": ""
+    },
+    "264": {
+      "source_indices": [
+        "264"
+      ],
+      "note": ""
+    },
+    "265": {
+      "source_indices": [
+        "265"
+      ],
+      "note": ""
+    },
+    "266": {
+      "source_indices": [
+        "266"
+      ],
+      "note": ""
+    },
+    "267": {
+      "source_indices": [
+        "267"
+      ],
+      "note": ""
+    },
+    "268": {
+      "source_indices": [
+        "268"
+      ],
+      "note": ""
+    },
+    "269": {
+      "source_indices": [
+        "269"
+      ],
+      "note": ""
+    },
+    "270": {
+      "source_indices": [
+        "270"
+      ],
+      "note": ""
+    },
+    "271": {
+      "source_indices": [
+        "271"
+      ],
+      "note": ""
+    },
+    "272": {
+      "source_indices": [
+        "272"
+      ],
+      "note": ""
+    },
+    "273": {
+      "source_indices": [
+        "273"
+      ],
+      "note": ""
+    },
+    "274": {
+      "source_indices": [
+        "274"
+      ],
+      "note": ""
+    },
+    "275": {
+      "source_indices": [
+        "275",
+        "276"
+      ],
+      "note": "先列推断依据，再接推断动作"
+    },
+    "276": {
+      "source_indices": [
+        "275",
+        "276"
+      ],
+      "note": "先列推断依据，再接推断动作"
+    },
+    "277": {
+      "source_indices": [
+        "277"
+      ],
+      "note": ""
+    },
+    "278": {
+      "source_indices": [
+        "278"
+      ],
+      "note": ""
+    },
+    "279": {
+      "source_indices": [
+        "279"
+      ],
+      "note": ""
+    },
+    "280": {
+      "source_indices": [
+        "280"
+      ],
+      "note": ""
+    },
+    "281": {
+      "source_indices": [
+        "281"
+      ],
+      "note": ""
+    },
+    "282": {
+      "source_indices": [
+        "282"
+      ],
+      "note": ""
+    },
+    "283": {
+      "source_indices": [
+        "283"
+      ],
+      "note": ""
+    },
+    "284": {
+      "source_indices": [
+        "284"
+      ],
+      "note": ""
+    },
+    "285": {
+      "source_indices": [
+        "285"
+      ],
+      "note": ""
+    },
+    "286": {
+      "source_indices": [
+        "286"
+      ],
+      "note": ""
+    },
+    "287": {
+      "source_indices": [
+        "287"
+      ],
+      "note": ""
+    },
+    "288": {
+      "source_indices": [
+        "288"
+      ],
+      "note": ""
+    },
+    "289": {
+      "source_indices": [
+        "289"
+      ],
+      "note": ""
+    },
+    "290": {
+      "source_indices": [
+        "290"
+      ],
+      "note": ""
+    },
+    "291": {
+      "source_indices": [
+        "291"
+      ],
+      "note": ""
+    },
+    "292": {
+      "source_indices": [
+        "292"
+      ],
+      "note": ""
+    },
+    "293": {
+      "source_indices": [
+        "293"
+      ],
+      "note": ""
+    },
+    "294": {
+      "source_indices": [
+        "294"
+      ],
+      "note": ""
+    },
+    "295": {
+      "source_indices": [
+        "295"
+      ],
+      "note": ""
+    },
+    "296": {
+      "source_indices": [
+        "296"
+      ],
+      "note": ""
+    },
+    "297": {
+      "source_indices": [
+        "297"
+      ],
+      "note": ""
+    },
+    "298": {
+      "source_indices": [
+        "298"
+      ],
+      "note": ""
+    },
+    "299": {
+      "source_indices": [
+        "299"
+      ],
+      "note": ""
+    },
+    "300": {
+      "source_indices": [
+        "300"
+      ],
+      "note": ""
+    },
+    "301": {
+      "source_indices": [
+        "301"
+      ],
+      "note": ""
+    },
+    "302": {
+      "source_indices": [
+        "302"
+      ],
+      "note": ""
+    },
+    "303": {
+      "source_indices": [
+        "303",
+        "304"
+      ],
+      "note": "先交代来到人间的时间范围，再接第一次见到的内容"
+    },
+    "304": {
+      "source_indices": [
+        "303",
+        "304"
+      ],
+      "note": "先交代来到人间的时间范围，再接第一次见到的内容"
+    },
+    "305": {
+      "source_indices": [
+        "305",
+        "306",
+        "307"
+      ],
+      "note": "除外条件置于第一次见到之前"
+    },
+    "306": {
+      "source_indices": [
+        "305",
+        "306",
+        "307"
+      ],
+      "note": "除外条件置于第一次见到之前"
+    },
+    "307": {
+      "source_indices": [
+        "305",
+        "306",
+        "307"
+      ],
+      "note": "除外条件置于第一次见到之前"
+    },
+    "308": {
+      "source_indices": [
+        "308"
+      ],
+      "note": ""
+    },
+    "309": {
+      "source_indices": [
+        "309"
+      ],
+      "note": ""
+    },
+    "310": {
+      "source_indices": [
+        "310",
+        "311"
+      ],
+      "note": "先交代佩带条件，再交代结果"
+    },
+    "311": {
+      "source_indices": [
+        "310",
+        "311"
+      ],
+      "note": "先交代佩带条件，再交代结果"
+    },
+    "312": {
+      "source_indices": [
+        "312"
+      ],
+      "note": ""
+    },
+    "313": {
+      "source_indices": [
+        "313"
+      ],
+      "note": ""
+    },
+    "314": {
+      "source_indices": [
+        "314"
+      ],
+      "note": ""
+    },
+    "315": {
+      "source_indices": [
+        "315"
+      ],
+      "note": ""
+    },
+    "316": {
+      "source_indices": [
+        "316"
+      ],
+      "note": ""
+    },
+    "317": {
+      "source_indices": [
+        "317"
+      ],
+      "note": ""
+    },
+    "318": {
+      "source_indices": [
+        "318"
+      ],
+      "note": ""
+    },
+    "319": {
+      "source_indices": [
+        "319"
+      ],
+      "note": ""
+    },
+    "320": {
+      "source_indices": [
+        "320"
+      ],
+      "note": ""
+    },
+    "321": {
+      "source_indices": [
+        "321"
+      ],
+      "note": ""
+    },
+    "322": {
+      "source_indices": [
+        "322"
+      ],
+      "note": ""
+    },
+    "323": {
+      "source_indices": [
+        "323"
+      ],
+      "note": ""
+    },
+    "324": {
+      "source_indices": [
+        "324"
+      ],
+      "note": ""
+    },
+    "325": {
+      "source_indices": [
+        "325"
+      ],
+      "note": ""
+    },
+    "326": {
+      "source_indices": [
+        "326"
+      ],
+      "note": ""
+    },
+    "327": {
+      "source_indices": [
+        "327"
+      ],
+      "note": ""
+    },
+    "328": {
+      "source_indices": [
+        "328"
+      ],
+      "note": ""
+    },
+    "329": {
+      "source_indices": [
+        "329"
+      ],
+      "note": ""
+    },
+    "330": {
+      "source_indices": [
+        "330"
+      ],
+      "note": ""
+    },
+    "331": {
+      "source_indices": [
+        "331"
+      ],
+      "note": ""
+    },
+    "332": {
+      "source_indices": [
+        "332",
+        "333"
+      ],
+      "note": "先提出实相，接续说明证悟境界"
+    },
+    "333": {
+      "source_indices": [
+        "332",
+        "333"
+      ],
+      "note": "先提出实相，接续说明证悟境界"
+    },
+    "334": {
+      "source_indices": [
+        "334"
+      ],
+      "note": ""
+    },
+    "335": {
+      "source_indices": [
+        "335"
+      ],
+      "note": ""
+    },
+    "336": {
+      "source_indices": [
+        "336"
+      ],
+      "note": ""
+    },
+    "337": {
+      "source_indices": [
+        "337"
+      ],
+      "note": ""
+    },
+    "338": {
+      "source_indices": [
+        "338"
+      ],
+      "note": ""
+    },
+    "339": {
+      "source_indices": [
+        "339"
+      ],
+      "note": ""
+    },
+    "340": {
+      "source_indices": [
+        "340"
+      ],
+      "note": ""
+    },
+    "341": {
+      "source_indices": [
+        "341"
+      ],
+      "note": ""
+    },
+    "342": {
+      "source_indices": [
+        "342"
+      ],
+      "note": ""
+    },
+    "343": {
+      "source_indices": [
+        "343"
+      ],
+      "note": ""
+    },
+    "344": {
+      "source_indices": [
+        "344",
+        "345",
+        "346",
+        "347"
+      ],
+      "note": "将对经的信心作为条件，生起智慧的谓语置于后句"
+    },
+    "345": {
+      "source_indices": [
+        "344",
+        "345",
+        "346",
+        "347"
+      ],
+      "note": "将对经的信心作为条件，生起智慧的谓语置于后句"
+    },
+    "346": {
+      "source_indices": [
+        "344",
+        "345",
+        "346",
+        "347"
+      ],
+      "note": "将对经的信心作为条件，生起智慧的谓语置于后句"
+    },
+    "347": {
+      "source_indices": [
+        "344",
+        "345",
+        "346",
+        "347"
+      ],
+      "note": "将对经的信心作为条件，生起智慧的谓语置于后句"
+    },
+    "348": {
+      "source_indices": [
+        "348"
+      ],
+      "note": ""
+    },
+    "349": {
+      "source_indices": [
+        "349"
+      ],
+      "note": ""
+    },
+    "350": {
+      "source_indices": [
+        "350"
+      ],
+      "note": ""
+    },
+    "351": {
+      "source_indices": [
+        "351"
+      ],
+      "note": ""
+    },
+    "352": {
+      "source_indices": [
+        "352"
+      ],
+      "note": ""
+    },
+    "353": {
+      "source_indices": [
+        "353"
+      ],
+      "note": ""
+    },
+    "354": {
+      "source_indices": [
+        "354"
+      ],
+      "note": ""
+    },
+    "355": {
+      "source_indices": [
+        "355"
+      ],
+      "note": ""
+    },
+    "356": {
+      "source_indices": [
+        "356"
+      ],
+      "note": ""
+    },
+    "357": {
+      "source_indices": [
+        "357"
+      ],
+      "note": ""
+    },
+    "358": {
+      "source_indices": [
+        "358"
+      ],
+      "note": ""
+    },
+    "359": {
+      "source_indices": [
+        "359"
+      ],
+      "note": ""
+    },
+    "360": {
+      "source_indices": [
+        "360"
+      ],
+      "note": ""
+    },
+    "361": {
+      "source_indices": [
+        "361"
+      ],
+      "note": ""
+    },
+    "362": {
+      "source_indices": [
+        "362"
+      ],
+      "note": ""
+    },
+    "363": {
+      "source_indices": [
+        "363"
+      ],
+      "note": ""
+    },
+    "364": {
+      "source_indices": [
+        "364"
+      ],
+      "note": ""
+    },
+    "365": {
+      "source_indices": [
+        "365"
+      ],
+      "note": ""
+    },
+    "366": {
+      "source_indices": [
+        "366",
+        "367",
+        "368",
+        "369"
+      ],
+      "note": "依靠、信心及证悟作为条件，结句表达才算了不起"
+    },
+    "367": {
+      "source_indices": [
+        "366",
+        "367",
+        "368",
+        "369"
+      ],
+      "note": "依靠、信心及证悟作为条件，结句表达才算了不起"
+    },
+    "368": {
+      "source_indices": [
+        "366",
+        "367",
+        "368",
+        "369"
+      ],
+      "note": "依靠、信心及证悟作为条件，结句表达才算了不起"
+    },
+    "369": {
+      "source_indices": [
+        "366",
+        "367",
+        "368",
+        "369"
+      ],
+      "note": "依靠、信心及证悟作为条件，结句表达才算了不起"
+    },
+    "370": {
+      "source_indices": [
+        "370"
+      ],
+      "note": ""
+    },
+    "371": {
+      "source_indices": [
+        "371"
+      ],
+      "note": ""
+    },
+    "372": {
+      "source_indices": [
+        "372"
+      ],
+      "note": ""
+    },
+    "373": {
+      "source_indices": [
+        "373"
+      ],
+      "note": ""
+    },
+    "374": {
+      "source_indices": [
+        "374"
+      ],
+      "note": ""
+    },
+    "375": {
+      "source_indices": [
+        "375"
+      ],
+      "note": ""
+    },
+    "376": {
+      "source_indices": [
+        "376"
+      ],
+      "note": ""
+    },
+    "377": {
+      "source_indices": [
+        "377"
+      ],
+      "note": ""
+    },
+    "378": {
+      "source_indices": [
+        "378"
+      ],
+      "note": ""
+    },
+    "379": {
+      "source_indices": [
+        "379"
+      ],
+      "note": ""
+    },
+    "380": {
+      "source_indices": [
+        "380"
+      ],
+      "note": ""
+    },
+    "381": {
+      "source_indices": [
+        "381",
+        "382"
+      ],
+      "note": "以关系从句限定实相的含义"
+    },
+    "382": {
+      "source_indices": [
+        "381",
+        "382"
+      ],
+      "note": "以关系从句限定实相的含义"
+    },
+    "383": {
+      "source_indices": [
+        "383"
+      ],
+      "note": ""
+    },
+    "384": {
+      "source_indices": [
+        "384"
+      ],
+      "note": ""
+    },
+    "385": {
+      "source_indices": [
+        "385"
+      ],
+      "note": ""
+    },
+    "386": {
+      "source_indices": [
+        "386"
+      ],
+      "note": ""
+    },
+    "387": {
+      "source_indices": [
+        "387"
+      ],
+      "note": ""
+    },
+    "388": {
+      "source_indices": [
+        "388"
+      ],
+      "note": ""
+    },
+    "389": {
+      "source_indices": [
+        "389"
+      ],
+      "note": ""
+    },
+    "390": {
+      "source_indices": [
+        "390"
+      ],
+      "note": ""
+    },
+    "391": {
+      "source_indices": [
+        "391"
+      ],
+      "note": ""
+    },
+    "392": {
+      "source_indices": [
+        "392"
+      ],
+      "note": ""
+    },
+    "393": {
+      "source_indices": [
+        "393",
+        "394"
+      ],
+      "note": "偈颂的主语与关系从句接续，保留不能见的否定"
+    },
+    "394": {
+      "source_indices": [
+        "393",
+        "394"
+      ],
+      "note": "偈颂的主语与关系从句接续，保留不能见的否定"
+    },
+    "395": {
+      "source_indices": [
+        "395"
+      ],
+      "note": ""
+    },
+    "396": {
+      "source_indices": [
+        "396"
+      ],
+      "note": ""
+    },
+    "397": {
+      "source_indices": [
+        "397"
+      ],
+      "note": ""
+    },
+    "398": {
+      "source_indices": [
+        "398"
+      ],
+      "note": ""
+    },
+    "399": {
+      "source_indices": [
+        "399",
+        "400"
+      ],
+      "note": "以成对否定连读，不成立有相或无相"
+    },
+    "400": {
+      "source_indices": [
+        "399",
+        "400"
+      ],
+      "note": "以成对否定连读，不成立有相或无相"
+    },
+    "401": {
+      "source_indices": [
+        "401"
+      ],
+      "note": ""
+    },
+    "402": {
+      "source_indices": [
+        "402"
+      ],
+      "note": ""
+    },
+    "403": {
+      "source_indices": [
+        "403"
+      ],
+      "note": ""
+    },
+    "404": {
+      "source_indices": [
+        "404"
+      ],
+      "note": ""
+    },
+    "405": {
+      "source_indices": [
+        "405"
+      ],
+      "note": ""
+    },
+    "406": {
+      "source_indices": [
+        "406"
+      ],
+      "note": ""
+    },
+    "407": {
+      "source_indices": [
+        "407"
+      ],
+      "note": ""
+    },
+    "408": {
+      "source_indices": [
+        "408"
+      ],
+      "note": ""
+    },
+    "409": {
+      "source_indices": [
+        "409"
+      ],
+      "note": ""
+    },
+    "410": {
+      "source_indices": [
+        "410"
+      ],
+      "note": ""
+    },
+    "411": {
+      "source_indices": [
+        "411"
+      ],
+      "note": ""
+    },
+    "412": {
+      "source_indices": [
+        "412"
+      ],
+      "note": ""
+    },
+    "413": {
+      "source_indices": [
+        "413"
+      ],
+      "note": ""
+    },
+    "414": {
+      "source_indices": [
+        "414"
+      ],
+      "note": ""
+    },
+    "415": {
+      "source_indices": [
+        "415"
+      ],
+      "note": ""
+    },
+    "416": {
+      "source_indices": [
+        "416"
+      ],
+      "note": ""
+    },
+    "417": {
+      "source_indices": [
+        "417"
+      ],
+      "note": ""
+    },
+    "418": {
+      "source_indices": [
+        "418"
+      ],
+      "note": ""
+    },
+    "419": {
+      "source_indices": [
+        "419"
+      ],
+      "note": ""
+    },
+    "420": {
+      "source_indices": [
+        "420"
+      ],
+      "note": ""
+    },
+    "421": {
+      "source_indices": [
+        "421",
+        "422"
+      ],
+      "note": "条件在前，反事实结果在后，另以问句引出原因"
+    },
+    "422": {
+      "source_indices": [
+        "421",
+        "422"
+      ],
+      "note": "条件在前，反事实结果在后，另以问句引出原因"
+    },
+    "423": {
+      "source_indices": [
+        "423"
+      ],
+      "note": ""
+    },
+    "424": {
+      "source_indices": [
+        "424"
+      ],
+      "note": ""
+    },
+    "425": {
+      "source_indices": [
+        "425"
+      ],
+      "note": ""
+    },
+    "426": {
+      "source_indices": [
+        "426"
+      ],
+      "note": ""
+    },
+    "427": {
+      "source_indices": [
+        "427"
+      ],
+      "note": ""
+    }
+  },
+  "note": "旧译文已保留；未记录的术语实际用法不得推定为已确认",
+  "candidate_sha256": "9f25e9de0c828e8e9995346f8c775fd811cf2772daea9a597cb14ab2f43d6dd6",
+  "translations": {
+    "1": "पहले मैं आपको वज्रसूत्र के पुण्य से जुड़ी एक कथा सुनाता हूँ",
+    "2": "बहुत पहले मिंग राजवंश के समय",
+    "3": "एक बहुत ही धनी और प्रतिष्ठित व्यक्ति था",
+    "4": "उसका परिवार बहुत संपन्न था",
+    "5": "बहुत से लोगों से उसकी जान पहचान थी",
+    "6": "वह अक्सर बहुत से मेहमानों को घर बुलाता",
+    "7": "और उनके सत्कार के लिए अनेक प्राणियों की हत्या करता था",
+    "8": "आपमें से जो लोग चीनी बौद्ध धर्म से परिचित हैं",
+    "9": "वे मांस खाने के दोष तो जानते ही होंगे",
+    "10": "लेकिन कुछ लोगों ने पहले कभी बौद्ध धर्म का अध्ययन नहीं किया था",
+    "11": "विद्यापीठ में आए तो उन्हें अचानक लगा कि यहाँ का वातावरण कितना विशुद्ध है",
+    "12": "और उन्होंने तुरंत सिर मुंडवा लिया",
+    "13": "ऐसे लोग शायद चीनी बौद्ध धर्म के सूत्रों से भी ज़्यादा परिचित न हों",
+    "14": "इसलिए मैं चाहता हूँ कि तिब्बती क्षेत्र में आने के बाद आप",
+    "15": "एक ओर तो सद्धर्म का अध्ययन और अभ्यास करें",
+    "16": "और दूसरी ओर जहाँ तक हो सके शाकाहारी भोजन ही करें",
+    "17": "क्योंकि चीनी बौद्ध धर्म में शाकाहार पर हमेशा बहुत ज़ोर दिया गया है",
+    "18": "तिब्बती बौद्ध धर्म सीखने के बाद अगर आप इस बात का ध्यान न रखें",
+    "19": "तो दूसरों की नज़र में तिब्बती बौद्ध धर्म की छवि आसानी से बिगड़ सकती है",
+    "20": "फिर महायान बौद्ध धर्म की दृष्टि से भी",
+    "21": "मांस खाने में बहुत बड़ा दोष है",
+    "22": "कुछ समय पहले मैंने इस बात पर बार बार ज़ोर दिया था",
+    "23": "तब से बहुत से लोग इस विषय को गंभीरता से लेने लगे हैं",
+    "24": "कुछ ने लंबे समय तक तो कुछ ने थोड़े समय के लिए शाकाहारी रहने का प्रणिधान किया है",
+    "25": "कुछ लोगों ने मांस खाने के दोष जानकर तुरंत यह प्रणिधान किया",
+    "26": "कि मैं सभी प्राणियों को शाकाहारी बनाने के बाद ही बुद्ध बनूँगा",
+    "27": "ऐसा भाव भी लोगों के मन में उठता है",
+    "28": "लेकिन आज भी कुछ धनवान लोग अक्सर बहुत से प्राणियों की हत्या करते हैं",
+    "29": "मिंग राजवंश के जिस व्यक्ति की मैंने अभी बात की वह अक्सर दावतें देता था",
+    "30": "उसने बहुत से प्राणियों की हत्या की थी",
+    "31": "लेकिन उसने वज्रसूत्र का कुछ पाठ भी किया था",
+    "32": "बाद में जब उसकी मृत्यु हुई",
+    "33": "तो अंतराभव में वह धर्मराज यम के पास पहुँचा",
+    "34": "धर्मराज यम ने देखा कि उसने बहुत भारी पाप किए हैं",
+    "35": "तो उसे नरक में दुःख भोगने का दंड दिया",
+    "36": "नरक में बहुत से प्राणी अपने कर्ज़ चुका रहे थे और जान के बदले जान दे रहे थे",
+    "37": "धधकती लपटों में झुलसने का वह दुःख",
+    "38": "सहना बहुत कठिन था",
+    "39": "जब उसकी बारी आने ही वाली थी",
+    "40": "तो उसे अचानक याद आया कि मैंने तो वज्रसूत्र का पाठ किया था",
+    "41": "तभी अंतराभव में धर्मराज यम ने उससे कहा",
+    "42": "तुमने सचमुच पहले वज्रसूत्र का पाठ किया था",
+    "43": "यों तो तुम्हें इस नरक में",
+    "44": "हज़ारों लाखों कल्पों तक अपार दुःख भोगना पड़ता",
+    "45": "लेकिन इस कुशलमूल से मिले पुण्य के बल से",
+    "46": "तुम्हारे पाप नष्ट हो गए हैं",
+    "47": "इसलिए अब तुम्हें दुःख नहीं भोगना पड़ेगा",
+    "48": "तुम मनुष्य लोक में लौट सकते हो",
+    "49": "उसी समय उसे फिर से होश आ गया",
+    "50": "मनुष्य लोक में लौटने पर",
+    "51": "उसे गहराई से एहसास हुआ",
+    "52": "कि वज्रसूत्र का पुण्य अचिंत्य है",
+    "53": "उस दिन से वह बिना नागा हर दिन वज्रसूत्र का पाठ करने लगा",
+    "54": "उसने सद्धर्मपुण्डरीक सूत्र की सौ प्रतियाँ",
+    "55": "और वज्रसूत्र की एक हज़ार प्रतियाँ भी छपवाईं",
+    "56": "और उन्हें बाँट दिया ताकि दूसरों का भी इन सूत्रों से नाता जुड़े",
+    "57": "मैंने आपको पहले भी बताया था",
+    "58": "कि एक व्यक्ति के माता पिता ने उसे सपने में आकर कहा",
+    "59": "जब हम मनुष्य लोक में थे",
+    "60": "तो अपने राग की तृप्ति के लिए",
+    "61": "हमने बहुत से प्राणियों की हत्या की थी",
+    "62": "अब हम नरक में अपार दुःख भोग रहे हैं",
+    "63": "क्या तुम हमारे लिए वज्रसूत्र का कुछ पाठ कर सकते हो?",
+    "64": "उस व्यक्ति ने तब एक विहार ढूँढ़ा",
+    "65": "और बौद्ध भिक्षुओं से अपने माता पिता के लिए वज्रसूत्र का पाठ करवाया",
+    "66": "फिर एक दिन सपने में उसके माता पिता ने उससे कहा",
+    "67": "वज्रसूत्र के पाठ से मिले पुण्य के कारण",
+    "68": "अब हम नरक से निकल आए हैं",
+    "69": "और हमें देवगति में शरीर प्राप्त हुआ है",
+    "70": "यह भी वज्रसूत्र के पुण्य की एक कथा है",
+    "71": "मैंने इतनी सारी कथाएँ सुनाईं",
+    "72": "पता नहीं इन्हें सुनकर आपके मन में कोई संदेह तो नहीं उठा?",
+    "73": "नहीं उठा होगा है न?",
+    "74": "चीनी बौद्ध धर्म में वज्रसूत्र के प्रभाव की कथाएँ",
+    "75": "और वज्रसूत्र को धारण करने के अनुभवों का संग्रह जैसी अनेक पुस्तकों में भी ये कथाएँ मिलती हैं",
+    "76": "फिर भी लगता है कि कुछ लोग ठीक से समझ नहीं पाते",
+    "77": "कि आख़िर वज्रसूत्र के पाठ से कैसा पुण्य मिलता है",
+    "78": "इसलिए हम कथाएँ सुनाकर",
+    "79": "दूसरों के मन में श्रद्धा जगा सकते हैं",
+    "80": "अब हम वज्रसूत्र के मूल पाठ पर आते हैं",
+    "81": "चौदहवाँ अध्याय लक्षणों से मुक्ति और परम शांति",
+    "82": "उस समय सुभूति ने इस सूत्र का उपदेश सुना",
+    "83": "उसका अभिप्राय गहराई से समझा और वे आँसू बहाकर रो पड़े",
+    "84": "उन्होंने बुद्ध से निवेदन किया अद्भुत है भगवन्",
+    "85": "कल हमने वज्रसूत्र के पुण्य की चर्चा की थी",
+    "86": "यदि कोई कुलपुत्र या कुलपुत्री",
+    "87": "गंगा की रेत के कणों जितने शरीरों का दान करे",
+    "88": "तो भी उतना पुण्य नहीं होगा जितना वज्रसूत्र की चार पंक्तियों की एक गाथा पढ़ने से होता है",
+    "89": "कल हमने इसी पुण्य की बात की थी",
+    "90": "जब सुभूति ने शाक्यमुनि बुद्ध से इस सूत्र के पुण्य के बारे में सुना",
+    "91": "तो वे वज्रसूत्र के गूढ़ आशय को गहराई से समझ गए",
+    "92": "और उनकी आँखों से आँसू बहने लगे वे रो पड़े",
+    "93": "नान हुआइचिन का कहना है कि सुभूति ज़ोर ज़ोर से रो पड़े थे",
+    "94": "वे सचमुच रोए थे",
+    "95": "उस समय सुभूति की आँखों से करुणा के आँसू बह रहे थे",
+    "96": "एक ओर उनके मन में अपार प्रसन्नता उमड़ रही थी",
+    "97": "और उस प्रसन्नता से उनकी आँखें छलक रही थीं",
+    "98": "तो दूसरी ओर वे कह रहे थे भगवन् यह कितना अद्भुत है",
+    "99": "तिब्बती पाठ में अद्भुत शब्द दो बार आया है",
+    "100": "ह्वेनत्सांग आचार्य के अनुवाद में भी अद्भुत दो बार आया है",
+    "101": "यह विस्मय की अभिव्यक्ति है",
+    "102": "उस समय सुभूति ने यह धर्म सुना",
+    "103": "तो उन्हें गहराई से अनुभव हुआ",
+    "104": "कि यह सूत्र कितना अद्भुत है कितना असाधारण है",
+    "105": "हममें से कुछ लोगों के साथ भी ऐसा होता है",
+    "106": "उन्होंने पहले कभी यह सूत्र नहीं सुना था",
+    "107": "अब जब वे जानते हैं कि इससे कितना पुण्य मिलता है",
+    "108": "तो हो सकता है कि उनकी आँखों में भी आँसू आ जाएँ",
+    "109": "फिर सुभूति ने आगे कहा",
+    "110": "बुद्ध ने इतना गहन सूत्र सुनाया है",
+    "111": "जब से मुझे प्रज्ञाचक्षु प्राप्त हुआ है",
+    "112": "तब से आज तक मैंने ऐसा सूत्र कभी नहीं सुना",
+    "113": "उन्होंने कहा हे बुद्ध आज आपने हमें",
+    "114": "इस अत्यंत गहन वज्रसूत्र का उपदेश दिया है",
+    "115": "जब से मुझे प्रज्ञाचक्षु प्राप्त हुआ है",
+    "116": "मैंने इतना विलक्षण सूत्र कभी नहीं सुना",
+    "117": "सुभूति तो ऐसे महान आर्य थे जिन्हें अर्हत फल प्राप्त हो चुका था",
+    "118": "उन्हें तो स्रोतापत्ति फल की प्राप्ति के समय ही प्रज्ञाचक्षु मिल गया था",
+    "119": "फिर भी वे कहते हैं कि जब से मुझे प्रज्ञाचक्षु प्राप्त हुआ है",
+    "120": "मैंने इतना गहन प्रज्ञापारमिता सूत्र कभी नहीं सुना",
+    "121": "भगवन् यदि कोई इस सूत्र को सुने",
+    "122": "और उसकी श्रद्धा विशुद्ध हो तो उसे वास्तविक स्वरूप का बोध होगा",
+    "123": "जान लें कि ऐसे व्यक्ति ने सर्वोपरि और अत्यंत दुर्लभ पुण्य अर्जित किया है",
+    "124": "उन्होंने कहा भगवन् यदि आगे चलकर कोई वज्रसूत्र सुने",
+    "125": "उसके मन में इस धर्म के प्रति गहरी श्रद्धा जागे",
+    "126": "और फिर उसे वास्तविक स्वरूप का प्रत्यक्ष बोध हो",
+    "127": "तो हमें समझ लेना चाहिए",
+    "128": "कि उस व्यक्ति का पुण्य फल साधारण नहीं है",
+    "129": "उसने संसार का सबसे दुर्लभ पुण्य अर्जित कर लिया है",
+    "130": "यही बात हम पर भी लागू होती है",
+    "131": "यदि वज्रसूत्र के पुण्य के बारे में सुनकर",
+    "132": "हमारी चित्त-संतान में अत्यंत विशुद्ध श्रद्धा जाग उठे",
+    "133": "और साथ ही हमें प्रत्यक्ष बोध भी हो जाए",
+    "134": "तो ऐसी स्थिति में",
+    "135": "हम भी कह सकते हैं कि हमने इस संसार में",
+    "136": "सबसे उत्तम और सर्वोपरि सिद्धि प्राप्त कर ली है",
+    "137": "आज हम दुनिया के छोटे मोटे काम निपटा लें",
+    "138": "या कुछ यश सम्मान और धन लाभ पा लें",
+    "139": "तो इसमें कोई अनोखी बात नहीं है",
+    "140": "यह तो बहुत से साधारण व्यक्ति भी कर सकते हैं",
+    "141": "लेकिन अगर हमारी चित्त-संतान में",
+    "142": "वास्तविक स्वरूप को जानने वाली प्रज्ञा सचमुच जाग उठे",
+    "143": "तो यह बहुत ही असाधारण पुण्य है",
+    "144": "यह हुई मेरी संक्षिप्त व्याख्या",
+    "145": "अब मैं आपको इसे और विस्तार से समझाता हूँ",
+    "146": "आज का मुख्य विषय है वज्रसूत्र के गहन नीतार्थ का गूढ़ आशय",
+    "147": "कल भी हमने कहा था",
+    "148": "कि वज्रसूत्र की चार पंक्तियों की एक गाथा भी ग्रहण करके धारण करने का पुण्य",
+    "149": "अपने शरीर का दान करने के पुण्य से कहीं बढ़कर है",
+    "150": "यह बात आप सबको पता होनी चाहिए",
+    "151": "हम केवल उसके शब्दों का पाठ ही न करें",
+    "152": "बल्कि उसके अर्थ का योनिशो मनसिकार भी करें",
+    "153": "और फिर उसे पूरी तरह समझें यह बहुत ज़रूरी है",
+    "154": "अगर हमने अर्थ पूरी तरह नहीं समझा और योनिशो मनसिकार भी नहीं किया",
+    "155": "बस चार पंक्तियाँ पढ़ लीं",
+    "156": "तो ज़रूरी नहीं कि हमें उतना पुण्य मिले",
+    "157": "हाँ बहुत बड़ा पुण्य तो अवश्य मिलेगा",
+    "158": "लेकिन नीतार्थ की दृष्टि से देखें",
+    "159": "तो अलग अलग प्राणियों के पाठ में भी अंतर होता है",
+    "160": "मिसाल के लिए जिसने कभी वज्रसूत्र का पाठ नहीं किया",
+    "161": "और जो बौद्ध धर्म के बारे में कुछ भी नहीं जानता",
+    "162": "आप उससे कह सकते हैं कि एक बार वज्रसूत्र का पाठ करने से",
+    "163": "इतना बड़ा पुण्य मिलता है",
+    "164": "जब उसे इस सूत्र की थोड़ी समझ आ जाए",
+    "165": "तब उसे आगे समझाइए",
+    "166": "कि सूत्र को ग्रहण करके धारण करने के भी अलग अलग स्तर हैं",
+    "167": "उसकी गहरी समझ और योनिशो मनसिकार के भी अलग अलग स्तर हैं",
+    "168": "चित्त में विक्षेप हो और बस यूँ ही एक बार वज्रसूत्र पढ़ लें",
+    "169": "तो ज़रूरी नहीं कि उतना पुण्य मिले",
+    "170": "मुझे लगता है कि यहाँ बैठे हम सभी को",
+    "171": "नीतार्थ के सूत्रों की कुछ न कुछ समझ तो है",
+    "172": "इसलिए हमें खुद भी यह बात साफ़ समझ लेनी चाहिए",
+    "173": "वरना हम रोज़ एक बार वज्रसूत्र पढ़कर सोचेंगे कि बस काम पूरा हो गया",
+    "174": "और कोई दूसरा कुशल धर्म नहीं अपनाएँगे",
+    "175": "यह भूल हमसे हो सकती है",
+    "176": "जैसा कि कुछ महान आचार्यों ने कहा है",
+    "177": "हमें इसका मूल आशय समझना चाहिए और योनिशो मनसिकार करना चाहिए",
+    "178": "यह बहुत ज़रूरी है",
+    "179": "इन प्रज्ञापारमिता सूत्रों का अर्थ बहुत गहरा है",
+    "180": "ऊपरी तौर पर आप यह समझ सकते हैं",
+    "181": "कि एक बार पाठ करने से भी बहुत पुण्य मिलता है",
+    "182": "लेकिन थोड़ा और गहराई में जाएँ",
+    "183": "तो जैसा कि हमने कल कहा था",
+    "184": "ग्रहण करने और धारण करने की कई व्याख्याएँ हैं",
+    "185": "ग्रहण करने का मतलब है सूत्र का अर्थ हृदयंगम करना",
+    "186": "अगर आपने केवल मुँह से एक बार पाठ किया",
+    "187": "और उसका अर्थ ग्रहण नहीं किया",
+    "188": "तो ज़रूरी नहीं कि बहुत पुण्य मिले",
+    "189": "धारण करने का अर्थ है उसकी शिक्षा को सचमुच मन में बनाए रखना",
+    "190": "इसके लिए भी उसका अर्थ पूरी तरह समझना ज़रूरी है",
+    "191": "इसलिए आप सब इस बात को गहराई से समझें",
+    "192": "कल भी हम इसकी चर्चा कर चुके हैं",
+    "193": "अगर हम वज्रसूत्र को पूरी तरह जान लें अच्छी तरह समझ लें",
+    "194": "और उसका अर्थ समझने के बाद",
+    "195": "फिर एक बार उसका पाठ करें",
+    "196": "तो इससे मिलने वाला पुण्य उन लोगों के पुण्य से भी बढ़कर है",
+    "197": "जो हज़ारों लाखों कल्पों तक गंगा की रेत के कणों जितने शरीरों का दान करें",
+    "198": "इतने बड़े पुण्य से भी यह बढ़कर है",
+    "199": "जब सुभूति ने स्वयं बुद्ध के मुख से",
+    "200": "इतने गहन पुण्य का वर्णन सुना",
+    "201": "तो उन्हें भीतर तक यह अनुभव हुआ",
+    "202": "कि वज्रसूत्र का पुण्य सचमुच बहुत बड़ा है",
+    "203": "उस समय शाक्यमुनि बुद्ध ने जब",
+    "204": "नीतार्थ की दृष्टि से वज्रसूत्र का पुण्य बताया",
+    "205": "तो सुभूति ने हृदय की गहराई से",
+    "206": "वज्रसूत्र का गूढ़ आशय समझ लिया",
+    "207": "और शून्यता की इस साधना पद्धति का उपदेश सुनकर उनकी आँखें भर आईं",
+    "208": "जैसा कि मध्यमकावतार में कहा गया है",
+    "209": "यदि साधारण व्यक्ति की अवस्था में ही शून्यता सुनकर मन बार बार हर्ष से भर उठे",
+    "210": "तो उस हर्ष से आँसू बह निकलते हैं और अपने आप रोंगटे खड़े हो जाते हैं",
+    "211": "आचार्य चंद्रकीर्ति कहते हैं कि शून्यता की साधना पद्धति के बारे में सुनकर",
+    "212": "यदि किसी की आँखों से आँसू बहने लगें",
+    "213": "और सारे शरीर के रोंगटे खड़े हो जाएँ",
+    "214": "तो ऐसे व्यक्ति को",
+    "215": "शून्यता का उपदेश दिया जा सकता है",
+    "216": "बुद्ध ने देखा कि सुभूति की आँखों में आँसू उमड़ आए हैं",
+    "217": "यह बताता है कि सुभूति सचमुच शून्यता का उपदेश ग्रहण करने के योग्य पात्र थे",
+    "218": "उन्हें शून्यता का उपदेश निश्चय ही दिया जा सकता था",
+    "219": "यह भी कह सकते हैं कि उस समय सुभूति करुणा के आँसू बहा रहे थे",
+    "220": "क्योंकि वे जानते थे कि शून्यता कितनी विलक्षण है",
+    "221": "लेकिन त्रिलोक के संसार में बहुत से प्राणी शून्यता को नहीं समझ पाए हैं",
+    "222": "इसलिए शून्यता को न समझ पाने वाले इन प्राणियों के प्रति",
+    "223": "उनके मन में अपार महाकरुणा जागी और अनायास ही आँसू बह निकले",
+    "224": "जैसा कि बौद्ध सूत्रों में कहा गया है",
+    "225": "महाकरुणा सभी बोधिसत्वों का मूल है",
+    "226": "महाकरुणा समस्त प्रज्ञा की जननी है",
+    "227": "सुभूति ने आँसू बहाते हुए बुद्ध से कहा",
+    "228": "भगवन् यह सूत्र कितना अद्भुत है",
+    "229": "उन्होंने इसे अद्भुत क्यों कहा?",
+    "230": "क्योंकि इस शून्यता के सहारे",
+    "231": "साधारण व्यक्ति की चित्त-संतान में कुशलमूल के बीज बोए जा सकते हैं",
+    "232": "संसार में जन्म और मृत्यु का चक्र तोड़ा जा सकता है",
+    "233": "और सभी भ्रामक प्रतीतियों का निवारण हो सकता है",
+    "234": "सामान्य साधना पद्धतियों से इसकी तुलना ही नहीं हो सकती",
+    "235": "इसीलिए यह सचमुच अद्भुत है",
+    "236": "बहुत से लोगों को भी ऐसा ही लगता है",
+    "237": "वज्रसूत्र के पुण्य के बारे में सुनकर",
+    "238": "हम सबको लगता है कि यह तो कल्पना से परे है",
+    "239": "सचमुच अद्भुत है",
+    "240": "फिर भी बहुत से प्राणियों ने शून्यता का यह अर्थ कभी नहीं सुना",
+    "241": "आप देखिए इतने विशाल देश में कितने ही लोग हैं",
+    "242": "जिन्होंने इसके बारे में कभी सुना तक नहीं है",
+    "243": "कुछ लोग तो वज्रसूत्र की निंदा भी करते हैं",
+    "244": "या वज्रसूत्र को जला देते हैं",
+    "245": "इसीलिए कभी कभी हमारी आँखों से भी",
+    "246": "शून्यता के बोध और महाकरुणा के आँसू बह सकते हैं",
+    "247": "अच्छा अब मैं और नहीं कह सकता वरना आपमें से बहुत से लोग रो पड़ेंगे",
+    "248": "उस समय सुभूति को यह बहुत अद्भुत लगा",
+    "249": "बुद्ध ने जो इतना गहन सूत्र सुनाया उसके बारे में उन्होंने कहा",
+    "250": "जब से मुझे यह अनुपम प्रज्ञाचक्षु प्राप्त हुआ है",
+    "251": "आप सब जानते हैं",
+    "252": "जब हमने आर्यों के गुणों की चर्चा की थी तब कहा था",
+    "253": "कि इन भौतिक आँखों से हम केवल रूप देख सकते हैं",
+    "254": "लेकिन प्रज्ञाचक्षु से प्राणियों के मन को पूरी तरह देखा जा सकता है",
+    "255": "सभी ध्वनियाँ भी सुनी जा सकती हैं",
+    "256": "उससे सब कुछ देखा जा सकता है",
+    "257": "जब हमने प्रथम भूमि के बोधिसत्व के गुणों की बात की थी",
+    "258": "तब भी प्रज्ञाचक्षु के बहुत से गुण बताए थे",
+    "259": "अभिधर्मकोश में भी प्रज्ञाचक्षु के गुणों का वर्णन है",
+    "260": "सुभूति ने कहा कि जब से मुझे प्रज्ञाचक्षु मिला है तब से आज तक",
+    "261": "मैंने इतना गहन सूत्र कभी नहीं सुना",
+    "262": "उस समय वे एक अर्हत के रूप में ही दिखाई दे रहे थे",
+    "263": "श्रावकयान के अर्हत के रूप में",
+    "264": "उन्होंने गहन शून्यता को पूरी तरह नहीं समझा था",
+    "265": "वास्तव में उनकी प्रज्ञा और बोधिसत्व की प्रज्ञा में बहुत अंतर था",
+    "266": "इसीलिए बौद्ध सूत्रों में भी कहा गया है",
+    "267": "श्रावकों को शून्यता का जितना बोध होता है वह खुर के निशान में भरे पानी जैसा है",
+    "268": "बोधिसत्वों को शून्यता का जितना बोध होता है वह समुद्र के जल जैसा है",
+    "269": "इसका अर्थ यह है",
+    "270": "कि श्रावकों को शून्यता का बोध खुर के निशान में भरे पानी जितना होता है यानी बहुत ही थोड़ा",
+    "271": "महान बोधिसत्वों को शून्यता का बोध समुद्र के जल जितना होता है यानी बहुत ही अधिक",
+    "272": "तो इन शब्दों से भी हम समझ सकते हैं",
+    "273": "कि श्रावक अर्हतों को शून्यता का बोध अवश्य होता है",
+    "274": "लेकिन शून्यता के उनके बोध का स्तर बहुत ऊँचा नहीं होता",
+    "275": "सुभूति ने बुद्ध के सामने जो कहा",
+    "276": "उससे भी हम यह अनुमान लगा सकते हैं",
+    "277": "जैसे आपमें से कुछ लोगों ने भी मुझसे कहा है",
+    "278": "गुरुजी मैंने इतना अद्भुत धर्म पहले कभी नहीं सुना",
+    "279": "यह सुनते ही मैं समझ जाता हूँ",
+    "280": "अच्छा इस व्यक्ति ने शायद पहले कभी महायान का धर्म नहीं सुना",
+    "281": "कमलशील ने भी कहा है",
+    "282": "कि इस कथन से पता चलता है",
+    "283": "कि श्रावक और प्रत्येकबुद्ध अभी शून्यता के परम स्वरूप को पूरी तरह नहीं समझ पाए हैं",
+    "284": "वज्रसूत्र होने और न होने दोनों के प्रति आसक्ति को काट देता है",
+    "285": "और यह गहरा अर्थ बताता है कि किसी भी धर्म का कोई लक्षण वास्तव में विद्यमान नहीं है",
+    "286": "इसलिए इस सूत्र से अपार पुण्य भी मिलता है",
+    "287": "श्रावकयान के सूत्रों में ढूँढ़ने पर भी",
+    "288": "इतने बड़े पुण्य वाला सूत्र नहीं मिलता",
+    "289": "हो सकता है कि सुभूति ने भी इतना अद्भुत धर्म पहली बार सुना हो",
+    "290": "इसीलिए उन्हें यह इतना विलक्षण लगा",
+    "291": "कुछ धर्म मित्रों ने भी शायद पहली बार इतना अद्भुत धर्म सुना है",
+    "292": "मेरे साथ भी ऐसा ही हुआ",
+    "293": "मुझे पहले से ही वज्रसूत्र में गहरी श्रद्धा थी",
+    "294": "लेकिन इसका गहराई से अध्ययन करने का समय ही नहीं मिला",
+    "295": "अब मैंने वज्रसूत्र के पुण्य पर सूत्र का अनुवाद किया है",
+    "296": "और वज्रसूत्र के कुछ गहरे अर्थ भी समझाए हैं",
+    "297": "तो मुझे लगता है कि वज्रसूत्र सचमुच असाधारण है",
+    "298": "चीन के हान क्षेत्र में वज्रसूत्र का प्रचार करने वाले आचार्य महान हैं",
+    "299": "वज्रसूत्र को सुनकर ग्रहण करने वाले शिष्य भी महान हैं",
+    "300": "और वज्रसूत्र को धारण करने और उसका पाठ करने वाले श्रद्धालु भी महान हैं",
+    "301": "पहले मैं वज्रसूत्र के बारे में जानता तो था",
+    "302": "लेकिन मुझे नहीं पता था कि इसका पुण्य इतना बड़ा है",
+    "303": "इसलिए मेरे लिए भी इस संसार में आने के बाद",
+    "304": "यह पहला अवसर है जब मैंने इतना अद्भुत सूत्र देखा है",
+    "305": "आपमें से भी कुछ लोगों ने बौद्ध धर्म की शरण में आने के बाद से",
+    "306": "शायद ज़ोकचेन को छोड़कर",
+    "307": "ऐसा सूत्र पहली बार देखा होगा",
+    "308": "ज़ोकचेन तो निस्संदेह बहुत उत्तम है",
+    "309": "पूज्य लोंगचेनपा के उपदेशों में भी कहा गया है",
+    "310": "कि मोक्ष दिलाने वाली उस वस्तु को शरीर पर बाँध भर लें",
+    "311": "तो बिना चिंतन किए भी मोक्ष मिल सकता है",
+    "312": "वज्रयान में ऐसे बहुत से उपाय हैं",
+    "313": "लेकिन सूत्रयान के सूत्रों की बात करूँ",
+    "314": "तो इतना अद्भुत सूत्र मैंने पहली बार देखा है",
+    "315": "सुभूति ने सूत्रयान की शिक्षा ली थी वज्रयान की नहीं",
+    "316": "इसीलिए उन्होंने भी कहा",
+    "317": "कि अगर किसी के मन में वज्रसूत्र के प्रति अत्यंत विशुद्ध श्रद्धा जागे",
+    "318": "और फिर उसे वास्तविक स्वरूप का ऐसा बोध हो",
+    "319": "तो उस व्यक्ति ने सचमुच अत्यंत दुर्लभ पुण्य अर्जित किया है",
+    "320": "इसलिए आप सब वज्रसूत्र के प्रति विशुद्ध श्रद्धा जगाएँ",
+    "321": "विशुद्ध श्रद्धा किसे कहते हैं?",
+    "322": "अगर आप सोचते हैं कि वज्रसूत्र सचमुच अद्भुत है",
+    "323": "यह निश्चय ही बुद्ध का दिया हुआ अत्यंत उत्तम उपदेश है",
+    "324": "तो यही विशुद्ध श्रद्धा है",
+    "325": "और अशुद्ध श्रद्धा क्या है?",
+    "326": "एक ओर आप सोचते हैं कि वज्रसूत्र शायद बहुत ही अद्भुत है",
+    "327": "दूसरी ओर मन में आता है कि भला इससे इतना पुण्य कैसे मिल सकता है?",
+    "328": "इस श्रद्धा में संदेह की मिलावट है",
+    "329": "यही अशुद्ध श्रद्धा है",
+    "330": "जिस व्यक्ति में वज्रसूत्र के प्रति अत्यंत विशुद्ध श्रद्धा जागती है",
+    "331": "उसकी चित्त-संतान में वास्तविक स्वरूप का बोध अवश्य उदित होता है",
+    "332": "यहाँ वास्तविक स्वरूप का अर्थ है",
+    "333": "नीतार्थ के परम बोध की अवस्था",
+    "334": "तो विशुद्ध श्रद्धा के सहारे बोध का उदय होता है",
+    "335": "यह ऐसे बोध के लिए बहुत ही अनुकूल कारण और प्रत्यय है",
+    "336": "मैत्रेय बोधिसत्व ने भी यही कहा है",
+    "337": "केवल विशुद्ध श्रद्धा से ही परमार्थ सत्य का बोध होता है",
+    "338": "परमार्थ सत्य का बोध विशुद्ध श्रद्धा के माध्यम से होता है",
+    "339": "इसलिए श्रद्धा बहुत महत्त्वपूर्ण है",
+    "340": "बुद्धावतंसक सूत्र में भी कहा गया है",
+    "341": "श्रद्धा मार्ग का स्रोत और पुण्य की जननी है",
+    "342": "श्रद्धा सभी मार्गों का स्रोत है",
+    "343": "सारे पुण्य का स्रोत है",
+    "344": "इसलिए यदि हमारे मन में वज्रसूत्र के प्रति",
+    "345": "अत्यंत विशुद्ध श्रद्धा जाग उठे",
+    "346": "तो हमारी चित्त-संतान में अवश्य ही",
+    "347": "वास्तविक स्वरूप का बोध कराने वाली प्रज्ञा जागेगी",
+    "348": "इस प्रकार वह व्यक्ति अत्यंत दुर्लभ पुण्य अर्जित कर लेता है",
+    "349": "आम तौर पर कोई बहुत बड़ा निर्माण कार्य पूरा करे या कोई बड़ी परियोजना पूरी करे",
+    "350": "तो सबको लगता है कि ऐसा बहुत कम देखने को मिलता है",
+    "351": "यह तो बहुत बड़ी बात है",
+    "352": "लेकिन सच पूछिए तो इसमें कोई बड़ी बात नहीं है",
+    "353": "सद्धर्म की साधना करते हुए प्रत्यक्ष बोध हो जाए",
+    "354": "यही सचमुच बड़ी बात है",
+    "355": "यही वास्तव में दुर्लभ पुण्य है",
+    "356": "इसलिए मैं चाहता हूँ कि आप अपने दैनिक जीवन में बार बार अपने मन को देखें",
+    "357": "अपने क्लेशों को वश में करें",
+    "358": "त्रिरत्न और गुरु के प्रति श्रद्धा जगाएँ",
+    "359": "और सच्चे बोध की अवस्था तक पहुँचें",
+    "360": "यह अपने आप में एक अलग ही सिद्धि है",
+    "361": "आज दुनिया में बहुत से लोग सोचते हैं",
+    "362": "आज दुनिया में बहुत से लोग समझते हैं",
+    "363": "कि थोड़ी सी अभिज्ञा मिल जाना भी बहुत बड़ी बात है",
+    "364": "लेकिन यह कोई परम सिद्धि नहीं है",
+    "365": "गैर बौद्ध मतावलंबी भी ऐसी अभिज्ञा प्राप्त कर सकते हैं",
+    "366": "छठे चान कुलगुरु की तरह",
+    "367": "जब वज्रसूत्र के सहारे सचमुच श्रद्धा जागे",
+    "368": "और फिर चित्त-संतान में बोध का उदय हो",
+    "369": "तभी इसे सचमुच बड़ी बात कह सकते हैं",
+    "370": "तभी संसार का सबसे दुर्लभ पुण्य अर्जित होता है",
+    "371": "संसार का सबसे दुर्लभ पुण्य अर्जित होता है",
+    "372": "आगे कहा गया है",
+    "373": "भगवन् जो वास्तविक स्वरूप है वह कोई लक्षण नहीं है",
+    "374": "इसीलिए तथागत उसे वास्तविक स्वरूप कहते हैं",
+    "375": "तिब्बती पाठ में इससे पहले यह प्रश्न भी आता है कि ऐसा क्यों है?",
+    "376": "ह्वेनत्सांग आचार्य के अनुवाद में भी यह प्रश्न है",
+    "377": "चित्त-संतान में वास्तविक स्वरूप का बोध होना सबसे दुर्लभ क्यों है?",
+    "378": "क्योंकि जिसे वास्तविक स्वरूप कहते हैं",
+    "379": "वह अपने आप में कोई वास्तविक स्वरूप नहीं है",
+    "380": "च्योंगनी श्याची रिनपोछे ने कहा है",
+    "381": "जब किसी भी वस्तु को वस्तुतः विद्यमान मानने का आग्रह नहीं रहता",
+    "382": "तभी उस अवस्था को वास्तविक स्वरूप कहते हैं",
+    "383": "इसलिए वास्तविक स्वरूप में किसी चीज़ को वस्तुतः विद्यमान मानने का आग्रह नहीं है",
+    "384": "साधारण व्यक्ति प्रायः राग द्वेष मोह के बंधन में रहते हैं",
+    "385": "लेकिन जिन आर्यों को सचमुच बोध हुआ है",
+    "386": "उनमें किसी भी प्रकार की आसक्ति नहीं होती",
+    "387": "कोई लक्षण भी नहीं रहता",
+    "388": "यही वास्तविक स्वरूप है",
+    "389": "इसीलिए यहाँ भी कहा गया है",
+    "390": "कि चाहे होने का लक्षण हो या न होने का",
+    "391": "इनमें से कोई भी परम नहीं है",
+    "392": "मध्यमक मूल शास्त्र के पाँचवें अध्याय में भी कहा गया है",
+    "393": "जिनकी प्रज्ञा अल्प है और जो धर्मों में होने या न होने के लक्षण देखते हैं",
+    "394": "वे उस शांतिमय धर्म को नहीं देख पाते जिसमें सभी दृष्टियाँ शांत हो जाती हैं",
+    "395": "इसका अर्थ यह है कि जिनकी प्रज्ञा कम है",
+    "396": "वे जब सभी धर्मों को देखते हैं",
+    "397": "तो या तो होने का लक्षण देखते हैं या न होने का",
+    "398": "लेकिन इस तरह उन्होंने सचमुच लक्षण को नहीं देखा",
+    "399": "जिसे लक्षण कहते हैं उसमें न तो होने का लक्षण है",
+    "400": "न ही न होने का लक्षण",
+    "401": "ऐसा कोई लक्षण नहीं है जिसके प्रति आसक्ति हो",
+    "402": "सभी प्रपंचों से परे होना ही वास्तविक स्वरूप है",
+    "403": "जैसा कि माध्यमिक में कहा गया है",
+    "404": "आठों अंतों से परे की अवस्था ही वास्तविक स्वरूप है",
+    "405": "तो यहाँ वास्तविक स्वरूप किसे कहा गया है?",
+    "406": "जिसे वास्तविक स्वरूप कहते हैं वह अपने आप में कोई वास्तविक स्वरूप नहीं है",
+    "407": "अर्थात परमार्थ सत्य की दृष्टि से",
+    "408": "वह होने और न होने के सभी प्रपंचों से परे है",
+    "409": "वहाँ कोई भी लक्षण नहीं है",
+    "410": "जैसा कि प्रज्ञा अध्याय में कहा गया है",
+    "411": "पहले लंबे समय तक शून्यता की भावना करनी चाहिए",
+    "412": "और सभी धर्मों को सचमुच विद्यमान मानने की आसक्ति छोड़नी चाहिए",
+    "413": "फिर शून्यता की भावना करने का लक्षण भी नहीं रहता",
+    "414": "अंत में प्रपंच से परे की वास्तविक अवस्था प्राप्त होती है",
+    "415": "यथार्थ की दृष्टि से जाँचें",
+    "416": "तो कोई भी लक्षण या कोई भी ठोस सत्ता ज़रा भी नहीं मिलती",
+    "417": "इसीलिए शाक्यमुनि बुद्ध ने नीतार्थ के सूत्रों में भी कहा है",
+    "418": "कि परमार्थ सत्य में कोई वास्तविक लक्षण नहीं है",
+    "419": "जिसे हम लक्षण कहते हैं",
+    "420": "वह तो स्वप्न और माया जैसे संवृति के धर्मों में केवल नाम से स्थापित है",
+    "421": "यदि वह अपने स्वभाव से ही सचमुच विद्यमान होता",
+    "422": "तो तथागत उसे लक्षण न कहते ऐसा क्यों?",
+    "423": "क्योंकि तथागत ने कभी नहीं कहा कि कोई धर्म सचमुच सिद्ध है और शून्य नहीं है",
+    "424": "तथागत इसे वास्तविक स्वरूप क्यों कहते हैं?",
+    "425": "यही इसका कारण है",
+    "426": "आज यहीं तक",
+    "427": "आज यहीं तक"
+  },
+  "last_batch": {
+    "request_sha256": "75de785e58272a858258471fd4b0a7b2ab758e19b984ba8a7b11a1f69a136485",
+    "response_sha256": "e54fa323a1db513fbee72ad96f1b01e60d67c3af2eb62dc8445456af937a713f"
+  }
+}
