@@ -6,12 +6,12 @@
   "target_language": "hi",
   "layout": "hi-then-zh",
   "source_sha256": "b752e5147f1b1401ad44019954c636a5a4d20c706033a4181cfabe71d21642ea",
-  "glossary_sha256": "6c320930a7c80c4219af6b1721d580c7504e9dfac4d96d26c933256c9a94da84",
+  "glossary_sha256": "c6125835d6c36cd54afc6247e95f4fb1660113a34655b67882ca1192b23b6a8a",
   "references": [
     {
       "name": "catalog.csv",
-      "path": "references/35c863bc3642779c3be0add551ad6c58a2c1a85162c8f8ef316432678d93d2cd_catalog.csv",
-      "sha256": "35c863bc3642779c3be0add551ad6c58a2c1a85162c8f8ef316432678d93d2cd"
+      "path": "references/33922152d824633a5e62aca560cb0f35ceb4bf43d5d6ff0c02e0d8cd1b6d0e87_catalog.csv",
+      "sha256": "33922152d824633a5e62aca560cb0f35ceb4bf43d5d6ff0c02e0d8cd1b6d0e87"
     },
     {
       "name": "REF-KLDY03-001.md",
@@ -20,5 +20,5 @@
     }
   ],
   "chinese_layout": "single-line",
-  "inputs_updated_at": "2026-12-07T21:21:41+08:00"
+  "inputs_updated_at": "2026-12-14T11:25:47+00:00"
 }

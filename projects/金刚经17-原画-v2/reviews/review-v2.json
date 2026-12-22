@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-22T08:59:09+00:00",
+  "source_sha256": "3092dffa0ddc43ecfa2ce9eb4b757f753ea8a32d73812739c24542f5449ebfe1",
+  "glossary_sha256": "e8a3cde2d5d713f7ea9bc553ed4e89c0af9e63b529d12054a8854bbe6aca4ee0",
+  "candidate_sha256": "a418f7e62c96aa9c9dd6d19dba770c80e0f1bacb5d81e2b45c87aedddc9ab663",
+  "context_sha256": "10f2b9fe282d60b4482dc9ba440bc5acc646a4fe9fe85c0b24c537923e41b31d",
+  "reviewer": "Claude（AI；校对意见由用户逐条确认）",
+  "reviewed_at": "2026-12-22T16:59:09+08:00",
+  "checks": {
+    "meaning": false,
+    "terminology": false,
+    "reference_consistency": true,
+    "hindi_language": true,
+    "numbers_and_names": false,
+    "readability": false,
+    "source_integrity": true
+  },
+  "issues": [
+    {
+      "id": "A1",
+      "cue": "126、133、353",
+      "status": "resolved",
+      "description": "删去 प्रत्यक्ष（现量），只译“证悟”；用户同意"
+    },
+    {
+      "id": "A2",
+      "cue": "77",
+      "status": "resolved",
+      "description": "删去“念诵”的限定；用户同意"
+    },
+    {
+      "id": "A3",
+      "cue": "95",
+      "status": "resolved",
+      "description": "“悲泪横流”改为泪流满面，悲悯一层留在219；用户同意"
+    },
+    {
+      "id": "B1",
+      "cue": "377、380、381、386、400、402、404",
+      "status": "resolved",
+      "description": "“真正的实相”统一为 सच्चा वास्तविक स्वरूप；用户同意"
+    },
+    {
+      "id": "B2",
+      "cue": "341、343",
+      "status": "resolved",
+      "description": "“功德母”等由 पुण्य 改为 गुण；用户同意"
+    },
+    {
+      "id": "B3",
+      "cue": "104、278、289、290、291、304、314、326",
+      "status": "resolved",
+      "description": "“殊胜”用 श्रेष्ठ、“稀有”用 अद्भुत；用户同意"
+    },
+    {
+      "id": "B4",
+      "cue": "310",
+      "status": "resolved",
+      "description": "用户说明“系解脱指一子续”，改用 एकपुत्र तंत्र，并确认入主表"
+    },
+    {
+      "id": "B5",
+      "cue": "74",
+      "status": "resolved",
+      "description": "加 ग्रंथ 使书名可辨认；用户同意"
+    },
+    {
+      "id": "B6",
+      "cue": "2、29",
+      "status": "resolved",
+      "description": "原典作唐武德年间；用户批“忠于讲者”，维持明朝"
+    },
+    {
+      "id": "C1",
+      "cue": "33、41",
+      "status": "resolved",
+      "description": "阎罗法王→धर्मराज यम 经用户确认入主表；中阴合主表"
+    },
+    {
+      "id": "C2",
+      "cue": "81",
+      "status": "open",
+      "description": "品名“离相寂灭”意译；用户未批，维持现译"
+    },
+    {
+      "id": "C3",
+      "cue": "93",
+      "status": "open",
+      "description": "南怀瑾天城文写法；用户未批，维持现译"
+    },
+    {
+      "id": "C4",
+      "cue": "111、118",
+      "status": "resolved",
+      "description": "慧眼、预流果经用户确认入主表"
+    },
+    {
+      "id": "C5",
+      "cue": "122、371、402",
+      "status": "resolved",
+      "description": "实相经用户确认入主表；非相、八边维持现译，与前课及主表一致"
+    },
+    {
+      "id": "C6",
+      "cue": "185、189",
+      "status": "open",
+      "description": "分释“受”“持”；用户未批，维持现译"
+    },
+    {
+      "id": "C7",
+      "cue": "245",
+      "status": "resolved",
+      "description": "用户批“可改中文”；v2 源字幕“留下”改“流下”，印地语本已按“流下”译"
+    },
+    {
+      "id": "C8a",
+      "cue": "281",
+      "status": "resolved",
+      "description": "嘎玛拉西拉→कमलशील 经用户确认入主表"
+    },
+    {
+      "id": "C8b",
+      "cue": "408",
+      "status": "open",
+      "description": "《智慧品》简称译法；用户未批，维持现译"
+    },
+    {
+      "id": "C9",
+      "cue": "295、378",
+      "status": "open",
+      "description": "《金刚功德经》与炯尼夏智仁波切译名沿用前课，藏文原名未查实；用户未批"
+    },
+    {
+      "id": "C10",
+      "cue": "361、369、424",
+      "status": "resolved",
+      "description": "三组相邻重复字幕经用户确认合并，427→424 条"
+    },
+    {
+      "id": "C11",
+      "cue": "见报告",
+      "status": "resolved",
+      "description": "用户说明成品为讲者说印地语的视频，以后不考虑阅读速度，维持现译"
+    },
+    {
+      "id": "C11b",
+      "cue": "335",
+      "status": "open",
+      "description": "现译 ऐसे बोध के लिए（对这种证悟来说）是增译，可改 यह बहुत ही अनुकूल कारण और प्रत्यय है；用户未批，维持现译"
+    },
+    {
+      "id": "C12",
+      "cue": "见 proposals.csv",
+      "status": "open",
+      "description": "6 条已入主表；其余 5 条候选未批，保持 proposed"
+    },
+    {
+      "id": "N1",
+      "cue": "全课",
+      "status": "open",
+      "description": "口语自然度：按用户 2026-12-22 新说明的成品用途，尚未逐条专项检查；本轮只改已同意的条目"
+    }
+  ],
+  "notes": "第2版：新建 v2 项目，中文更正 1 处、合并 3 组重复字幕，印地语按用户意见改 24 条。check 通过 424/424，compare_versions 确认其余印地语不变。校对者为 AI，无独立人工佛学审定，未听原音。"
+}

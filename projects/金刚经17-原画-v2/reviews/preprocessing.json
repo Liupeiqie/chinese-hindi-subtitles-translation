@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "input": "projects/金刚经17-原画/source/zh.srt（原始来稿 金刚经17-原画.mp4.srt）",
+  "original_sha256": "a9c20af1214f5039142908a05cfc9a464f1fb64e89f0196ee4b769ee76b31269",
+  "processed_sha256": "3092dffa0ddc43ecfa2ce9eb4b757f753ea8a32d73812739c24542f5449ebfe1",
+  "original_count": 427,
+  "processed_count": 424,
+  "merged": [
+    {
+      "output": 361,
+      "original": [
+        "361",
+        "362"
+      ],
+      "text": "现在世间上的很多人觉得"
+    },
+    {
+      "output": 369,
+      "original": [
+        "370",
+        "371"
+      ],
+      "text": "成就了世间第一稀有的功德"
+    },
+    {
+      "output": 424,
+      "original": [
+        "426",
+        "427"
+      ],
+      "text": "今天就讲到这里"
+    }
+  ],
+  "text_corrections": [
+    {
+      "output": 245,
+      "original": "245",
+      "before": "所以我们有时候可能也会留下",
+      "after": "所以我们有时候可能也会流下",
+      "reason": "同音误写，用户 2026-12-22 校对意见 C7“可改中文”"
+    }
+  ],
+  "renumbering": "v1 1–360 不变；361+362→361；363–369→362–368；370+371→369；372–425→370–423；426+427→424"
+}
