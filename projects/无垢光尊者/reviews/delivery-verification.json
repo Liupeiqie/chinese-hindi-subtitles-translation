@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-29T00:14:34+08:00",
+  "output": "待校对翻译初稿/无垢光尊者",
+  "candidate_sha256": "69c1c6f38e6ee88a769f914edb46a4a1c155cc1491079d6d02ac918548d41d17",
+  "source_cues": 212,
+  "candidate_cues": 212,
+  "delivered_file": "无垢光尊者-印地语初剪_hi-zh_v2.srt",
+  "delivered_file_name_valid": true,
+  "draft_and_delivery_identical": true,
+  "report_candidate_matches": true,
+  "report_and_notes_copies_identical": true,
+  "preprocessed_source_unchanged": true,
+  "current_review_bound": true,
+  "current_readability_report_bound": true,
+  "note": "第2版仅改16、62，定稿前已回读核验。"
+}

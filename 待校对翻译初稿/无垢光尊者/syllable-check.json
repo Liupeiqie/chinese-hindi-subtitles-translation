@@ -1,21 +1,7 @@
 {
-  "candidate_sha256": "6c5c5a52b39aaf97afb7f1a2758b4e50b9ca48662cce29afe46bc9d025bb4237",
-  "method": "天城文书写音节。独立元音、非半辅音各计一，词尾内含元音保留，鼻化符号不另计。数字在印地语行全部写成读法。非合成实测。",
-  "max_allowed": 6,
+  "candidate_sha256": "69c1c6f38e6ee88a769f914edb46a4a1c155cc1491079d6d02ac918548d41d17",
   "cues": 212,
-  "total_syllables": 2418,
-  "display_ms": 467498,
-  "est_s_at_6": 403.0,
-  "mean": 5.17221,
-  "peak": 6.0,
-  "peak_cues": [
-    1,
-    8,
-    33,
-    63,
-    76,
-    167
-  ],
-  "over_limit": [],
-  "syllable_csv_sha256": "162bd63f0069709f722f54538a8cfcea3bd76d235bfa854a54c4bdc4b9d24137"
+  "total_syllables": 2421,
+  "syllable_csv_sha256": "9ffa2f77f11882dc8b0644098d193e18d70d937a3c7998bce8c04684842824d0",
+  "method": "书写音节仅作文字统计，不用于合并或计算时间码。"
 }

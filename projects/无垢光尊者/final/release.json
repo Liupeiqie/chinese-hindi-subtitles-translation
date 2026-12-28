@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "released_at": "2026-12-29T00:14:34+08:00",
+  "reviewer": "Codex（按用户授权复核并裁定，初稿由 Gemini 3.1 Pro Preview 校对）",
+  "review_file": "reviews/review-v4.json",
+  "review_sha256": "2d0c221fdbb3fea1b4c315edada0ad876d8a6c0613052144c0126da93e5a15a4",
+  "final_sha256": "69c1c6f38e6ee88a769f914edb46a4a1c155cc1491079d6d02ac918548d41d17",
+  "verification": {
+    "passed": true,
+    "source_cues": 212,
+    "candidate_cues": 212,
+    "errors": [],
+    "checked_at": "2026-12-29T00:14:34+08:00",
+    "source_sha256": "b8f1653474f5c3d1336e4459c8c343bb25606215429c93aa7c4963ae8469cdfc",
+    "glossary_sha256": "7bfcfc8e7cc1a5d41739979b6dd0a90660e1112663bdc04c2b95f16f742ec07e",
+    "candidate_sha256": "69c1c6f38e6ee88a769f914edb46a4a1c155cc1491079d6d02ac918548d41d17",
+    "open_translation_issues": 0,
+    "chinese_layout": "single-line",
+    "context_sha256": "e03a8fbdb8859c5b225e56d9c85dfe899ab20ab37de9280a7996f7f88d4eddee"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "name": "无垢光尊者",
+  "created_at": "2026-12-28T23:51:54+08:00",
+  "source_language": "zh",
+  "target_language": "hi",
+  "layout": "hi-then-zh",
+  "chinese_layout": "single-line",
+  "source_sha256": "b8f1653474f5c3d1336e4459c8c343bb25606215429c93aa7c4963ae8469cdfc",
+  "glossary_sha256": "7bfcfc8e7cc1a5d41739979b6dd0a90660e1112663bdc04c2b95f16f742ec07e",
+  "references": [
+    {
+      "name": "catalog.csv",
+      "path": "references/19a6655bfa038bfba02cd840bb124d73914036b52a9b884b6340ab96780507f9_catalog.csv",
+      "sha256": "19a6655bfa038bfba02cd840bb124d73914036b52a9b884b6340ab96780507f9"
+    },
+    {
+      "name": "REF-WGG-001.md",
+      "path": "references/980fa1a2aa2f83dafee3b56c07a1bf5e4936097cb9bb0d0b219d7785c21054a1_REF-WGG-001.md",
+      "sha256": "980fa1a2aa2f83dafee3b56c07a1bf5e4936097cb9bb0d0b219d7785c21054a1"
+    }
+  ],
+  "translation_workflow": "translation-only-v1"
+}

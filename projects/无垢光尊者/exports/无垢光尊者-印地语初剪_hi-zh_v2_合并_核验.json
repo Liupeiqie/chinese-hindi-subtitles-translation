@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "source_sha256": "69c1c6f38e6ee88a769f914edb46a4a1c155cc1491079d6d02ac918548d41d17",
+  "csv_sha256": "d699bf3b6996da98668a94b59b3a6ac9aa18c0c19975298994ff6fd10a086aef",
+  "input_cues": 212,
+  "output_rows": 7,
+  "rule": "按印地语语义跨空白合并。只继承每组首条开始和末条结束时间，毫秒不变，不重估时长。双语各用一个半角空格连接。",
+  "coverage": "逐条覆盖一次，回读中文及印地语完全一致，全部首尾时间通过反查。",
+  "groups": [
+    {
+      "segment": 1,
+      "topic": "降生与护持",
+      "from_cue": 1,
+      "to_cue": 39,
+      "start": "00:00:08.633",
+      "end": "00:01:35.933",
+      "duration_ms": 87300,
+      "internal_gaps_ms": 7898
+    },
+    {
+      "segment": 2,
+      "topic": "求学与增慧",
+      "from_cue": 40,
+      "to_cue": 72,
+      "start": "00:01:41.766",
+      "end": "00:03:07.666",
+      "duration_ms": 85900,
+      "internal_gaps_ms": 9300
+    },
+    {
+      "segment": 3,
+      "topic": "离寺求法与上师教言",
+      "from_cue": 73,
+      "to_cue": 101,
+      "start": "00:03:08.266",
+      "end": "00:04:14.666",
+      "duration_ms": 66400,
+      "internal_gaps_ms": 11267
+    },
+    {
+      "segment": 4,
+      "topic": "苦修、证悟与取藏",
+      "from_cue": 102,
+      "to_cue": 129,
+      "start": "00:04:14.833",
+      "end": "00:05:27.733",
+      "duration_ms": 72900,
+      "internal_gaps_ms": 9635
+    },
+    {
+      "segment": 5,
+      "topic": "著述与赴不丹弘法",
+      "from_cue": 130,
+      "to_cue": 157,
+      "start": "00:05:27.966",
+      "end": "00:06:36.566",
+      "duration_ms": 68600,
+      "internal_gaps_ms": 4867
+    },
+    {
+      "segment": 6,
+      "topic": "圆寂、舍利与传承",
+      "from_cue": 158,
+      "to_cue": 185,
+      "start": "00:06:42.966",
+      "end": "00:07:58.733",
+      "duration_ms": 75767,
+      "internal_gaps_ms": 5234
+    },
+    {
+      "segment": 7,
+      "topic": "回望一生与结语",
+      "from_cue": 186,
+      "to_cue": 212,
+      "start": "00:07:58.966",
+      "end": "00:09:02.833",
+      "duration_ms": 63867,
+      "internal_gaps_ms": 5035
+    }
+  ]
+}
