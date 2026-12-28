@@ -1,0 +1,2428 @@
+{
+  "schema_version": 1,
+  "issues": [
+    {
+      "cue": "5",
+      "type": "地名",
+      "source": "在扎山谷的东仲村",
+      "draft_translation": "द्रा घाटी के तोत्रोंग गाँव में",
+      "description": "扎山谷、东仲村的天城文转写待确认。",
+      "evidence": "REF-WGG-001第27行和英文传记出生段，暂用Dra及Todtrong。",
+      "status": "open"
+    },
+    {
+      "cue": "27",
+      "type": "护法名",
+      "source": "这位就是宁玛派的护法神吉祥天女",
+      "draft_translation": "वे न्यिंगमा परंपरा की धर्मपाल देवी श्रीदेवी थीं",
+      "description": "按字幕译吉祥天女，是否沿用此称名？",
+      "evidence": "REF-WGG-001第29–31行称南哲热玛德，未擅自等同。",
+      "status": "open"
+    },
+    {
+      "cue": "45",
+      "type": "经名",
+      "source": "9岁他念诵《般若二万颂》",
+      "draft_translation": "नौ साल की उम्र में उन्होंने प्रज्ञापारमिता के बीस हज़ार",
+      "description": "45–46依字幕用二万与八千颂，共用般若经名，请确认口播简称。",
+      "evidence": "REF-WGG-001第51行确为二万颂，各一百遍。",
+      "status": "open"
+    },
+    {
+      "cue": "61",
+      "type": "称号",
+      "source": "而是叫他“多教证桑耶巴”",
+      "draft_translation": "कहते थे शास्त्रों के ढेरों प्रमाण वाले साम्येपा",
+      "description": "多教证桑耶巴用描述性译法，未定专名。",
+      "evidence": "REF-WGG-001第81行接第62条的解释。",
+      "status": "open"
+    },
+    {
+      "cue": "71",
+      "type": "密法术语",
+      "source": "从此他打开了喉间受用轮的脉结",
+      "draft_translation": "तभी उनके कंठ के भोग चक्र की नाड़ियों की गाँठ खुल गई",
+      "description": "受用轮暂直译为भोग",
+      "evidence": "चक्र，是否采用更完整术语？ REF-WGG-001第81行仅能确定喉间及脉结。",
+      "status": "open"
+    },
+    {
+      "cue": "111",
+      "type": "术语",
+      "source": "恒时安住于觉性之中",
+      "draft_translation": "सदा रिग्पा में स्थित रहते थे",
+      "description": "觉性按大圆满语境暂用本觉对应词。",
+      "evidence": "主表本觉，未见独立觉性条目。",
+      "status": "open"
+    },
+    {
+      "cue": "118",
+      "type": "传承",
+      "source": "莲师亲自为他传授了《空行心滴》",
+      "draft_translation": "गुरु पद्मसंभव ने स्वयं खांड्रो न्यिंगथिग सिखाया",
+      "description": "118和129分别保留莲师亲授及意伏藏取出，传记叙述有别。",
+      "evidence": "REF-WGG-001第121及133行记空行母传授及莲师佛父佛母灌顶。",
+      "status": "open"
+    },
+    {
+      "cue": "123",
+      "type": "法义",
+      "source": "那本自具足的自证智",
+      "draft_translation": "वह स्वसंवेदन ज्ञान जो सदा से उनमें था",
+      "description": "123及202的自证智依自证加智组合，需复核法义。",
+      "evidence": "主表自证为स्वसंवेदन，未列完整复合词。",
+      "status": "open"
+    },
+    {
+      "cue": "127",
+      "type": "地名",
+      "source": "37岁在格贡寺",
+      "draft_translation": "सैंतीस की उम्र में गेगोंग मठ में",
+      "description": "格贡寺转写及37岁取藏地点待核。",
+      "evidence": "REF-WGG-001第121行作给贡，未核定同一地点。",
+      "status": "open"
+    },
+    {
+      "cue": "136",
+      "type": "书名",
+      "source": "41岁著《四座心滴》",
+      "draft_translation": "इकतालीस में चतुःसत्र न्यिंगथिग लिखा",
+      "description": "四座心滴暂依四座修法作描述性简称，不等同四心滴。",
+      "evidence": "未在REF-WGG-001核得对应藏文题名。",
+      "status": "open"
+    },
+    {
+      "cue": "141",
+      "type": "书名",
+      "source": "是《龙钦七宝藏》与《四心滴》",
+      "draft_translation": "लोंगचेन के सप्त रत्न कोष और चार न्यिंगथिग",
+      "description": "四心滴及181–182的三大休息、三自解脱暂意译，待核规范书名。",
+      "evidence": "主表仅能直接核对七宝藏，未取得这些书名的指定译本。",
+      "status": "open"
+    },
+    {
+      "cue": "150",
+      "type": "数量范围",
+      "source": "聚集10万僧众的庞大僧团",
+      "draft_translation": "लाख भिक्षुओं का विशाल संघ बनाया",
+      "description": "按字幕保留十万僧众，是否沿用此身份范围？",
+      "evidence": "REF-WGG-001第243行用十万人众。",
+      "status": "open"
+    },
+    {
+      "cue": "158",
+      "type": "纪年",
+      "source": "1363年 尊者在桑耶青朴",
+      "draft_translation": "तेरह सौ तिरसठ में साम्ये चिमफु में",
+      "description": "保留原文1363年和56岁，不据历法换算改年。",
+      "evidence": "REF-WGG-001第339行及Project Portal水兔年跨公历年。",
+      "status": "open"
+    },
+    {
+      "cue": "163",
+      "type": "叙事次序",
+      "source": "刹那间大地震动三次",
+      "draft_translation": "पल भर में धरती तीन बार काँपी",
+      "description": "163–169按原片保留三震七响及舍利叙事，传记时间点有别。",
+      "evidence": "REF-WGG-001第373及391行在迎灵与荼毗段，未据此核定三次地震。",
+      "status": "open"
+    }
+  ],
+  "term_usage": [
+    {
+      "cue": "13",
+      "source": "莲花生大士",
+      "actual_target": "गुरु पद्मसंभव",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "14",
+      "source": "文殊菩萨",
+      "actual_target": "मंजुश्री",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "14",
+      "source": "授记",
+      "actual_target": "भविष्यवाणी",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "15",
+      "source": "大圆满",
+      "actual_target": "ज़ोकचेन",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "17",
+      "source": "无垢光尊者",
+      "actual_target": "पूज्य लोंगचेनपा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "27",
+      "source": "护法神",
+      "actual_target": "धर्मपाल",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "27",
+      "source": "宁玛巴",
+      "actual_target": "न्यिंगमा",
+      "basis": "宁玛派名称",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "36",
+      "source": "护法神",
+      "actual_target": "धर्मपाल",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "39",
+      "source": "活佛",
+      "actual_target": "तुल्कु",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "43",
+      "source": "密法",
+      "actual_target": "वज्रयान",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "45",
+      "source": "般若波罗蜜多",
+      "actual_target": "प्रज्ञापारमिता",
+      "basis": "二部般若经共享经名",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "48",
+      "source": "出家",
+      "actual_target": "प्रव्रज्या",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "50",
+      "source": "因明",
+      "actual_target": "प्रमाणशास्त्र",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "51",
+      "source": "上师",
+      "actual_target": "गुरुओं",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "52",
+      "source": "论典",
+      "actual_target": "शास्त्र",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "60",
+      "source": "活佛",
+      "actual_target": "तुल्कु",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "61",
+      "source": "论典",
+      "actual_target": "शास्त्र",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "64",
+      "source": "智慧",
+      "actual_target": "प्रज्ञा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "65",
+      "source": "佛陀",
+      "actual_target": "बुद्ध",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "65",
+      "source": "修持",
+      "actual_target": "साधना",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "70",
+      "source": "须弥山",
+      "actual_target": "सुमेरु पर्वत",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "71",
+      "source": "受用",
+      "actual_target": "भोग",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "72",
+      "source": "智慧",
+      "actual_target": "प्रज्ञा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "77",
+      "source": "嫉妒",
+      "actual_target": "ईर्ष्या",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "81",
+      "source": "无垢光尊者",
+      "actual_target": "पूज्य लोंगचेनपा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "86",
+      "source": "断舍离",
+      "actual_target": "त्याग",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "88",
+      "source": "闭关",
+      "actual_target": "एकांतवास",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "88",
+      "source": "山洞",
+      "actual_target": "गुफा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "90",
+      "source": "上师",
+      "actual_target": "गुरुओं",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "92",
+      "source": "法",
+      "actual_target": "धर्म",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "93",
+      "source": "持明者",
+      "actual_target": "विद्याधर",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "94",
+      "source": "革玛燃匝",
+      "actual_target": "कुमाराराज",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "95",
+      "source": "上师",
+      "actual_target": "गुरु",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "96",
+      "source": "大圆满",
+      "actual_target": "ज़ोकचेन",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "97",
+      "source": "传承",
+      "actual_target": "परंपरा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "97",
+      "source": "窍诀",
+      "actual_target": "मर्मोपदेश",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "97",
+      "source": "灌顶",
+      "actual_target": "अभिषेक",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "98",
+      "source": "上师",
+      "actual_target": "गुरु",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "104",
+      "source": "苦行",
+      "actual_target": "तपस्या",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "106",
+      "source": "莲花生大士",
+      "actual_target": "गुरु पद्मसंभव",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "107",
+      "source": "修行",
+      "actual_target": "साधना",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "111",
+      "source": "本觉",
+      "actual_target": "रिग्पा",
+      "basis": "觉性暂参本觉，待校",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "114",
+      "source": "莲花生大士",
+      "actual_target": "गुरु पद्मसंभव",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "116",
+      "source": "加持",
+      "actual_target": "आशीर्वाद",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "118",
+      "source": "莲师",
+      "actual_target": "गुरु पद्मसंभव",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "121",
+      "source": "证悟",
+      "actual_target": "बोध",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "122",
+      "source": "成就",
+      "actual_target": "सिद्धि",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "122",
+      "source": "虹身",
+      "actual_target": "इंद्रधनुष शरीर",
+      "basis": "虹光身参照虹身",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "123",
+      "source": "自证",
+      "actual_target": "स्वसंवेदन",
+      "basis": "自证智复合词，待校",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "125",
+      "source": "证悟",
+      "actual_target": "बोध",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "125",
+      "source": "龙钦巴",
+      "actual_target": "लोंगचेनपा",
+      "basis": "无垢光单称对应同一人",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "128",
+      "source": "伏藏法",
+      "actual_target": "तेरमा",
+      "basis": "意伏藏中的伏藏",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "134",
+      "source": "智慧",
+      "actual_target": "प्रज्ञा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "137",
+      "source": "大圆满",
+      "actual_target": "ज़ोकचेन",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "137",
+      "source": "本来清净",
+      "actual_target": "आद्य विशुद्धता",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "141",
+      "source": "七宝藏",
+      "actual_target": "सप्त रत्न कोष",
+      "basis": "第141条全称，第181–182条连读同一书名",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "142",
+      "source": "大圆满",
+      "actual_target": "ज़ोकचेन",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "145",
+      "source": "授记",
+      "actual_target": "भविष्यवाणी",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "147",
+      "source": "佛法",
+      "actual_target": "बौद्ध धर्म",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "150",
+      "source": "僧众",
+      "actual_target": "संघ",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "153",
+      "source": "杀生",
+      "actual_target": "प्राणातिपात",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "154",
+      "source": "大圆满",
+      "actual_target": "ज़ोकचेन",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "156",
+      "source": "传承",
+      "actual_target": "परंपरा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "159",
+      "source": "修行",
+      "actual_target": "साधना",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "159",
+      "source": "圆寂",
+      "actual_target": "देहावसान",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "162",
+      "source": "圆寂",
+      "actual_target": "देहावसान",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "165",
+      "source": "弟子",
+      "actual_target": "शिष्य",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "168",
+      "source": "成就",
+      "actual_target": "सिद्धि",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "175",
+      "source": "烦恼",
+      "actual_target": "क्लेश",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "176",
+      "source": "信心",
+      "actual_target": "श्रद्धा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "177",
+      "source": "传承",
+      "actual_target": "परंपरा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "179",
+      "source": "索达吉堪布",
+      "actual_target": "खेनपो सोदरग्ये",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "180",
+      "source": "论典",
+      "actual_target": "शास्त्र",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "181",
+      "source": "七宝藏",
+      "actual_target": "सप्त रत्न",
+      "basis": "第141条全称，第181–182条连读同一书名",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "182",
+      "source": "七宝藏",
+      "actual_target": "कोष",
+      "basis": "第141条全称，第181–182条连读同一书名",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "183",
+      "source": "汉地",
+      "actual_target": "चीन के हान क्षेत्र",
+      "basis": "全片首次，处所格 का 随 क्षेत्र में 变为 के",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "186",
+      "source": "无垢光尊者",
+      "actual_target": "पूज्य लोंगचेनपा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "192",
+      "source": "山洞",
+      "actual_target": "गुफा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "193",
+      "source": "本尊",
+      "actual_target": "इष्टदेवता",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "195",
+      "source": "智者",
+      "actual_target": "बुद्धिमान",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "196",
+      "source": "苦难",
+      "actual_target": "दुःख",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "198",
+      "source": "智慧",
+      "actual_target": "प्रज्ञा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "200",
+      "source": "莲师",
+      "actual_target": "गुरु पद्मसंभव",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "201",
+      "source": "文殊菩萨",
+      "actual_target": "मंजुश्री",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "201",
+      "source": "化身",
+      "actual_target": "निर्माणकाय",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "202",
+      "source": "自证",
+      "actual_target": "स्वसंवेदन",
+      "basis": "自证智复合词，待校",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "203",
+      "source": "众生",
+      "actual_target": "प्राणी",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "204",
+      "source": "佛陀",
+      "actual_target": "बुद्ध",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "204",
+      "source": "法",
+      "actual_target": "धर्म",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "204",
+      "source": "心本性",
+      "actual_target": "मन का स्वभाव",
+      "basis": "心性义",
+      "status": "used-not-language-verified"
+    },
+    {
+      "cue": "206",
+      "source": "无垢光尊者",
+      "actual_target": "पूज्य लोंगचेनपा",
+      "basis": "本片同义用法，按主表取词并随句屈折",
+      "status": "used-not-language-verified"
+    }
+  ],
+  "alignment": {
+    "1": {
+      "source_indices": [
+        "1"
+      ],
+      "note": ""
+    },
+    "2": {
+      "source_indices": [
+        "2"
+      ],
+      "note": ""
+    },
+    "3": {
+      "source_indices": [
+        "3"
+      ],
+      "note": ""
+    },
+    "4": {
+      "source_indices": [
+        "4"
+      ],
+      "note": ""
+    },
+    "5": {
+      "source_indices": [
+        "5"
+      ],
+      "note": ""
+    },
+    "6": {
+      "source_indices": [
+        "6"
+      ],
+      "note": ""
+    },
+    "7": {
+      "source_indices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "note": "做梦的宾语和谓语分置，梦境在第9条展开"
+    },
+    "8": {
+      "source_indices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "note": "做梦的宾语和谓语分置，梦境在第9条展开"
+    },
+    "9": {
+      "source_indices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "note": "做梦的宾语和谓语分置，梦境在第9条展开"
+    },
+    "10": {
+      "source_indices": [
+        "10"
+      ],
+      "note": ""
+    },
+    "11": {
+      "source_indices": [
+        "11"
+      ],
+      "note": ""
+    },
+    "12": {
+      "source_indices": [
+        "12"
+      ],
+      "note": ""
+    },
+    "13": {
+      "source_indices": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "note": "授记内容先说弘法目的，再落化现动词，接孩子的后名"
+    },
+    "14": {
+      "source_indices": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "note": "授记内容先说弘法目的，再落化现动词，接孩子的后名"
+    },
+    "15": {
+      "source_indices": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "note": "授记内容先说弘法目的，再落化现动词，接孩子的后名"
+    },
+    "16": {
+      "source_indices": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "note": "授记内容先说弘法目的，再落化现动词，接孩子的后名"
+    },
+    "17": {
+      "source_indices": [
+        "17"
+      ],
+      "note": ""
+    },
+    "18": {
+      "source_indices": [
+        "18"
+      ],
+      "note": ""
+    },
+    "19": {
+      "source_indices": [
+        "19"
+      ],
+      "note": ""
+    },
+    "20": {
+      "source_indices": [
+        "20",
+        "21",
+        "22"
+      ],
+      "note": "先述持剑形貌，主语接现身"
+    },
+    "21": {
+      "source_indices": [
+        "20",
+        "21",
+        "22"
+      ],
+      "note": "先述持剑形貌，主语接现身"
+    },
+    "22": {
+      "source_indices": [
+        "20",
+        "21",
+        "22"
+      ],
+      "note": "先述持剑形貌，主语接现身"
+    },
+    "23": {
+      "source_indices": [
+        "23",
+        "24"
+      ],
+      "note": "说话动词置于引语前"
+    },
+    "24": {
+      "source_indices": [
+        "23",
+        "24"
+      ],
+      "note": "说话动词置于引语前"
+    },
+    "25": {
+      "source_indices": [
+        "25",
+        "26"
+      ],
+      "note": "话未说完紧接消失"
+    },
+    "26": {
+      "source_indices": [
+        "25",
+        "26"
+      ],
+      "note": "话未说完紧接消失"
+    },
+    "27": {
+      "source_indices": [
+        "27"
+      ],
+      "note": ""
+    },
+    "28": {
+      "source_indices": [
+        "28"
+      ],
+      "note": ""
+    },
+    "29": {
+      "source_indices": [
+        "29"
+      ],
+      "note": ""
+    },
+    "30": {
+      "source_indices": [
+        "30"
+      ],
+      "note": ""
+    },
+    "31": {
+      "source_indices": [
+        "31"
+      ],
+      "note": ""
+    },
+    "32": {
+      "source_indices": [
+        "32"
+      ],
+      "note": ""
+    },
+    "33": {
+      "source_indices": [
+        "33"
+      ],
+      "note": ""
+    },
+    "34": {
+      "source_indices": [
+        "34",
+        "35"
+      ],
+      "note": "田边地点随寻找结果落句"
+    },
+    "35": {
+      "source_indices": [
+        "34",
+        "35"
+      ],
+      "note": "田边地点随寻找结果落句"
+    },
+    "36": {
+      "source_indices": [
+        "36"
+      ],
+      "note": ""
+    },
+    "37": {
+      "source_indices": [
+        "37",
+        "38"
+      ],
+      "note": "抱出后指向母亲，先交代动作再说话"
+    },
+    "38": {
+      "source_indices": [
+        "37",
+        "38"
+      ],
+      "note": "抱出后指向母亲，先交代动作再说话"
+    },
+    "39": {
+      "source_indices": [
+        "39"
+      ],
+      "note": ""
+    },
+    "40": {
+      "source_indices": [
+        "40"
+      ],
+      "note": ""
+    },
+    "41": {
+      "source_indices": [
+        "41"
+      ],
+      "note": ""
+    },
+    "42": {
+      "source_indices": [
+        "42"
+      ],
+      "note": ""
+    },
+    "43": {
+      "source_indices": [
+        "43"
+      ],
+      "note": ""
+    },
+    "44": {
+      "source_indices": [
+        "44"
+      ],
+      "note": ""
+    },
+    "45": {
+      "source_indices": [
+        "45",
+        "46"
+      ],
+      "note": "两经共享般若和经的中心词，各百遍统一收尾"
+    },
+    "46": {
+      "source_indices": [
+        "45",
+        "46"
+      ],
+      "note": "两经共享般若和经的中心词，各百遍统一收尾"
+    },
+    "47": {
+      "source_indices": [
+        "47"
+      ],
+      "note": ""
+    },
+    "48": {
+      "source_indices": [
+        "48"
+      ],
+      "note": ""
+    },
+    "49": {
+      "source_indices": [
+        "49",
+        "50"
+      ],
+      "note": "关系词提前连接桑普与因明学府"
+    },
+    "50": {
+      "source_indices": [
+        "49",
+        "50"
+      ],
+      "note": "关系词提前连接桑普与因明学府"
+    },
+    "51": {
+      "source_indices": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "note": "师承在前，三组论名连列后收听闻领会和传讲"
+    },
+    "52": {
+      "source_indices": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "note": "师承在前，三组论名连列后收听闻领会和传讲"
+    },
+    "53": {
+      "source_indices": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "note": "师承在前，三组论名连列后收听闻领会和传讲"
+    },
+    "54": {
+      "source_indices": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "note": "师承在前，三组论名连列后收听闻领会和传讲"
+    },
+    "55": {
+      "source_indices": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "note": "师承在前，三组论名连列后收听闻领会和传讲"
+    },
+    "56": {
+      "source_indices": [
+        "56"
+      ],
+      "note": ""
+    },
+    "57": {
+      "source_indices": [
+        "57",
+        "58",
+        "59"
+      ],
+      "note": "辩论时引经与丰富教证合为一述句"
+    },
+    "58": {
+      "source_indices": [
+        "57",
+        "58",
+        "59"
+      ],
+      "note": "辩论时引经与丰富教证合为一述句"
+    },
+    "59": {
+      "source_indices": [
+        "57",
+        "58",
+        "59"
+      ],
+      "note": "辩论时引经与丰富教证合为一述句"
+    },
+    "60": {
+      "source_indices": [
+        "60"
+      ],
+      "note": ""
+    },
+    "61": {
+      "source_indices": [
+        "61"
+      ],
+      "note": ""
+    },
+    "62": {
+      "source_indices": [
+        "62"
+      ],
+      "note": ""
+    },
+    "63": {
+      "source_indices": [
+        "63"
+      ],
+      "note": ""
+    },
+    "64": {
+      "source_indices": [
+        "64",
+        "65"
+      ],
+      "note": "增慧目的前置，本尊与修持落后"
+    },
+    "65": {
+      "source_indices": [
+        "64",
+        "65"
+      ],
+      "note": "增慧目的前置，本尊与修持落后"
+    },
+    "66": {
+      "source_indices": [
+        "66"
+      ],
+      "note": ""
+    },
+    "67": {
+      "source_indices": [
+        "67"
+      ],
+      "note": ""
+    },
+    "68": {
+      "source_indices": [
+        "68"
+      ],
+      "note": ""
+    },
+    "69": {
+      "source_indices": [
+        "69",
+        "70"
+      ],
+      "note": "先说七日观奇景，再列山洲"
+    },
+    "70": {
+      "source_indices": [
+        "69",
+        "70"
+      ],
+      "note": "先说七日观奇景，再列山洲"
+    },
+    "71": {
+      "source_indices": [
+        "71"
+      ],
+      "note": ""
+    },
+    "72": {
+      "source_indices": [
+        "72"
+      ],
+      "note": ""
+    },
+    "73": {
+      "source_indices": [
+        "73"
+      ],
+      "note": ""
+    },
+    "74": {
+      "source_indices": [
+        "74"
+      ],
+      "note": ""
+    },
+    "75": {
+      "source_indices": [
+        "75",
+        "76",
+        "77"
+      ],
+      "note": "承接外来身份后列出排挤者与行为"
+    },
+    "76": {
+      "source_indices": [
+        "75",
+        "76",
+        "77"
+      ],
+      "note": "承接外来身份后列出排挤者与行为"
+    },
+    "77": {
+      "source_indices": [
+        "75",
+        "76",
+        "77"
+      ],
+      "note": "承接外来身份后列出排挤者与行为"
+    },
+    "78": {
+      "source_indices": [
+        "78"
+      ],
+      "note": ""
+    },
+    "79": {
+      "source_indices": [
+        "79"
+      ],
+      "note": ""
+    },
+    "80": {
+      "source_indices": [
+        "80",
+        "81",
+        "82"
+      ],
+      "note": "先数次数再接人名和迁处动作"
+    },
+    "81": {
+      "source_indices": [
+        "80",
+        "81",
+        "82"
+      ],
+      "note": "先数次数再接人名和迁处动作"
+    },
+    "82": {
+      "source_indices": [
+        "80",
+        "81",
+        "82"
+      ],
+      "note": "先数次数再接人名和迁处动作"
+    },
+    "83": {
+      "source_indices": [
+        "83",
+        "84"
+      ],
+      "note": "视角引出流亡评价"
+    },
+    "84": {
+      "source_indices": [
+        "83",
+        "84"
+      ],
+      "note": "视角引出流亡评价"
+    },
+    "85": {
+      "source_indices": [
+        "85"
+      ],
+      "note": ""
+    },
+    "86": {
+      "source_indices": [
+        "86"
+      ],
+      "note": ""
+    },
+    "87": {
+      "source_indices": [
+        "87"
+      ],
+      "note": ""
+    },
+    "88": {
+      "source_indices": [
+        "88"
+      ],
+      "note": ""
+    },
+    "89": {
+      "source_indices": [
+        "89"
+      ],
+      "note": ""
+    },
+    "90": {
+      "source_indices": [
+        "90"
+      ],
+      "note": ""
+    },
+    "91": {
+      "source_indices": [
+        "91"
+      ],
+      "note": ""
+    },
+    "92": {
+      "source_indices": [
+        "92",
+        "93",
+        "94"
+      ],
+      "note": "法源与遇师用时间从句衔接"
+    },
+    "93": {
+      "source_indices": [
+        "92",
+        "93",
+        "94"
+      ],
+      "note": "法源与遇师用时间从句衔接"
+    },
+    "94": {
+      "source_indices": [
+        "92",
+        "93",
+        "94"
+      ],
+      "note": "法源与遇师用时间从句衔接"
+    },
+    "95": {
+      "source_indices": [
+        "95",
+        "96",
+        "97"
+      ],
+      "note": "先列师承和法名，再用句末动词统领三项"
+    },
+    "96": {
+      "source_indices": [
+        "95",
+        "96",
+        "97"
+      ],
+      "note": "先列师承和法名，再用句末动词统领三项"
+    },
+    "97": {
+      "source_indices": [
+        "95",
+        "96",
+        "97"
+      ],
+      "note": "先列师承和法名，再用句末动词统领三项"
+    },
+    "98": {
+      "source_indices": [
+        "98"
+      ],
+      "note": ""
+    },
+    "99": {
+      "source_indices": [
+        "99",
+        "100",
+        "101"
+      ],
+      "note": "转折紧接法本，无修则无用"
+    },
+    "100": {
+      "source_indices": [
+        "99",
+        "100",
+        "101"
+      ],
+      "note": "转折紧接法本，无修则无用"
+    },
+    "101": {
+      "source_indices": [
+        "99",
+        "100",
+        "101"
+      ],
+      "note": "转折紧接法本，无修则无用"
+    },
+    "102": {
+      "source_indices": [
+        "102"
+      ],
+      "note": ""
+    },
+    "103": {
+      "source_indices": [
+        "103"
+      ],
+      "note": ""
+    },
+    "104": {
+      "source_indices": [
+        "104"
+      ],
+      "note": ""
+    },
+    "105": {
+      "source_indices": [
+        "105",
+        "106",
+        "107"
+      ],
+      "note": "圣地属性前置，关系从句连祖师修行"
+    },
+    "106": {
+      "source_indices": [
+        "105",
+        "106",
+        "107"
+      ],
+      "note": "圣地属性前置，关系从句连祖师修行"
+    },
+    "107": {
+      "source_indices": [
+        "105",
+        "106",
+        "107"
+      ],
+      "note": "圣地属性前置，关系从句连祖师修行"
+    },
+    "108": {
+      "source_indices": [
+        "108"
+      ],
+      "note": ""
+    },
+    "109": {
+      "source_indices": [
+        "109"
+      ],
+      "note": ""
+    },
+    "110": {
+      "source_indices": [
+        "110"
+      ],
+      "note": ""
+    },
+    "111": {
+      "source_indices": [
+        "111"
+      ],
+      "note": ""
+    },
+    "112": {
+      "source_indices": [
+        "112"
+      ],
+      "note": ""
+    },
+    "113": {
+      "source_indices": [
+        "113"
+      ],
+      "note": ""
+    },
+    "114": {
+      "source_indices": [
+        "114",
+        "115",
+        "116"
+      ],
+      "note": "第114条连列两位尊名，第115条接空行母称谓，第116条收亲见与领受"
+    },
+    "115": {
+      "source_indices": [
+        "114",
+        "115",
+        "116"
+      ],
+      "note": "第114条连列两位尊名，第115条接空行母称谓，第116条收亲见与领受"
+    },
+    "116": {
+      "source_indices": [
+        "114",
+        "115",
+        "116"
+      ],
+      "note": "第114条连列两位尊名，第115条接空行母称谓，第116条收亲见与领受"
+    },
+    "117": {
+      "source_indices": [
+        "117",
+        "118"
+      ],
+      "note": "受教者放在定境后，莲师为传授者"
+    },
+    "118": {
+      "source_indices": [
+        "117",
+        "118"
+      ],
+      "note": "受教者放在定境后，莲师为传授者"
+    },
+    "119": {
+      "source_indices": [
+        "119"
+      ],
+      "note": ""
+    },
+    "120": {
+      "source_indices": [
+        "120"
+      ],
+      "note": ""
+    },
+    "121": {
+      "source_indices": [
+        "121"
+      ],
+      "note": ""
+    },
+    "122": {
+      "source_indices": [
+        "122"
+      ],
+      "note": ""
+    },
+    "123": {
+      "source_indices": [
+        "123"
+      ],
+      "note": ""
+    },
+    "124": {
+      "source_indices": [
+        "124"
+      ],
+      "note": ""
+    },
+    "125": {
+      "source_indices": [
+        "125"
+      ],
+      "note": ""
+    },
+    "126": {
+      "source_indices": [
+        "126"
+      ],
+      "note": ""
+    },
+    "127": {
+      "source_indices": [
+        "127",
+        "128",
+        "129"
+      ],
+      "note": "先列年龄地点，再说开启和取出心滴"
+    },
+    "128": {
+      "source_indices": [
+        "127",
+        "128",
+        "129"
+      ],
+      "note": "先列年龄地点，再说开启和取出心滴"
+    },
+    "129": {
+      "source_indices": [
+        "127",
+        "128",
+        "129"
+      ],
+      "note": "先列年龄地点，再说开启和取出心滴"
+    },
+    "130": {
+      "source_indices": [
+        "130"
+      ],
+      "note": ""
+    },
+    "131": {
+      "source_indices": [
+        "131"
+      ],
+      "note": ""
+    },
+    "132": {
+      "source_indices": [
+        "132"
+      ],
+      "note": ""
+    },
+    "133": {
+      "source_indices": [
+        "133"
+      ],
+      "note": ""
+    },
+    "134": {
+      "source_indices": [
+        "134",
+        "135"
+      ],
+      "note": "智慧提前作泉源定语"
+    },
+    "135": {
+      "source_indices": [
+        "134",
+        "135"
+      ],
+      "note": "智慧提前作泉源定语"
+    },
+    "136": {
+      "source_indices": [
+        "136"
+      ],
+      "note": ""
+    },
+    "137": {
+      "source_indices": [
+        "137"
+      ],
+      "note": ""
+    },
+    "138": {
+      "source_indices": [
+        "138"
+      ],
+      "note": ""
+    },
+    "139": {
+      "source_indices": [
+        "139"
+      ],
+      "note": ""
+    },
+    "140": {
+      "source_indices": [
+        "140"
+      ],
+      "note": ""
+    },
+    "141": {
+      "source_indices": [
+        "141"
+      ],
+      "note": ""
+    },
+    "142": {
+      "source_indices": [
+        "142"
+      ],
+      "note": ""
+    },
+    "143": {
+      "source_indices": [
+        "143"
+      ],
+      "note": ""
+    },
+    "144": {
+      "source_indices": [
+        "144"
+      ],
+      "note": ""
+    },
+    "145": {
+      "source_indices": [
+        "145"
+      ],
+      "note": ""
+    },
+    "146": {
+      "source_indices": [
+        "146"
+      ],
+      "note": ""
+    },
+    "147": {
+      "source_indices": [
+        "147"
+      ],
+      "note": ""
+    },
+    "148": {
+      "source_indices": [
+        "148"
+      ],
+      "note": ""
+    },
+    "149": {
+      "source_indices": [
+        "149",
+        "150"
+      ],
+      "note": "一与十万计量单位लाख跨条连读"
+    },
+    "150": {
+      "source_indices": [
+        "149",
+        "150"
+      ],
+      "note": "一与十万计量单位लाख跨条连读"
+    },
+    "151": {
+      "source_indices": [
+        "151"
+      ],
+      "note": ""
+    },
+    "152": {
+      "source_indices": [
+        "152"
+      ],
+      "note": ""
+    },
+    "153": {
+      "source_indices": [
+        "153"
+      ],
+      "note": ""
+    },
+    "154": {
+      "source_indices": [
+        "154"
+      ],
+      "note": ""
+    },
+    "155": {
+      "source_indices": [
+        "155"
+      ],
+      "note": ""
+    },
+    "156": {
+      "source_indices": [
+        "156"
+      ],
+      "note": ""
+    },
+    "157": {
+      "source_indices": [
+        "157"
+      ],
+      "note": ""
+    },
+    "158": {
+      "source_indices": [
+        "158",
+        "159"
+      ],
+      "note": "地点后接修行起点的关系从句与圆寂"
+    },
+    "159": {
+      "source_indices": [
+        "158",
+        "159"
+      ],
+      "note": "地点后接修行起点的关系从句与圆寂"
+    },
+    "160": {
+      "source_indices": [
+        "160"
+      ],
+      "note": ""
+    },
+    "161": {
+      "source_indices": [
+        "161"
+      ],
+      "note": ""
+    },
+    "162": {
+      "source_indices": [
+        "162"
+      ],
+      "note": ""
+    },
+    "163": {
+      "source_indices": [
+        "163"
+      ],
+      "note": ""
+    },
+    "164": {
+      "source_indices": [
+        "164"
+      ],
+      "note": ""
+    },
+    "165": {
+      "source_indices": [
+        "165",
+        "166"
+      ],
+      "note": "受惊者与目睹者同一，后条承主语"
+    },
+    "166": {
+      "source_indices": [
+        "165",
+        "166"
+      ],
+      "note": "受惊者与目睹者同一，后条承主语"
+    },
+    "167": {
+      "source_indices": [
+        "167"
+      ],
+      "note": ""
+    },
+    "168": {
+      "source_indices": [
+        "168"
+      ],
+      "note": ""
+    },
+    "169": {
+      "source_indices": [
+        "169",
+        "170"
+      ],
+      "note": "舍利复数与珍珠比喻连读"
+    },
+    "170": {
+      "source_indices": [
+        "169",
+        "170"
+      ],
+      "note": "舍利复数与珍珠比喻连读"
+    },
+    "171": {
+      "source_indices": [
+        "171"
+      ],
+      "note": ""
+    },
+    "172": {
+      "source_indices": [
+        "172"
+      ],
+      "note": ""
+    },
+    "173": {
+      "source_indices": [
+        "173"
+      ],
+      "note": ""
+    },
+    "174": {
+      "source_indices": [
+        "174"
+      ],
+      "note": ""
+    },
+    "175": {
+      "source_indices": [
+        "175"
+      ],
+      "note": ""
+    },
+    "176": {
+      "source_indices": [
+        "176"
+      ],
+      "note": ""
+    },
+    "177": {
+      "source_indices": [
+        "177"
+      ],
+      "note": ""
+    },
+    "178": {
+      "source_indices": [
+        "178"
+      ],
+      "note": ""
+    },
+    "179": {
+      "source_indices": [
+        "179"
+      ],
+      "note": ""
+    },
+    "180": {
+      "source_indices": [
+        "180"
+      ],
+      "note": ""
+    },
+    "181": {
+      "source_indices": [
+        "181",
+        "182",
+        "183"
+      ],
+      "note": "书名连列，七宝藏跨条，最后说明汉地读者已能读到"
+    },
+    "182": {
+      "source_indices": [
+        "181",
+        "182",
+        "183"
+      ],
+      "note": "书名连列，七宝藏跨条，最后说明汉地读者已能读到"
+    },
+    "183": {
+      "source_indices": [
+        "181",
+        "182",
+        "183"
+      ],
+      "note": "书名连列，七宝藏跨条，最后说明汉地读者已能读到"
+    },
+    "184": {
+      "source_indices": [
+        "184",
+        "185"
+      ],
+      "note": "光芒作主语，照进更多人心置句末"
+    },
+    "185": {
+      "source_indices": [
+        "184",
+        "185"
+      ],
+      "note": "光芒作主语，照进更多人心置句末"
+    },
+    "186": {
+      "source_indices": [
+        "186"
+      ],
+      "note": ""
+    },
+    "187": {
+      "source_indices": [
+        "187"
+      ],
+      "note": ""
+    },
+    "188": {
+      "source_indices": [
+        "188",
+        "189"
+      ],
+      "note": "否定落在神仙形象描述之后"
+    },
+    "189": {
+      "source_indices": [
+        "188",
+        "189"
+      ],
+      "note": "否定落在神仙形象描述之后"
+    },
+    "190": {
+      "source_indices": [
+        "190"
+      ],
+      "note": ""
+    },
+    "191": {
+      "source_indices": [
+        "191"
+      ],
+      "note": ""
+    },
+    "192": {
+      "source_indices": [
+        "192"
+      ],
+      "note": ""
+    },
+    "193": {
+      "source_indices": [
+        "193",
+        "194"
+      ],
+      "note": "瑜伽士的修饰语在先，接作者这一并列身份"
+    },
+    "194": {
+      "source_indices": [
+        "193",
+        "194"
+      ],
+      "note": "瑜伽士的修饰语在先，接作者这一并列身份"
+    },
+    "195": {
+      "source_indices": [
+        "195"
+      ],
+      "note": ""
+    },
+    "196": {
+      "source_indices": [
+        "196",
+        "197"
+      ],
+      "note": "一生苦难作主语，比较否定落后"
+    },
+    "197": {
+      "source_indices": [
+        "196",
+        "197"
+      ],
+      "note": "一生苦难作主语，比较否定落后"
+    },
+    "198": {
+      "source_indices": [
+        "198"
+      ],
+      "note": ""
+    },
+    "199": {
+      "source_indices": [
+        "199"
+      ],
+      "note": ""
+    },
+    "200": {
+      "source_indices": [
+        "200"
+      ],
+      "note": ""
+    },
+    "201": {
+      "source_indices": [
+        "201"
+      ],
+      "note": ""
+    },
+    "202": {
+      "source_indices": [
+        "202",
+        "203"
+      ],
+      "note": "以关系从句引出自证智，再说众生本具"
+    },
+    "203": {
+      "source_indices": [
+        "202",
+        "203"
+      ],
+      "note": "以关系从句引出自证智，再说众生本具"
+    },
+    "204": {
+      "source_indices": [
+        "204",
+        "205"
+      ],
+      "note": "一切法前置，复指心性为出生之源"
+    },
+    "205": {
+      "source_indices": [
+        "204",
+        "205"
+      ],
+      "note": "一切法前置，复指心性为出生之源"
+    },
+    "206": {
+      "source_indices": [
+        "206",
+        "207",
+        "208"
+      ],
+      "note": "了解尊者接否定目的与正面目的"
+    },
+    "207": {
+      "source_indices": [
+        "206",
+        "207",
+        "208"
+      ],
+      "note": "了解尊者接否定目的与正面目的"
+    },
+    "208": {
+      "source_indices": [
+        "206",
+        "207",
+        "208"
+      ],
+      "note": "了解尊者接否定目的与正面目的"
+    },
+    "209": {
+      "source_indices": [
+        "209",
+        "210",
+        "211",
+        "212"
+      ],
+      "note": "最暗时刻与不放弃为条件，光明升起落在句末"
+    },
+    "210": {
+      "source_indices": [
+        "209",
+        "210",
+        "211",
+        "212"
+      ],
+      "note": "最暗时刻与不放弃为条件，光明升起落在句末"
+    },
+    "211": {
+      "source_indices": [
+        "209",
+        "210",
+        "211",
+        "212"
+      ],
+      "note": "最暗时刻与不放弃为条件，光明升起落在句末"
+    },
+    "212": {
+      "source_indices": [
+        "209",
+        "210",
+        "211",
+        "212"
+      ],
+      "note": "最暗时刻与不放弃为条件，光明升起落在句末"
+    }
+  },
+  "note": "旧译文已保留；未记录的术语实际用法不得推定为已确认",
+  "candidate_sha256": "6c5c5a52b39aaf97afb7f1a2758b4e50b9ca48662cce29afe46bc9d025bb4237",
+  "translations": {
+    "1": "चौदहवीं सदी ईस्वी में",
+    "2": "हिम पठार पर पंथों में घोर संघर्ष था",
+    "3": "युग ने महानायक माँगा",
+    "4": "इतिहास की दृष्टि एक साधारण घर पर पड़ी",
+    "5": "द्रा घाटी के तोत्रोंग गाँव में",
+    "6": "एक आम सा दिखने वाला शिशु जन्मा",
+    "7": "गर्भवती माँ ने",
+    "8": "सपना",
+    "9": "देखा कि एक सिंह के माथे पर दो सूरज उगे",
+    "10": "सारा जग जगमगा उठा",
+    "11": "यह सिर्फ़ शुभ संकेत नहीं",
+    "12": "एक भारी दायित्व भी था",
+    "13": "गुरु पद्मसंभव की",
+    "14": "भविष्यवाणी थी कि यहीं मंजुश्री",
+    "15": "ज़ोकचेन फैलाने",
+    "16": "प्रकट होंगे यही बालक लोंगचेन रबजाम कहलाए",
+    "17": "फिर उन्हें पूज्य लोंगचेनपा कहा गया",
+    "18": "उनके जन्म लेते ही",
+    "19": "एक अनोखी घटना घटी",
+    "20": "हाथ में खड्ग लिए",
+    "21": "दाँत निकाले एक काली स्त्री",
+    "22": "सहसा सबको दिखी",
+    "23": "नवजात को उठा बोली",
+    "24": "मैं इस बच्चे की रक्षा करूँगी",
+    "25": "बात पूरी न हुई",
+    "26": "कि ओझल हो गई",
+    "27": "वे न्यिंगमा परंपरा की धर्मपाल देवी श्रीदेवी थीं",
+    "28": "एक बार",
+    "29": "माँ खेत में काम को गईं",
+    "30": "उन्हें मेड़ पर रखा",
+    "31": "अचानक ओले पड़े",
+    "32": "हड़बड़ी में माँ शिशु को भूल गईं",
+    "33": "घर पहुँचकर ही याद आया",
+    "34": "रोती दौड़ती लौटीं तो",
+    "35": "खेत में शिशु न था",
+    "36": "वही धर्मपाल देवी",
+    "37": "भंडार से शिशु को ले आईं",
+    "38": "माँ पर खड्ग तान बोलीं",
+    "39": "इस तुल्कु की घोर उपेक्षा की",
+    "40": "पाँच साल की उम्र में वे पढ़ना लिखना सीखने लगे",
+    "41": "बड़े मेधावी थे",
+    "42": "जल्द ही निपुण हो गए",
+    "43": "सात की उम्र में पिता से वज्रयान सुना",
+    "44": "सब जान गए",
+    "45": "नौ साल की उम्र में उन्होंने प्रज्ञापारमिता के बीस हज़ार",
+    "46": "और आठ हज़ार श्लोकों वाले सूत्र सौ सौ बार पढ़े",
+    "47": "हर शब्द का अर्थ पूरी तरह जाना",
+    "48": "बारह की उम्र में साम्ये विहार में प्रव्रज्या ली",
+    "49": "फिर वे सांगफु विहार गए जो तब",
+    "50": "प्रमाणशास्त्र का सबसे प्रसिद्ध केंद्र था",
+    "51": "दो महाप्रज्ञ गुरुओं से उन्होंने",
+    "52": "मैत्रेय के पाँच शास्त्र",
+    "53": "प्रमाणवार्तिक व",
+    "54": "प्रमाणसमुच्चय",
+    "55": "सुने समझे फिर पढ़ाए",
+    "56": "अद्भुत स्मरणशक्ति थी",
+    "57": "हर शास्त्रार्थ में",
+    "58": "वे ग्रंथों से सदा",
+    "59": "ढेरों प्रमाण देते",
+    "60": "तब लोग उन्हें तुल्कु नहीं कहते थे",
+    "61": "कहते थे शास्त्रों के ढेरों प्रमाण वाले साम्येपा",
+    "62": "यानी साम्ये के वो जो ढेरों प्रमाण दें",
+    "63": "इतना ही नहीं",
+    "64": "प्रज्ञा बढ़ाने के लिए",
+    "65": "उन्होंने अक्षोभ्य बुद्ध सरस्वती आदि की साधना की",
+    "66": "सरस्वती के दिव्य मुख के दर्शन किए",
+    "67": "देवी ने उन्हें हथेली पर बिठाया",
+    "68": "और चारों महाद्वीप घुमाए",
+    "69": "सात दिन में अद्भुत दृश्य देखे",
+    "70": "सुमेरु पर्वत और चारों द्वीपों के",
+    "71": "तभी उनके कंठ के भोग चक्र की नाड़ियों की गाँठ खुल गई",
+    "72": "प्रज्ञा चौतरफ़ा बढ़ी",
+    "73": "लेकिन प्रतिभाशाली लोगों की राह सदा काँटों भरी होती है",
+    "74": "शास्त्रार्थ में वे बेहद प्रखर थे",
+    "75": "और बाहरी भी थे सो",
+    "76": "वहाँ के खाम्पा छात्र भिक्षु",
+    "77": "ईर्ष्या से उन्हें दूर रखने लगे",
+    "78": "इतिहास बताता है",
+    "79": "उन उग्र खाम्पाओं ने",
+    "80": "कुल सात बार",
+    "81": "पूज्य लोंगचेनपा को एक ठिकाने से",
+    "82": "दूसरे पर खदेड़ा",
+    "83": "जग की नज़र में यह",
+    "84": "अपमान भरा निर्वासन था",
+    "85": "पर उनकी नज़र में",
+    "86": "यह था हर आसक्ति का पूर्ण त्याग",
+    "87": "वे विद्या का गढ़ छोड़",
+    "88": "निर्जन हिमगुफा में एकांतवास को चले",
+    "89": "सांगफु छोड़कर",
+    "90": "दर्जनों गुरुओं की शरण में गए",
+    "91": "बहुत कुछ सीखा",
+    "92": "पर गूढ़तम धर्म का",
+    "93": "स्रोत मिला जब वे महाविद्याधर",
+    "94": "कुमाराराज से मिले",
+    "95": "इसी गुरु से उन्हें",
+    "96": "ज़ोकचेन के",
+    "97": "अभिषेक परंपरा व मर्मोपदेश मिले",
+    "98": "गुरु ने कहा",
+    "99": "ग्रंथ तो है पर",
+    "100": "बिन साधना",
+    "101": "बेकार है",
+    "102": "तब से उन्होंने संसार के सारे बंधन त्याग दिए",
+    "103": "धुतांग अपनाकर",
+    "104": "सात साल की कठोर तपस्या शुरू की",
+    "105": "पावन साम्ये चिमफु में एकांत लिया",
+    "106": "जहाँ गुरु पद्मसंभव",
+    "107": "और पूर्वाचार्यों ने साधना की थी",
+    "108": "घोर अभाव के उन दिनों में",
+    "109": "रोज़ थोड़े से त्सम्पा पर ही जीते थे",
+    "110": "रात न लेटते",
+    "111": "सदा रिग्पा में स्थित रहते थे",
+    "112": "सात साल सात महीने नहीं",
+    "113": "दो हज़ार से ज़्यादा दिन रातों में",
+    "114": "गुरु पद्मसंभव और येशे त्सोग्याल",
+    "115": "डाकिनी के",
+    "116": "दर्शन आशीर्वाद व सीख मिले",
+    "117": "समाधि में उन्हें",
+    "118": "गुरु पद्मसंभव ने स्वयं खांड्रो न्यिंगथिग सिखाया",
+    "119": "आख़िर एक पल चुपचाप ऐसा आया कि",
+    "120": "सारे आवरण हिम जैसे गल गए",
+    "121": "उन्हें बोध हुआ",
+    "122": "इंद्रधनुष शरीर नाम की सर्वोच्च सिद्धि मिली",
+    "123": "वह स्वसंवेदन ज्ञान जो सदा से उनमें था",
+    "124": "उसी पल पूरा प्रकट हुआ",
+    "125": "बोध पा लोंगचेनपा ने",
+    "126": "प्रकाश अपने तक नहीं रखा",
+    "127": "सैंतीस की उम्र में गेगोंग मठ में",
+    "128": "मन का तेरमा खोला",
+    "129": "और खांड्रो न्यिंगथिग निकाला",
+    "130": "अड़तीस की उम्र में वे ग्रंथ लिखने लगे",
+    "131": "हम याद रखें",
+    "132": "उस दौर में प्रिंटर नहीं थे",
+    "133": "ग्रंथ लिखना बड़ा श्रमसाध्य था",
+    "134": "पर मानो उनकी प्रज्ञा का",
+    "135": "सोता फूट पड़ा",
+    "136": "इकतालीस में चतुःसत्र न्यिंगथिग लिखा",
+    "137": "तैंतालीस में ज़ोकचेन की आद्य विशुद्धता की शिक्षा दी",
+    "138": "जीवन भर में उन्होंने",
+    "139": "ढाई सौ से अधिक ग्रंथ लिखे",
+    "140": "सबसे प्रसिद्ध हैं",
+    "141": "लोंगचेन के सप्त रत्न कोष और चार न्यिंगथिग",
+    "142": "पहले में ज़ोकचेन के पूरे दर्शन को रूप दिया",
+    "143": "दूसरे में न्यिंगथिग का सार समेटा",
+    "144": "उनके कदम हिम पठार तक न रुके",
+    "145": "डाकिनी की भविष्यवाणी",
+    "146": "पर भूटान गए",
+    "147": "उस सीमांत में बौद्ध धर्म की गूँज तक न थी",
+    "148": "बुमथांग में",
+    "149": "उन्होंने एक",
+    "150": "लाख भिक्षुओं का विशाल संघ बनाया",
+    "151": "नाम रखा मोक्षद्वीप",
+    "152": "वहाँ शिकार वर्जित था",
+    "153": "प्राणातिपात भी",
+    "154": "पहली बार ज़ोकचेन का प्रकाश इस धरती पर पड़ा",
+    "155": "उनकी ख्याति हिम प्रदेश में और उसके पार फैल गई",
+    "156": "उनकी धर्म परंपरा आज तक",
+    "157": "अटूट है",
+    "158": "तेरह सौ तिरसठ में साम्ये चिमफु में",
+    "159": "जहाँ साधना शुरू की थी वहीं उनका देहावसान हुआ",
+    "160": "वे छप्पन वर्ष के थे",
+    "161": "इतिहास बताता है",
+    "162": "देहावसान से पहले वे धर्मकाय में स्थित थे",
+    "163": "पल भर में धरती तीन बार काँपी",
+    "164": "नभ सात बार ज़ोर से गूँजा",
+    "165": "शिष्य विस्मय से उबरे तो",
+    "166": "ऐसा दृश्य देखा जो उम्र भर न भूले",
+    "167": "उनका शरीर अकड़ा नहीं था",
+    "168": "उसमें सिद्धि के विलक्षण चिह्न थे",
+    "169": "चिता की राख में असंख्य पंचरंगी शरीरधातुएँ मिलीं",
+    "170": "मोतियों सी उजली",
+    "171": "बाद में चिमफु में इन्हें सादर प्रतिष्ठित किया",
+    "172": "आज भी दर्शन सुलभ हैं",
+    "173": "सात सौ साल में अनगिनत लोग यहाँ आए",
+    "174": "इन पावन धातुओं को देखते ही",
+    "175": "उनके मन के क्लेश मिट गए",
+    "176": "और सहज ही श्रद्धा जाग उठी",
+    "177": "उनकी परंपरा",
+    "178": "समय बीतने पर भी कभी नहीं टूटी",
+    "179": "खेनपो सोदरग्ये ने",
+    "180": "उनके शास्त्र बारी बारी चीनी में अनूदित किए",
+    "181": "तीन महाविश्राम तीन स्वमुक्ति सप्त रत्न",
+    "182": "कोष और चार न्यिंगथिग",
+    "183": "चीन के हान क्षेत्र में अब पढ़े जाते हैं",
+    "184": "सात सौ साल पार कर इस मणि का प्रकाश आज",
+    "185": "और भी मनों में फैल रहा है",
+    "186": "आज पूज्य लोंगचेनपा के जीवन पर नज़र डालें तो",
+    "187": "क्या दिखता है?",
+    "188": "हमें सबसे ऊपर बैठा कोई",
+    "189": "जग से परे देव नहीं दिखता",
+    "190": "हमें दिखता है",
+    "191": "एक तिरस्कृत परदेसी",
+    "192": "गुफा में बसा एक तपस्वी",
+    "193": "इष्टदेवता के दर्शन पा चुका",
+    "194": "योगी एक अथक लेखक",
+    "195": "सदा मुस्कुराता एक बुद्धिमान व्यक्ति",
+    "196": "जीवन में उनके दुःख",
+    "197": "किसी से कम न थे",
+    "198": "पर उनकी प्रज्ञा ने",
+    "199": "सात सदियों का तम हर लिया",
+    "200": "गुरु पद्मसंभव ने कहा",
+    "201": "वे मंजुश्री के सच्चे निर्माणकाय होंगे",
+    "202": "उन्हें जिस स्वसंवेदन ज्ञान का बोध हुआ",
+    "203": "वह हर प्राणी की सहज निधि है",
+    "204": "उन्हीं के शब्दों में मन का स्वभाव ही बुद्ध है सारे धर्म",
+    "205": "उसी से उत्पन्न होते हैं",
+    "206": "पूज्य लोंगचेनपा को जानें",
+    "207": "चमत्कार पूजने को नहीं",
+    "208": "इस भरोसे के लिए",
+    "209": "कि गहरे से गहरे अँधेरे में भी",
+    "210": "हार न मानें तो",
+    "211": "हर किसी के मन में",
+    "212": "यह निर्मल प्रकाश उदित हो सकता है"
+  },
+  "last_batch": {
+    "request_sha256": "6909e8e5a50691ac0263c793e1fe0346ab48e5840bb4cf50777b3480b48cfa51",
+    "response_sha256": "878a700d0c957db98a84dcc564f54f7fabfc27322ad919c17f51e58b914ce17c"
+  }
+}

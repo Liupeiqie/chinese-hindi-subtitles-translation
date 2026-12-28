@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "source_cues": 212,
+  "candidate_cues": 212,
+  "errors": [],
+  "checked_at": "2026-12-28T23:56:25+08:00",
+  "source_sha256": "b8f1653474f5c3d1336e4459c8c343bb25606215429c93aa7c4963ae8469cdfc",
+  "glossary_sha256": "7bfcfc8e7cc1a5d41739979b6dd0a90660e1112663bdc04c2b95f16f742ec07e",
+  "candidate_sha256": "6c5c5a52b39aaf97afb7f1a2758b4e50b9ca48662cce29afe46bc9d025bb4237",
+  "open_translation_issues": 14,
+  "chinese_layout": "single-line",
+  "context_sha256": "5a7f7908c82224f3bd12c2d435220b1ad1ae25a32404975d2bf53bd90c1fbffb"
+}

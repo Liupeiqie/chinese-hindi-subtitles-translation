@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-28T23:59:49+08:00",
+  "source_sha256": "b8f1653474f5c3d1336e4459c8c343bb25606215429c93aa7c4963ae8469cdfc",
+  "glossary_sha256": "7bfcfc8e7cc1a5d41739979b6dd0a90660e1112663bdc04c2b95f16f742ec07e",
+  "candidate_sha256": "6c5c5a52b39aaf97afb7f1a2758b4e50b9ca48662cce29afe46bc9d025bb4237",
+  "context_sha256": "1a283c11a8ffc5d0761cb9d2122290fdd017cfbd3243bc4b5021603259b85b27",
+  "reviewer": "Gemini (gemini-3.1-pro-preview) 独立校对，Codex 复核结构与音节",
+  "reviewed_at": "2026-12-28T23:58:03.892682+08:00",
+  "checks": {
+    "meaning": false,
+    "terminology": false,
+    "reference_consistency": false,
+    "hindi_language": false,
+    "numbers_and_names": false,
+    "readability": true,
+    "source_integrity": true
+  },
+  "issues": [
+    {
+      "cue": "5",
+      "type": "地名",
+      "source": "在扎山谷的东仲村",
+      "draft_translation": "द्रा घाटी के तोत्रोंग गाँव में",
+      "description": "扎山谷、东仲村的天城文转写待确认。",
+      "evidence": "REF-WGG-001第27行和英文传记出生段，暂用Dra及Todtrong。",
+      "status": "open"
+    },
+    {
+      "cue": "27",
+      "type": "护法名",
+      "source": "这位就是宁玛派的护法神吉祥天女",
+      "draft_translation": "वे न्यिंगमा परंपरा की धर्मपाल देवी श्रीदेवी थीं",
+      "description": "按字幕译吉祥天女，是否沿用此称名？",
+      "evidence": "REF-WGG-001第29–31行称南哲热玛德，未擅自等同。",
+      "status": "open"
+    },
+    {
+      "cue": "45",
+      "type": "经名",
+      "source": "9岁他念诵《般若二万颂》",
+      "draft_translation": "नौ साल की उम्र में उन्होंने प्रज्ञापारमिता के बीस हज़ार",
+      "description": "45–46依字幕用二万与八千颂，共用般若经名，请确认口播简称。",
+      "evidence": "REF-WGG-001第51行确为二万颂，各一百遍。",
+      "status": "open"
+    },
+    {
+      "cue": "61",
+      "type": "称号",
+      "source": "而是叫他“多教证桑耶巴”",
+      "draft_translation": "कहते थे शास्त्रों के ढेरों प्रमाण वाले साम्येपा",
+      "description": "多教证桑耶巴用描述性译法，未定专名。",
+      "evidence": "REF-WGG-001第81行接第62条的解释。",
+      "status": "open"
+    },
+    {
+      "cue": "71",
+      "type": "密法术语",
+      "source": "从此他打开了喉间受用轮的脉结",
+      "draft_translation": "तभी उनके कंठ के भोग चक्र की नाड़ियों की गाँठ खुल गई",
+      "description": "受用轮暂直译为भोग",
+      "evidence": "चक्र，是否采用更完整术语？ REF-WGG-001第81行仅能确定喉间及脉结。",
+      "status": "open"
+    },
+    {
+      "cue": "111",
+      "type": "术语",
+      "source": "恒时安住于觉性之中",
+      "draft_translation": "सदा रिग्पा में स्थित रहते थे",
+      "description": "觉性按大圆满语境暂用本觉对应词。",
+      "evidence": "主表本觉，未见独立觉性条目。",
+      "status": "open"
+    },
+    {
+      "cue": "118",
+      "type": "传承",
+      "source": "莲师亲自为他传授了《空行心滴》",
+      "draft_translation": "गुरु पद्मसंभव ने स्वयं खांड्रो न्यिंगथिग सिखाया",
+      "description": "118和129分别保留莲师亲授及意伏藏取出，传记叙述有别。",
+      "evidence": "REF-WGG-001第121及133行记空行母传授及莲师佛父佛母灌顶。",
+      "status": "open"
+    },
+    {
+      "cue": "123",
+      "type": "法义",
+      "source": "那本自具足的自证智",
+      "draft_translation": "वह स्वसंवेदन ज्ञान जो सदा से उनमें था",
+      "description": "123及202的自证智依自证加智组合，需复核法义。",
+      "evidence": "主表自证为स्वसंवेदन，未列完整复合词。",
+      "status": "open"
+    },
+    {
+      "cue": "127",
+      "type": "地名",
+      "source": "37岁在格贡寺",
+      "draft_translation": "सैंतीस की उम्र में गेगोंग मठ में",
+      "description": "格贡寺转写及37岁取藏地点待核。",
+      "evidence": "REF-WGG-001第121行作给贡，未核定同一地点。",
+      "status": "open"
+    },
+    {
+      "cue": "136",
+      "type": "书名",
+      "source": "41岁著《四座心滴》",
+      "draft_translation": "इकतालीस में चतुःसत्र न्यिंगथिग लिखा",
+      "description": "四座心滴暂依四座修法作描述性简称，不等同四心滴。",
+      "evidence": "未在REF-WGG-001核得对应藏文题名。",
+      "status": "open"
+    },
+    {
+      "cue": "141",
+      "type": "书名",
+      "source": "是《龙钦七宝藏》与《四心滴》",
+      "draft_translation": "लोंगचेन के सप्त रत्न कोष और चार न्यिंगथिग",
+      "description": "四心滴及181–182的三大休息、三自解脱暂意译，待核规范书名。",
+      "evidence": "主表仅能直接核对七宝藏，未取得这些书名的指定译本。",
+      "status": "open"
+    },
+    {
+      "cue": "150",
+      "type": "数量范围",
+      "source": "聚集10万僧众的庞大僧团",
+      "draft_translation": "लाख भिक्षुओं का विशाल संघ बनाया",
+      "description": "按字幕保留十万僧众，是否沿用此身份范围？",
+      "evidence": "REF-WGG-001第243行用十万人众。",
+      "status": "open"
+    },
+    {
+      "cue": "158",
+      "type": "纪年",
+      "source": "1363年 尊者在桑耶青朴",
+      "draft_translation": "तेरह सौ तिरसठ में साम्ये चिमफु में",
+      "description": "保留原文1363年和56岁，不据历法换算改年。",
+      "evidence": "REF-WGG-001第339行及Project Portal水兔年跨公历年。",
+      "status": "open"
+    },
+    {
+      "cue": "163",
+      "type": "叙事次序",
+      "source": "刹那间大地震动三次",
+      "draft_translation": "पल भर में धरती तीन बार काँपी",
+      "description": "163–169按原片保留三震七响及舍利叙事，传记时间点有别。",
+      "evidence": "REF-WGG-001第373及391行在迎灵与荼毗段，未据此核定三次地震。",
+      "status": "open"
+    },
+    {
+      "cue": "16",
+      "type": "B1 口播衔接",
+      "source": "这个孩子就是后来的龙钦饶绛",
+      "draft_translation": "प्रकट होंगे यही बालक लोंगचेन रबजाम कहलाए",
+      "description": "两句共用一个时间窗，连接方式待确认。",
+      "status": "open",
+      "evidence": "Gemini 校对，待用户确认。"
+    }
+  ],
+  "notes": "覆盖第1–212条。Gemini 未列 A 类问题，第16条有一项可选衔接建议。未改稿。原有14项涉及专名、法义与资料差异的疑点待确认。检查项仅勾选已通过且无待决疑点的部分。 仅按仓库换行格式复组，译文与审阅对象字节一致。"
+}

@@ -1,0 +1,2413 @@
+{
+  "translations": [
+    {
+      "index": "1",
+      "text": "चौदहवीं सदी ईस्वी में",
+      "source_indices": [
+        "1"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "2",
+      "text": "हिम पठार पर पंथों में घोर संघर्ष था",
+      "source_indices": [
+        "2"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "3",
+      "text": "युग ने महानायक माँगा",
+      "source_indices": [
+        "3"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "4",
+      "text": "इतिहास की दृष्टि एक साधारण घर पर पड़ी",
+      "source_indices": [
+        "4"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "5",
+      "text": "द्रा घाटी के तोत्रोंग गाँव में",
+      "source_indices": [
+        "5"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "6",
+      "text": "एक आम सा दिखने वाला शिशु जन्मा",
+      "source_indices": [
+        "6"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "7",
+      "text": "गर्भवती माँ ने",
+      "source_indices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "alignment_note": "做梦的宾语和谓语分置，梦境在第9条展开"
+    },
+    {
+      "index": "8",
+      "text": "सपना",
+      "source_indices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "alignment_note": "做梦的宾语和谓语分置，梦境在第9条展开"
+    },
+    {
+      "index": "9",
+      "text": "देखा कि एक सिंह के माथे पर दो सूरज उगे",
+      "source_indices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "alignment_note": "做梦的宾语和谓语分置，梦境在第9条展开"
+    },
+    {
+      "index": "10",
+      "text": "सारा जग जगमगा उठा",
+      "source_indices": [
+        "10"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "11",
+      "text": "यह सिर्फ़ शुभ संकेत नहीं",
+      "source_indices": [
+        "11"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "12",
+      "text": "एक भारी दायित्व भी था",
+      "source_indices": [
+        "12"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "13",
+      "text": "गुरु पद्मसंभव की",
+      "source_indices": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "alignment_note": "授记内容先说弘法目的，再落化现动词，接孩子的后名"
+    },
+    {
+      "index": "14",
+      "text": "भविष्यवाणी थी कि यहीं मंजुश्री",
+      "source_indices": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "alignment_note": "授记内容先说弘法目的，再落化现动词，接孩子的后名"
+    },
+    {
+      "index": "15",
+      "text": "ज़ोकचेन फैलाने",
+      "source_indices": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "alignment_note": "授记内容先说弘法目的，再落化现动词，接孩子的后名"
+    },
+    {
+      "index": "16",
+      "text": "प्रकट होंगे यही बालक लोंगचेन रबजाम कहलाए",
+      "source_indices": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "alignment_note": "授记内容先说弘法目的，再落化现动词，接孩子的后名"
+    },
+    {
+      "index": "17",
+      "text": "फिर उन्हें पूज्य लोंगचेनपा कहा गया",
+      "source_indices": [
+        "17"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "18",
+      "text": "उनके जन्म लेते ही",
+      "source_indices": [
+        "18"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "19",
+      "text": "एक अनोखी घटना घटी",
+      "source_indices": [
+        "19"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "20",
+      "text": "हाथ में खड्ग लिए",
+      "source_indices": [
+        "20",
+        "21",
+        "22"
+      ],
+      "alignment_note": "先述持剑形貌，主语接现身"
+    },
+    {
+      "index": "21",
+      "text": "दाँत निकाले एक काली स्त्री",
+      "source_indices": [
+        "20",
+        "21",
+        "22"
+      ],
+      "alignment_note": "先述持剑形貌，主语接现身"
+    },
+    {
+      "index": "22",
+      "text": "सहसा सबको दिखी",
+      "source_indices": [
+        "20",
+        "21",
+        "22"
+      ],
+      "alignment_note": "先述持剑形貌，主语接现身"
+    },
+    {
+      "index": "23",
+      "text": "नवजात को उठा बोली",
+      "source_indices": [
+        "23",
+        "24"
+      ],
+      "alignment_note": "说话动词置于引语前"
+    },
+    {
+      "index": "24",
+      "text": "मैं इस बच्चे की रक्षा करूँगी",
+      "source_indices": [
+        "23",
+        "24"
+      ],
+      "alignment_note": "说话动词置于引语前"
+    },
+    {
+      "index": "25",
+      "text": "बात पूरी न हुई",
+      "source_indices": [
+        "25",
+        "26"
+      ],
+      "alignment_note": "话未说完紧接消失"
+    },
+    {
+      "index": "26",
+      "text": "कि ओझल हो गई",
+      "source_indices": [
+        "25",
+        "26"
+      ],
+      "alignment_note": "话未说完紧接消失"
+    },
+    {
+      "index": "27",
+      "text": "वे न्यिंगमा परंपरा की धर्मपाल देवी श्रीदेवी थीं",
+      "source_indices": [
+        "27"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "28",
+      "text": "एक बार",
+      "source_indices": [
+        "28"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "29",
+      "text": "माँ खेत में काम को गईं",
+      "source_indices": [
+        "29"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "30",
+      "text": "उन्हें मेड़ पर रखा",
+      "source_indices": [
+        "30"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "31",
+      "text": "अचानक ओले पड़े",
+      "source_indices": [
+        "31"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "32",
+      "text": "हड़बड़ी में माँ शिशु को भूल गईं",
+      "source_indices": [
+        "32"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "33",
+      "text": "घर पहुँचकर ही याद आया",
+      "source_indices": [
+        "33"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "34",
+      "text": "रोती दौड़ती लौटीं तो",
+      "source_indices": [
+        "34",
+        "35"
+      ],
+      "alignment_note": "田边地点随寻找结果落句"
+    },
+    {
+      "index": "35",
+      "text": "खेत में शिशु न था",
+      "source_indices": [
+        "34",
+        "35"
+      ],
+      "alignment_note": "田边地点随寻找结果落句"
+    },
+    {
+      "index": "36",
+      "text": "वही धर्मपाल देवी",
+      "source_indices": [
+        "36"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "37",
+      "text": "भंडार से शिशु को ले आईं",
+      "source_indices": [
+        "37",
+        "38"
+      ],
+      "alignment_note": "抱出后指向母亲，先交代动作再说话"
+    },
+    {
+      "index": "38",
+      "text": "माँ पर खड्ग तान बोलीं",
+      "source_indices": [
+        "37",
+        "38"
+      ],
+      "alignment_note": "抱出后指向母亲，先交代动作再说话"
+    },
+    {
+      "index": "39",
+      "text": "इस तुल्कु की घोर उपेक्षा की",
+      "source_indices": [
+        "39"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "40",
+      "text": "पाँच साल की उम्र में वे पढ़ना लिखना सीखने लगे",
+      "source_indices": [
+        "40"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "41",
+      "text": "बड़े मेधावी थे",
+      "source_indices": [
+        "41"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "42",
+      "text": "जल्द ही निपुण हो गए",
+      "source_indices": [
+        "42"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "43",
+      "text": "सात की उम्र में पिता से वज्रयान सुना",
+      "source_indices": [
+        "43"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "44",
+      "text": "सब जान गए",
+      "source_indices": [
+        "44"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "45",
+      "text": "नौ साल की उम्र में उन्होंने प्रज्ञापारमिता के बीस हज़ार",
+      "source_indices": [
+        "45",
+        "46"
+      ],
+      "alignment_note": "两经共享般若和经的中心词，各百遍统一收尾"
+    },
+    {
+      "index": "46",
+      "text": "और आठ हज़ार श्लोकों वाले सूत्र सौ सौ बार पढ़े",
+      "source_indices": [
+        "45",
+        "46"
+      ],
+      "alignment_note": "两经共享般若和经的中心词，各百遍统一收尾"
+    },
+    {
+      "index": "47",
+      "text": "हर शब्द का अर्थ पूरी तरह जाना",
+      "source_indices": [
+        "47"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "48",
+      "text": "बारह की उम्र में साम्ये विहार में प्रव्रज्या ली",
+      "source_indices": [
+        "48"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "49",
+      "text": "फिर वे सांगफु विहार गए जो तब",
+      "source_indices": [
+        "49",
+        "50"
+      ],
+      "alignment_note": "关系词提前连接桑普与因明学府"
+    },
+    {
+      "index": "50",
+      "text": "प्रमाणशास्त्र का सबसे प्रसिद्ध केंद्र था",
+      "source_indices": [
+        "49",
+        "50"
+      ],
+      "alignment_note": "关系词提前连接桑普与因明学府"
+    },
+    {
+      "index": "51",
+      "text": "दो महाप्रज्ञ गुरुओं से उन्होंने",
+      "source_indices": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "alignment_note": "师承在前，三组论名连列后收听闻领会和传讲"
+    },
+    {
+      "index": "52",
+      "text": "मैत्रेय के पाँच शास्त्र",
+      "source_indices": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "alignment_note": "师承在前，三组论名连列后收听闻领会和传讲"
+    },
+    {
+      "index": "53",
+      "text": "प्रमाणवार्तिक व",
+      "source_indices": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "alignment_note": "师承在前，三组论名连列后收听闻领会和传讲"
+    },
+    {
+      "index": "54",
+      "text": "प्रमाणसमुच्चय",
+      "source_indices": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "alignment_note": "师承在前，三组论名连列后收听闻领会和传讲"
+    },
+    {
+      "index": "55",
+      "text": "सुने समझे फिर पढ़ाए",
+      "source_indices": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "alignment_note": "师承在前，三组论名连列后收听闻领会和传讲"
+    },
+    {
+      "index": "56",
+      "text": "अद्भुत स्मरणशक्ति थी",
+      "source_indices": [
+        "56"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "57",
+      "text": "हर शास्त्रार्थ में",
+      "source_indices": [
+        "57",
+        "58",
+        "59"
+      ],
+      "alignment_note": "辩论时引经与丰富教证合为一述句"
+    },
+    {
+      "index": "58",
+      "text": "वे ग्रंथों से सदा",
+      "source_indices": [
+        "57",
+        "58",
+        "59"
+      ],
+      "alignment_note": "辩论时引经与丰富教证合为一述句"
+    },
+    {
+      "index": "59",
+      "text": "ढेरों प्रमाण देते",
+      "source_indices": [
+        "57",
+        "58",
+        "59"
+      ],
+      "alignment_note": "辩论时引经与丰富教证合为一述句"
+    },
+    {
+      "index": "60",
+      "text": "तब लोग उन्हें तुल्कु नहीं कहते थे",
+      "source_indices": [
+        "60"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "61",
+      "text": "कहते थे शास्त्रों के ढेरों प्रमाण वाले साम्येपा",
+      "source_indices": [
+        "61"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "62",
+      "text": "यानी साम्ये के वो जो ढेरों प्रमाण दें",
+      "source_indices": [
+        "62"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "63",
+      "text": "इतना ही नहीं",
+      "source_indices": [
+        "63"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "64",
+      "text": "प्रज्ञा बढ़ाने के लिए",
+      "source_indices": [
+        "64",
+        "65"
+      ],
+      "alignment_note": "增慧目的前置，本尊与修持落后"
+    },
+    {
+      "index": "65",
+      "text": "उन्होंने अक्षोभ्य बुद्ध सरस्वती आदि की साधना की",
+      "source_indices": [
+        "64",
+        "65"
+      ],
+      "alignment_note": "增慧目的前置，本尊与修持落后"
+    },
+    {
+      "index": "66",
+      "text": "सरस्वती के दिव्य मुख के दर्शन किए",
+      "source_indices": [
+        "66"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "67",
+      "text": "देवी ने उन्हें हथेली पर बिठाया",
+      "source_indices": [
+        "67"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "68",
+      "text": "और चारों महाद्वीप घुमाए",
+      "source_indices": [
+        "68"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "69",
+      "text": "सात दिन में अद्भुत दृश्य देखे",
+      "source_indices": [
+        "69",
+        "70"
+      ],
+      "alignment_note": "先说七日观奇景，再列山洲"
+    },
+    {
+      "index": "70",
+      "text": "सुमेरु पर्वत और चारों द्वीपों के",
+      "source_indices": [
+        "69",
+        "70"
+      ],
+      "alignment_note": "先说七日观奇景，再列山洲"
+    },
+    {
+      "index": "71",
+      "text": "तभी उनके कंठ के भोग चक्र की नाड़ियों की गाँठ खुल गई",
+      "source_indices": [
+        "71"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "72",
+      "text": "प्रज्ञा चौतरफ़ा बढ़ी",
+      "source_indices": [
+        "72"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "73",
+      "text": "लेकिन प्रतिभाशाली लोगों की राह सदा काँटों भरी होती है",
+      "source_indices": [
+        "73"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "74",
+      "text": "शास्त्रार्थ में वे बेहद प्रखर थे",
+      "source_indices": [
+        "74"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "75",
+      "text": "और बाहरी भी थे सो",
+      "source_indices": [
+        "75",
+        "76",
+        "77"
+      ],
+      "alignment_note": "承接外来身份后列出排挤者与行为"
+    },
+    {
+      "index": "76",
+      "text": "वहाँ के खाम्पा छात्र भिक्षु",
+      "source_indices": [
+        "75",
+        "76",
+        "77"
+      ],
+      "alignment_note": "承接外来身份后列出排挤者与行为"
+    },
+    {
+      "index": "77",
+      "text": "ईर्ष्या से उन्हें दूर रखने लगे",
+      "source_indices": [
+        "75",
+        "76",
+        "77"
+      ],
+      "alignment_note": "承接外来身份后列出排挤者与行为"
+    },
+    {
+      "index": "78",
+      "text": "इतिहास बताता है",
+      "source_indices": [
+        "78"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "79",
+      "text": "उन उग्र खाम्पाओं ने",
+      "source_indices": [
+        "79"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "80",
+      "text": "कुल सात बार",
+      "source_indices": [
+        "80",
+        "81",
+        "82"
+      ],
+      "alignment_note": "先数次数再接人名和迁处动作"
+    },
+    {
+      "index": "81",
+      "text": "पूज्य लोंगचेनपा को एक ठिकाने से",
+      "source_indices": [
+        "80",
+        "81",
+        "82"
+      ],
+      "alignment_note": "先数次数再接人名和迁处动作"
+    },
+    {
+      "index": "82",
+      "text": "दूसरे पर खदेड़ा",
+      "source_indices": [
+        "80",
+        "81",
+        "82"
+      ],
+      "alignment_note": "先数次数再接人名和迁处动作"
+    },
+    {
+      "index": "83",
+      "text": "जग की नज़र में यह",
+      "source_indices": [
+        "83",
+        "84"
+      ],
+      "alignment_note": "视角引出流亡评价"
+    },
+    {
+      "index": "84",
+      "text": "अपमान भरा निर्वासन था",
+      "source_indices": [
+        "83",
+        "84"
+      ],
+      "alignment_note": "视角引出流亡评价"
+    },
+    {
+      "index": "85",
+      "text": "पर उनकी नज़र में",
+      "source_indices": [
+        "85"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "86",
+      "text": "यह था हर आसक्ति का पूर्ण त्याग",
+      "source_indices": [
+        "86"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "87",
+      "text": "वे विद्या का गढ़ छोड़",
+      "source_indices": [
+        "87"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "88",
+      "text": "निर्जन हिमगुफा में एकांतवास को चले",
+      "source_indices": [
+        "88"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "89",
+      "text": "सांगफु छोड़कर",
+      "source_indices": [
+        "89"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "90",
+      "text": "दर्जनों गुरुओं की शरण में गए",
+      "source_indices": [
+        "90"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "91",
+      "text": "बहुत कुछ सीखा",
+      "source_indices": [
+        "91"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "92",
+      "text": "पर गूढ़तम धर्म का",
+      "source_indices": [
+        "92",
+        "93",
+        "94"
+      ],
+      "alignment_note": "法源与遇师用时间从句衔接"
+    },
+    {
+      "index": "93",
+      "text": "स्रोत मिला जब वे महाविद्याधर",
+      "source_indices": [
+        "92",
+        "93",
+        "94"
+      ],
+      "alignment_note": "法源与遇师用时间从句衔接"
+    },
+    {
+      "index": "94",
+      "text": "कुमाराराज से मिले",
+      "source_indices": [
+        "92",
+        "93",
+        "94"
+      ],
+      "alignment_note": "法源与遇师用时间从句衔接"
+    },
+    {
+      "index": "95",
+      "text": "इसी गुरु से उन्हें",
+      "source_indices": [
+        "95",
+        "96",
+        "97"
+      ],
+      "alignment_note": "先列师承和法名，再用句末动词统领三项"
+    },
+    {
+      "index": "96",
+      "text": "ज़ोकचेन के",
+      "source_indices": [
+        "95",
+        "96",
+        "97"
+      ],
+      "alignment_note": "先列师承和法名，再用句末动词统领三项"
+    },
+    {
+      "index": "97",
+      "text": "अभिषेक परंपरा व मर्मोपदेश मिले",
+      "source_indices": [
+        "95",
+        "96",
+        "97"
+      ],
+      "alignment_note": "先列师承和法名，再用句末动词统领三项"
+    },
+    {
+      "index": "98",
+      "text": "गुरु ने कहा",
+      "source_indices": [
+        "98"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "99",
+      "text": "ग्रंथ तो है पर",
+      "source_indices": [
+        "99",
+        "100",
+        "101"
+      ],
+      "alignment_note": "转折紧接法本，无修则无用"
+    },
+    {
+      "index": "100",
+      "text": "बिन साधना",
+      "source_indices": [
+        "99",
+        "100",
+        "101"
+      ],
+      "alignment_note": "转折紧接法本，无修则无用"
+    },
+    {
+      "index": "101",
+      "text": "बेकार है",
+      "source_indices": [
+        "99",
+        "100",
+        "101"
+      ],
+      "alignment_note": "转折紧接法本，无修则无用"
+    },
+    {
+      "index": "102",
+      "text": "तब से उन्होंने संसार के सारे बंधन त्याग दिए",
+      "source_indices": [
+        "102"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "103",
+      "text": "धुतांग अपनाकर",
+      "source_indices": [
+        "103"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "104",
+      "text": "सात साल की कठोर तपस्या शुरू की",
+      "source_indices": [
+        "104"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "105",
+      "text": "पावन साम्ये चिमफु में एकांत लिया",
+      "source_indices": [
+        "105",
+        "106",
+        "107"
+      ],
+      "alignment_note": "圣地属性前置，关系从句连祖师修行"
+    },
+    {
+      "index": "106",
+      "text": "जहाँ गुरु पद्मसंभव",
+      "source_indices": [
+        "105",
+        "106",
+        "107"
+      ],
+      "alignment_note": "圣地属性前置，关系从句连祖师修行"
+    },
+    {
+      "index": "107",
+      "text": "और पूर्वाचार्यों ने साधना की थी",
+      "source_indices": [
+        "105",
+        "106",
+        "107"
+      ],
+      "alignment_note": "圣地属性前置，关系从句连祖师修行"
+    },
+    {
+      "index": "108",
+      "text": "घोर अभाव के उन दिनों में",
+      "source_indices": [
+        "108"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "109",
+      "text": "रोज़ थोड़े से त्सम्पा पर ही जीते थे",
+      "source_indices": [
+        "109"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "110",
+      "text": "रात न लेटते",
+      "source_indices": [
+        "110"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "111",
+      "text": "सदा रिग्पा में स्थित रहते थे",
+      "source_indices": [
+        "111"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "112",
+      "text": "सात साल सात महीने नहीं",
+      "source_indices": [
+        "112"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "113",
+      "text": "दो हज़ार से ज़्यादा दिन रातों में",
+      "source_indices": [
+        "113"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "114",
+      "text": "गुरु पद्मसंभव और येशे त्सोग्याल",
+      "source_indices": [
+        "114",
+        "115",
+        "116"
+      ],
+      "alignment_note": "第114条连列两位尊名，第115条接空行母称谓，第116条收亲见与领受"
+    },
+    {
+      "index": "115",
+      "text": "डाकिनी के",
+      "source_indices": [
+        "114",
+        "115",
+        "116"
+      ],
+      "alignment_note": "第114条连列两位尊名，第115条接空行母称谓，第116条收亲见与领受"
+    },
+    {
+      "index": "116",
+      "text": "दर्शन आशीर्वाद व सीख मिले",
+      "source_indices": [
+        "114",
+        "115",
+        "116"
+      ],
+      "alignment_note": "第114条连列两位尊名，第115条接空行母称谓，第116条收亲见与领受"
+    },
+    {
+      "index": "117",
+      "text": "समाधि में उन्हें",
+      "source_indices": [
+        "117",
+        "118"
+      ],
+      "alignment_note": "受教者放在定境后，莲师为传授者"
+    },
+    {
+      "index": "118",
+      "text": "गुरु पद्मसंभव ने स्वयं खांड्रो न्यिंगथिग सिखाया",
+      "source_indices": [
+        "117",
+        "118"
+      ],
+      "alignment_note": "受教者放在定境后，莲师为传授者"
+    },
+    {
+      "index": "119",
+      "text": "आख़िर एक पल चुपचाप ऐसा आया कि",
+      "source_indices": [
+        "119"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "120",
+      "text": "सारे आवरण हिम जैसे गल गए",
+      "source_indices": [
+        "120"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "121",
+      "text": "उन्हें बोध हुआ",
+      "source_indices": [
+        "121"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "122",
+      "text": "इंद्रधनुष शरीर नाम की सर्वोच्च सिद्धि मिली",
+      "source_indices": [
+        "122"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "123",
+      "text": "वह स्वसंवेदन ज्ञान जो सदा से उनमें था",
+      "source_indices": [
+        "123"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "124",
+      "text": "उसी पल पूरा प्रकट हुआ",
+      "source_indices": [
+        "124"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "125",
+      "text": "बोध पा लोंगचेनपा ने",
+      "source_indices": [
+        "125"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "126",
+      "text": "प्रकाश अपने तक नहीं रखा",
+      "source_indices": [
+        "126"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "127",
+      "text": "सैंतीस की उम्र में गेगोंग मठ में",
+      "source_indices": [
+        "127",
+        "128",
+        "129"
+      ],
+      "alignment_note": "先列年龄地点，再说开启和取出心滴"
+    },
+    {
+      "index": "128",
+      "text": "मन का तेरमा खोला",
+      "source_indices": [
+        "127",
+        "128",
+        "129"
+      ],
+      "alignment_note": "先列年龄地点，再说开启和取出心滴"
+    },
+    {
+      "index": "129",
+      "text": "और खांड्रो न्यिंगथिग निकाला",
+      "source_indices": [
+        "127",
+        "128",
+        "129"
+      ],
+      "alignment_note": "先列年龄地点，再说开启和取出心滴"
+    },
+    {
+      "index": "130",
+      "text": "अड़तीस की उम्र में वे ग्रंथ लिखने लगे",
+      "source_indices": [
+        "130"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "131",
+      "text": "हम याद रखें",
+      "source_indices": [
+        "131"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "132",
+      "text": "उस दौर में प्रिंटर नहीं थे",
+      "source_indices": [
+        "132"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "133",
+      "text": "ग्रंथ लिखना बड़ा श्रमसाध्य था",
+      "source_indices": [
+        "133"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "134",
+      "text": "पर मानो उनकी प्रज्ञा का",
+      "source_indices": [
+        "134",
+        "135"
+      ],
+      "alignment_note": "智慧提前作泉源定语"
+    },
+    {
+      "index": "135",
+      "text": "सोता फूट पड़ा",
+      "source_indices": [
+        "134",
+        "135"
+      ],
+      "alignment_note": "智慧提前作泉源定语"
+    },
+    {
+      "index": "136",
+      "text": "इकतालीस में चतुःसत्र न्यिंगथिग लिखा",
+      "source_indices": [
+        "136"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "137",
+      "text": "तैंतालीस में ज़ोकचेन की आद्य विशुद्धता की शिक्षा दी",
+      "source_indices": [
+        "137"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "138",
+      "text": "जीवन भर में उन्होंने",
+      "source_indices": [
+        "138"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "139",
+      "text": "ढाई सौ से अधिक ग्रंथ लिखे",
+      "source_indices": [
+        "139"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "140",
+      "text": "सबसे प्रसिद्ध हैं",
+      "source_indices": [
+        "140"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "141",
+      "text": "लोंगचेन के सप्त रत्न कोष और चार न्यिंगथिग",
+      "source_indices": [
+        "141"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "142",
+      "text": "पहले में ज़ोकचेन के पूरे दर्शन को रूप दिया",
+      "source_indices": [
+        "142"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "143",
+      "text": "दूसरे में न्यिंगथिग का सार समेटा",
+      "source_indices": [
+        "143"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "144",
+      "text": "उनके कदम हिम पठार तक न रुके",
+      "source_indices": [
+        "144"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "145",
+      "text": "डाकिनी की भविष्यवाणी",
+      "source_indices": [
+        "145"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "146",
+      "text": "पर भूटान गए",
+      "source_indices": [
+        "146"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "147",
+      "text": "उस सीमांत में बौद्ध धर्म की गूँज तक न थी",
+      "source_indices": [
+        "147"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "148",
+      "text": "बुमथांग में",
+      "source_indices": [
+        "148"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "149",
+      "text": "उन्होंने एक",
+      "source_indices": [
+        "149",
+        "150"
+      ],
+      "alignment_note": "一与十万计量单位लाख跨条连读"
+    },
+    {
+      "index": "150",
+      "text": "लाख भिक्षुओं का विशाल संघ बनाया",
+      "source_indices": [
+        "149",
+        "150"
+      ],
+      "alignment_note": "一与十万计量单位लाख跨条连读"
+    },
+    {
+      "index": "151",
+      "text": "नाम रखा मोक्षद्वीप",
+      "source_indices": [
+        "151"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "152",
+      "text": "वहाँ शिकार वर्जित था",
+      "source_indices": [
+        "152"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "153",
+      "text": "प्राणातिपात भी",
+      "source_indices": [
+        "153"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "154",
+      "text": "पहली बार ज़ोकचेन का प्रकाश इस धरती पर पड़ा",
+      "source_indices": [
+        "154"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "155",
+      "text": "उनकी ख्याति हिम प्रदेश में और उसके पार फैल गई",
+      "source_indices": [
+        "155"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "156",
+      "text": "उनकी धर्म परंपरा आज तक",
+      "source_indices": [
+        "156"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "157",
+      "text": "अटूट है",
+      "source_indices": [
+        "157"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "158",
+      "text": "तेरह सौ तिरसठ में साम्ये चिमफु में",
+      "source_indices": [
+        "158",
+        "159"
+      ],
+      "alignment_note": "地点后接修行起点的关系从句与圆寂"
+    },
+    {
+      "index": "159",
+      "text": "जहाँ साधना शुरू की थी वहीं उनका देहावसान हुआ",
+      "source_indices": [
+        "158",
+        "159"
+      ],
+      "alignment_note": "地点后接修行起点的关系从句与圆寂"
+    },
+    {
+      "index": "160",
+      "text": "वे छप्पन वर्ष के थे",
+      "source_indices": [
+        "160"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "161",
+      "text": "इतिहास बताता है",
+      "source_indices": [
+        "161"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "162",
+      "text": "देहावसान से पहले वे धर्मकाय में स्थित थे",
+      "source_indices": [
+        "162"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "163",
+      "text": "पल भर में धरती तीन बार काँपी",
+      "source_indices": [
+        "163"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "164",
+      "text": "नभ सात बार ज़ोर से गूँजा",
+      "source_indices": [
+        "164"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "165",
+      "text": "शिष्य विस्मय से उबरे तो",
+      "source_indices": [
+        "165",
+        "166"
+      ],
+      "alignment_note": "受惊者与目睹者同一，后条承主语"
+    },
+    {
+      "index": "166",
+      "text": "ऐसा दृश्य देखा जो उम्र भर न भूले",
+      "source_indices": [
+        "165",
+        "166"
+      ],
+      "alignment_note": "受惊者与目睹者同一，后条承主语"
+    },
+    {
+      "index": "167",
+      "text": "उनका शरीर अकड़ा नहीं था",
+      "source_indices": [
+        "167"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "168",
+      "text": "उसमें सिद्धि के विलक्षण चिह्न थे",
+      "source_indices": [
+        "168"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "169",
+      "text": "चिता की राख में असंख्य पंचरंगी शरीरधातुएँ मिलीं",
+      "source_indices": [
+        "169",
+        "170"
+      ],
+      "alignment_note": "舍利复数与珍珠比喻连读"
+    },
+    {
+      "index": "170",
+      "text": "मोतियों सी उजली",
+      "source_indices": [
+        "169",
+        "170"
+      ],
+      "alignment_note": "舍利复数与珍珠比喻连读"
+    },
+    {
+      "index": "171",
+      "text": "बाद में चिमफु में इन्हें सादर प्रतिष्ठित किया",
+      "source_indices": [
+        "171"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "172",
+      "text": "आज भी दर्शन सुलभ हैं",
+      "source_indices": [
+        "172"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "173",
+      "text": "सात सौ साल में अनगिनत लोग यहाँ आए",
+      "source_indices": [
+        "173"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "174",
+      "text": "इन पावन धातुओं को देखते ही",
+      "source_indices": [
+        "174"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "175",
+      "text": "उनके मन के क्लेश मिट गए",
+      "source_indices": [
+        "175"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "176",
+      "text": "और सहज ही श्रद्धा जाग उठी",
+      "source_indices": [
+        "176"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "177",
+      "text": "उनकी परंपरा",
+      "source_indices": [
+        "177"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "178",
+      "text": "समय बीतने पर भी कभी नहीं टूटी",
+      "source_indices": [
+        "178"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "179",
+      "text": "खेनपो सोदरग्ये ने",
+      "source_indices": [
+        "179"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "180",
+      "text": "उनके शास्त्र बारी बारी चीनी में अनूदित किए",
+      "source_indices": [
+        "180"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "181",
+      "text": "तीन महाविश्राम तीन स्वमुक्ति सप्त रत्न",
+      "source_indices": [
+        "181",
+        "182",
+        "183"
+      ],
+      "alignment_note": "书名连列，七宝藏跨条，最后说明汉地读者已能读到"
+    },
+    {
+      "index": "182",
+      "text": "कोष और चार न्यिंगथिग",
+      "source_indices": [
+        "181",
+        "182",
+        "183"
+      ],
+      "alignment_note": "书名连列，七宝藏跨条，最后说明汉地读者已能读到"
+    },
+    {
+      "index": "183",
+      "text": "चीन के हान क्षेत्र में अब पढ़े जाते हैं",
+      "source_indices": [
+        "181",
+        "182",
+        "183"
+      ],
+      "alignment_note": "书名连列，七宝藏跨条，最后说明汉地读者已能读到"
+    },
+    {
+      "index": "184",
+      "text": "सात सौ साल पार कर इस मणि का प्रकाश आज",
+      "source_indices": [
+        "184",
+        "185"
+      ],
+      "alignment_note": "光芒作主语，照进更多人心置句末"
+    },
+    {
+      "index": "185",
+      "text": "और भी मनों में फैल रहा है",
+      "source_indices": [
+        "184",
+        "185"
+      ],
+      "alignment_note": "光芒作主语，照进更多人心置句末"
+    },
+    {
+      "index": "186",
+      "text": "आज पूज्य लोंगचेनपा के जीवन पर नज़र डालें तो",
+      "source_indices": [
+        "186"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "187",
+      "text": "क्या दिखता है?",
+      "source_indices": [
+        "187"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "188",
+      "text": "हमें सबसे ऊपर बैठा कोई",
+      "source_indices": [
+        "188",
+        "189"
+      ],
+      "alignment_note": "否定落在神仙形象描述之后"
+    },
+    {
+      "index": "189",
+      "text": "जग से परे देव नहीं दिखता",
+      "source_indices": [
+        "188",
+        "189"
+      ],
+      "alignment_note": "否定落在神仙形象描述之后"
+    },
+    {
+      "index": "190",
+      "text": "हमें दिखता है",
+      "source_indices": [
+        "190"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "191",
+      "text": "एक तिरस्कृत परदेसी",
+      "source_indices": [
+        "191"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "192",
+      "text": "गुफा में बसा एक तपस्वी",
+      "source_indices": [
+        "192"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "193",
+      "text": "इष्टदेवता के दर्शन पा चुका",
+      "source_indices": [
+        "193",
+        "194"
+      ],
+      "alignment_note": "瑜伽士的修饰语在先，接作者这一并列身份"
+    },
+    {
+      "index": "194",
+      "text": "योगी एक अथक लेखक",
+      "source_indices": [
+        "193",
+        "194"
+      ],
+      "alignment_note": "瑜伽士的修饰语在先，接作者这一并列身份"
+    },
+    {
+      "index": "195",
+      "text": "सदा मुस्कुराता एक बुद्धिमान व्यक्ति",
+      "source_indices": [
+        "195"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "196",
+      "text": "जीवन में उनके दुःख",
+      "source_indices": [
+        "196",
+        "197"
+      ],
+      "alignment_note": "一生苦难作主语，比较否定落后"
+    },
+    {
+      "index": "197",
+      "text": "किसी से कम न थे",
+      "source_indices": [
+        "196",
+        "197"
+      ],
+      "alignment_note": "一生苦难作主语，比较否定落后"
+    },
+    {
+      "index": "198",
+      "text": "पर उनकी प्रज्ञा ने",
+      "source_indices": [
+        "198"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "199",
+      "text": "सात सदियों का तम हर लिया",
+      "source_indices": [
+        "199"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "200",
+      "text": "गुरु पद्मसंभव ने कहा",
+      "source_indices": [
+        "200"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "201",
+      "text": "वे मंजुश्री के सच्चे निर्माणकाय होंगे",
+      "source_indices": [
+        "201"
+      ],
+      "alignment_note": ""
+    },
+    {
+      "index": "202",
+      "text": "उन्हें जिस स्वसंवेदन ज्ञान का बोध हुआ",
+      "source_indices": [
+        "202",
+        "203"
+      ],
+      "alignment_note": "以关系从句引出自证智，再说众生本具"
+    },
+    {
+      "index": "203",
+      "text": "वह हर प्राणी की सहज निधि है",
+      "source_indices": [
+        "202",
+        "203"
+      ],
+      "alignment_note": "以关系从句引出自证智，再说众生本具"
+    },
+    {
+      "index": "204",
+      "text": "उन्हीं के शब्दों में मन का स्वभाव ही बुद्ध है सारे धर्म",
+      "source_indices": [
+        "204",
+        "205"
+      ],
+      "alignment_note": "一切法前置，复指心性为出生之源"
+    },
+    {
+      "index": "205",
+      "text": "उसी से उत्पन्न होते हैं",
+      "source_indices": [
+        "204",
+        "205"
+      ],
+      "alignment_note": "一切法前置，复指心性为出生之源"
+    },
+    {
+      "index": "206",
+      "text": "पूज्य लोंगचेनपा को जानें",
+      "source_indices": [
+        "206",
+        "207",
+        "208"
+      ],
+      "alignment_note": "了解尊者接否定目的与正面目的"
+    },
+    {
+      "index": "207",
+      "text": "चमत्कार पूजने को नहीं",
+      "source_indices": [
+        "206",
+        "207",
+        "208"
+      ],
+      "alignment_note": "了解尊者接否定目的与正面目的"
+    },
+    {
+      "index": "208",
+      "text": "इस भरोसे के लिए",
+      "source_indices": [
+        "206",
+        "207",
+        "208"
+      ],
+      "alignment_note": "了解尊者接否定目的与正面目的"
+    },
+    {
+      "index": "209",
+      "text": "कि गहरे से गहरे अँधेरे में भी",
+      "source_indices": [
+        "209",
+        "210",
+        "211",
+        "212"
+      ],
+      "alignment_note": "最暗时刻与不放弃为条件，光明升起落在句末"
+    },
+    {
+      "index": "210",
+      "text": "हार न मानें तो",
+      "source_indices": [
+        "209",
+        "210",
+        "211",
+        "212"
+      ],
+      "alignment_note": "最暗时刻与不放弃为条件，光明升起落在句末"
+    },
+    {
+      "index": "211",
+      "text": "हर किसी के मन में",
+      "source_indices": [
+        "209",
+        "210",
+        "211",
+        "212"
+      ],
+      "alignment_note": "最暗时刻与不放弃为条件，光明升起落在句末"
+    },
+    {
+      "index": "212",
+      "text": "यह निर्मल प्रकाश उदित हो सकता है",
+      "source_indices": [
+        "209",
+        "210",
+        "211",
+        "212"
+      ],
+      "alignment_note": "最暗时刻与不放弃为条件，光明升起落在句末"
+    }
+  ],
+  "issues": [],
+  "term_usage": [
+    {
+      "cue": "13",
+      "source": "莲花生大士",
+      "actual_target": "गुरु पद्मसंभव",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "14",
+      "source": "文殊菩萨",
+      "actual_target": "मंजुश्री",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "14",
+      "source": "授记",
+      "actual_target": "भविष्यवाणी",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "15",
+      "source": "大圆满",
+      "actual_target": "ज़ोकचेन",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "17",
+      "source": "无垢光尊者",
+      "actual_target": "पूज्य लोंगचेनपा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "27",
+      "source": "护法神",
+      "actual_target": "धर्मपाल",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "27",
+      "source": "宁玛巴",
+      "actual_target": "न्यिंगमा",
+      "basis": "宁玛派名称"
+    },
+    {
+      "cue": "36",
+      "source": "护法神",
+      "actual_target": "धर्मपाल",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "39",
+      "source": "活佛",
+      "actual_target": "तुल्कु",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "43",
+      "source": "密法",
+      "actual_target": "वज्रयान",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "45",
+      "source": "般若波罗蜜多",
+      "actual_target": "प्रज्ञापारमिता",
+      "basis": "二部般若经共享经名"
+    },
+    {
+      "cue": "48",
+      "source": "出家",
+      "actual_target": "प्रव्रज्या",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "50",
+      "source": "因明",
+      "actual_target": "प्रमाणशास्त्र",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "51",
+      "source": "上师",
+      "actual_target": "गुरुओं",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "52",
+      "source": "论典",
+      "actual_target": "शास्त्र",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "60",
+      "source": "活佛",
+      "actual_target": "तुल्कु",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "61",
+      "source": "论典",
+      "actual_target": "शास्त्र",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "64",
+      "source": "智慧",
+      "actual_target": "प्रज्ञा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "65",
+      "source": "佛陀",
+      "actual_target": "बुद्ध",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "65",
+      "source": "修持",
+      "actual_target": "साधना",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "70",
+      "source": "须弥山",
+      "actual_target": "सुमेरु पर्वत",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "71",
+      "source": "受用",
+      "actual_target": "भोग",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "72",
+      "source": "智慧",
+      "actual_target": "प्रज्ञा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "77",
+      "source": "嫉妒",
+      "actual_target": "ईर्ष्या",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "81",
+      "source": "无垢光尊者",
+      "actual_target": "पूज्य लोंगचेनपा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "86",
+      "source": "断舍离",
+      "actual_target": "त्याग",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "88",
+      "source": "闭关",
+      "actual_target": "एकांतवास",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "88",
+      "source": "山洞",
+      "actual_target": "गुफा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "90",
+      "source": "上师",
+      "actual_target": "गुरुओं",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "92",
+      "source": "法",
+      "actual_target": "धर्म",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "93",
+      "source": "持明者",
+      "actual_target": "विद्याधर",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "94",
+      "source": "革玛燃匝",
+      "actual_target": "कुमाराराज",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "95",
+      "source": "上师",
+      "actual_target": "गुरु",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "96",
+      "source": "大圆满",
+      "actual_target": "ज़ोकचेन",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "97",
+      "source": "传承",
+      "actual_target": "परंपरा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "97",
+      "source": "窍诀",
+      "actual_target": "मर्मोपदेश",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "97",
+      "source": "灌顶",
+      "actual_target": "अभिषेक",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "98",
+      "source": "上师",
+      "actual_target": "गुरु",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "104",
+      "source": "苦行",
+      "actual_target": "तपस्या",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "106",
+      "source": "莲花生大士",
+      "actual_target": "गुरु पद्मसंभव",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "107",
+      "source": "修行",
+      "actual_target": "साधना",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "111",
+      "source": "本觉",
+      "actual_target": "रिग्पा",
+      "basis": "觉性暂参本觉，待校"
+    },
+    {
+      "cue": "114",
+      "source": "莲花生大士",
+      "actual_target": "गुरु पद्मसंभव",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "116",
+      "source": "加持",
+      "actual_target": "आशीर्वाद",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "118",
+      "source": "莲师",
+      "actual_target": "गुरु पद्मसंभव",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "121",
+      "source": "证悟",
+      "actual_target": "बोध",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "122",
+      "source": "成就",
+      "actual_target": "सिद्धि",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "122",
+      "source": "虹身",
+      "actual_target": "इंद्रधनुष शरीर",
+      "basis": "虹光身参照虹身"
+    },
+    {
+      "cue": "123",
+      "source": "自证",
+      "actual_target": "स्वसंवेदन",
+      "basis": "自证智复合词，待校"
+    },
+    {
+      "cue": "125",
+      "source": "证悟",
+      "actual_target": "बोध",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "125",
+      "source": "龙钦巴",
+      "actual_target": "लोंगचेनपा",
+      "basis": "无垢光单称对应同一人"
+    },
+    {
+      "cue": "128",
+      "source": "伏藏法",
+      "actual_target": "तेरमा",
+      "basis": "意伏藏中的伏藏"
+    },
+    {
+      "cue": "134",
+      "source": "智慧",
+      "actual_target": "प्रज्ञा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "137",
+      "source": "大圆满",
+      "actual_target": "ज़ोकचेन",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "137",
+      "source": "本来清净",
+      "actual_target": "आद्य विशुद्धता",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "141",
+      "source": "七宝藏",
+      "actual_target": "सप्त रत्न कोष",
+      "basis": "第141条全称，第181–182条连读同一书名"
+    },
+    {
+      "cue": "142",
+      "source": "大圆满",
+      "actual_target": "ज़ोकचेन",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "145",
+      "source": "授记",
+      "actual_target": "भविष्यवाणी",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "147",
+      "source": "佛法",
+      "actual_target": "बौद्ध धर्म",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "150",
+      "source": "僧众",
+      "actual_target": "संघ",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "153",
+      "source": "杀生",
+      "actual_target": "प्राणातिपात",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "154",
+      "source": "大圆满",
+      "actual_target": "ज़ोकचेन",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "156",
+      "source": "传承",
+      "actual_target": "परंपरा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "159",
+      "source": "修行",
+      "actual_target": "साधना",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "159",
+      "source": "圆寂",
+      "actual_target": "देहावसान",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "162",
+      "source": "圆寂",
+      "actual_target": "देहावसान",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "165",
+      "source": "弟子",
+      "actual_target": "शिष्य",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "168",
+      "source": "成就",
+      "actual_target": "सिद्धि",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "175",
+      "source": "烦恼",
+      "actual_target": "क्लेश",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "176",
+      "source": "信心",
+      "actual_target": "श्रद्धा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "177",
+      "source": "传承",
+      "actual_target": "परंपरा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "179",
+      "source": "索达吉堪布",
+      "actual_target": "खेनपो सोदरग्ये",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "180",
+      "source": "论典",
+      "actual_target": "शास्त्र",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "181",
+      "source": "七宝藏",
+      "actual_target": "सप्त रत्न",
+      "basis": "第141条全称，第181–182条连读同一书名"
+    },
+    {
+      "cue": "182",
+      "source": "七宝藏",
+      "actual_target": "कोष",
+      "basis": "第141条全称，第181–182条连读同一书名"
+    },
+    {
+      "cue": "183",
+      "source": "汉地",
+      "actual_target": "चीन के हान क्षेत्र",
+      "basis": "全片首次，处所格 का 随 क्षेत्र में 变为 के"
+    },
+    {
+      "cue": "186",
+      "source": "无垢光尊者",
+      "actual_target": "पूज्य लोंगचेनपा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "192",
+      "source": "山洞",
+      "actual_target": "गुफा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "193",
+      "source": "本尊",
+      "actual_target": "इष्टदेवता",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "195",
+      "source": "智者",
+      "actual_target": "बुद्धिमान",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "196",
+      "source": "苦难",
+      "actual_target": "दुःख",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "198",
+      "source": "智慧",
+      "actual_target": "प्रज्ञा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "200",
+      "source": "莲师",
+      "actual_target": "गुरु पद्मसंभव",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "201",
+      "source": "文殊菩萨",
+      "actual_target": "मंजुश्री",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "201",
+      "source": "化身",
+      "actual_target": "निर्माणकाय",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "202",
+      "source": "自证",
+      "actual_target": "स्वसंवेदन",
+      "basis": "自证智复合词，待校"
+    },
+    {
+      "cue": "203",
+      "source": "众生",
+      "actual_target": "प्राणी",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "204",
+      "source": "佛陀",
+      "actual_target": "बुद्ध",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "204",
+      "source": "法",
+      "actual_target": "धर्म",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    },
+    {
+      "cue": "204",
+      "source": "心本性",
+      "actual_target": "मन का स्वभाव",
+      "basis": "心性义"
+    },
+    {
+      "cue": "206",
+      "source": "无垢光尊者",
+      "actual_target": "पूज्य लोंगचेनपा",
+      "basis": "本片同义用法，按主表取词并随句屈折"
+    }
+  ]
+}

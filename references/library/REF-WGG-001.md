@@ -1,0 +1,11 @@
+# REF-WGG-001 《无垢光尊者传》对读
+
+秋札桑波尊者著，索达吉堪布译，2002 年 6 月 5 日译于蓉城。《传记合集1》[固定版全文](https://github.com/smartlib-lab/suodj/blob/b864d6b783965beec2ec27c51df84bec42d46197/%E8%AF%91%E4%BD%9C/052%20%E4%BC%A0%E8%AE%B0%E5%90%88%E9%9B%861/%E6%97%A0%E5%9E%A2%E5%85%89%E5%B0%8A%E8%80%85%E4%BC%A0.md)，原 Markdown SHA-256 为 d4002738587942c82a132620522d98b3e7eda9fd8661a9768dc490ed95df88ad。
+
+- 字幕 5–39 对照 [第27–33行](https://github.com/smartlib-lab/suodj/blob/b864d6b783965beec2ec27c51df84bec42d46197/%E8%AF%91%E4%BD%9C/052%20%E4%BC%A0%E8%AE%B0%E5%90%88%E9%9B%861/%E6%97%A0%E5%9E%A2%E5%85%89%E5%B0%8A%E8%80%85%E4%BC%A0.md#L27-L33)。传记写友热札破东仲、南哲热玛德，梦中光芒融入母体。视频写扎山谷东仲村、吉祥天女、照亮世界。按视频叙述保留，不把两个称名自行判作同一尊。
+- 40–86 对照 [第51–85行](https://github.com/smartlib-lab/suodj/blob/b864d6b783965beec2ec27c51df84bec42d46197/%E8%AF%91%E4%BD%9C/052%20%E4%BC%A0%E8%AE%B0%E5%90%88%E9%9B%861/%E6%97%A0%E5%9E%A2%E5%85%89%E5%B0%8A%E8%80%85%E4%BC%A0.md#L51-L85)。两部般若经各百遍。桑耶巴的称号指善于引典。四洲是地理意象，不能套用四大元素。记载七次迁居。
+- 89–129 对照 [第99–133行](https://github.com/smartlib-lab/suodj/blob/b864d6b783965beec2ec27c51df84bec42d46197/%E8%AF%91%E4%BD%9C/052%20%E4%BC%A0%E8%AE%B0%E5%90%88%E9%9B%861/%E6%97%A0%E5%9E%A2%E5%85%89%E5%B0%8A%E8%80%85%E4%BC%A0.md#L99-L133)。格玛燃匝依字幕写作革玛燃匝并采用术语表。青普修七年、给贡、空行心滴传授与灌顶见不同段落，不能据此认定格贡寺、取藏年龄或四座心滴的藏文题名。
+- 145–154 对照 [第203–243行](https://github.com/smartlib-lab/suodj/blob/b864d6b783965beec2ec27c51df84bec42d46197/%E8%AF%91%E4%BD%9C/052%20%E4%BC%A0%E8%AE%B0%E5%90%88%E9%9B%861/%E6%97%A0%E5%9E%A2%E5%85%89%E5%B0%8A%E8%80%85%E4%BC%A0.md#L203-L243)。传记作波塘、十万人众、解脱洲。原片作布姆唐、十万僧众。
+- 158–172 对照 [第337–391行](https://github.com/smartlib-lab/suodj/blob/b864d6b783965beec2ec27c51df84bec42d46197/%E8%AF%91%E4%BD%9C/052%20%E4%BC%A0%E8%AE%B0%E5%90%88%E9%9B%861/%E6%97%A0%E5%9E%A2%E5%85%89%E5%B0%8A%E8%80%85%E4%BC%A0.md#L337-L391)。记水兔年五十六岁，遗体迎入灵堂时地动并有七响，荼毗见舍利。视频的公元年、地震次数和事件次序按原稿，不据传记改动。
+- 法海按作者索达吉堪布、标题无垢光、关键词“无垢光尊者 桑耶青朴 四座心滴”检索，读[同名译作正文](https://test.zhibei.world/read/reading-unit-6d02b4d4b70f)，作者字段与原作者字段分列。未用搜索摘要。
+- [The Treasury of Lives, Longchenpa](https://treasuryoflives.org/biographies/view/Longchen-Rabjampa/TBRC_P1583) 出生与心滴传承段参照 Dra、Todtrong、Longchen Rabjam、Khandro Nyingtik。[Longchenpa Project Portal](https://rywikitexts.tsadra.org/index.php/Longchenpa_Project_Portal) 参照 Sangphu、Chimphu、Bumthang、Tharpaling 及跨公历年的异说。天城文转写属本片暂译。
