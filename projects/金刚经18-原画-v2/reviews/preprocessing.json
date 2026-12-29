@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "input": "projects/金刚经18-原画/source/zh.srt（金刚经18-原画-去重.srt，418 条）",
+  "original_sha256": "a3fb667345be0e1109a7dc6aa4f7ae38efd4b73bad23cf80b631ca385ef86163",
+  "processed_sha256": "ca28f4ba85ef4811297eb622077d6ca0af2db28bf3ce88062fdf0fa708cedcea",
+  "original_count": 418,
+  "processed_count": 418,
+  "merged": [],
+  "text_corrections": [
+    {
+      "output": 180,
+      "original": "180",
+      "before": "佛法在世的时候",
+      "after": "佛在世的时候",
+      "reason": "口误，用户 2026-12-29 校对意见 B4“同意，中文也改”；翻译记录载原声为“佛法在世”，更正后中文与原声不同"
+    }
+  ],
+  "renumbering": "无；第1版与第2版编号相同",
+  "earlier_preprocessing": "最初来稿 金刚经18-原画.mp4.srt 共 421 条（SHA-256 257f70818bd813a987d29967322e92c2d0c3c1080164be69e31f77c49c7b2a14，未随仓库提交），翻译阶段按用户要求合并为 418 条，编号对应见 translation-notes.md"
+}
