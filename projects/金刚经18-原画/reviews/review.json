@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-29T18:04:14+08:00",
+  "source_sha256": "a3fb667345be0e1109a7dc6aa4f7ae38efd4b73bad23cf80b631ca385ef86163",
+  "glossary_sha256": "7bfcfc8e7cc1a5d41739979b6dd0a90660e1112663bdc04c2b95f16f742ec07e",
+  "candidate_sha256": "b5c9bca894cbd43f560f9a93295d0f2a48542b8874ce6a1b4c4445016125c4e1",
+  "context_sha256": "af16ced34784466a32fa47b234854d7e8fe968d09c450d2a7ed82ffc829f57ed",
+  "reviewer": "",
+  "reviewed_at": "",
+  "checks": {
+    "meaning": false,
+    "terminology": false,
+    "reference_consistency": false,
+    "hindi_language": false,
+    "numbers_and_names": false,
+    "readability": false,
+    "source_integrity": false
+  },
+  "issues": [
+    {
+      "cue": "25",
+      "type": "术语",
+      "source": "世尊在世的时候是果法期",
+      "draft_translation": "जब भगवान संसार में थे तब फल प्राप्ति का काल था",
+      "description": "果法期按第6课用“得果时期”，与28–30条三种果位相呼应，尚待审定。",
+      "evidence": "第6课双语第229条及REF-JG18-001A第73行",
+      "status": "open"
+    },
+    {
+      "cue": "30",
+      "type": "术语",
+      "source": "也有得独觉果位的",
+      "draft_translation": "तो किसी को प्रत्येकबुद्ध का",
+      "description": "独觉沿用主表同义词缘觉的译法，阿罗汉、菩萨、独觉三项共用第28条的果位。",
+      "evidence": "主表缘觉及本课第28–30条",
+      "status": "open"
+    },
+    {
+      "cue": "78",
+      "type": "法义",
+      "source": "一种是解悟 一种是证悟",
+      "draft_translation": "एक बौद्धिक बोध और दूसरा प्रत्यक्ष बोध",
+      "description": "解悟与证悟在此为对举，分别突出理解与现证。其他地方的证悟按通常义译。",
+      "evidence": "REF-JG18-001A第77行及本课第77–80条",
+      "status": "open"
+    },
+    {
+      "cue": "99",
+      "type": "口述起算",
+      "source": "但是再过五百年以后",
+      "draft_translation": "लेकिन फिर पाँच सौ वर्ष और बीतने पर",
+      "description": "第99–100条说再过五百年，第103–105条又从涅槃后首五百年算起。复听仍保留两说。",
+      "evidence": "原画00:03:34–00:03:57及REF-JG18-001A第81行",
+      "status": "open"
+    },
+    {
+      "cue": "107",
+      "type": "口述数量",
+      "source": "已经接近三个五百年",
+      "draft_translation": "पाँच पाँच सौ साल के लगभग तीन दौर बीत चुके हैं",
+      "description": "第106–107条佛历两千五百多年与接近三个五百年的数值不合。原声也是这两组数，未替换为五个五百年。",
+      "evidence": "原画00:03:56–00:04:04及REF-JG18-001A第79–83行",
+      "status": "open"
+    },
+    {
+      "cue": "117",
+      "type": "经名",
+      "source": "比如密宗的《时轮金刚》当中说",
+      "draft_translation": "जैसे वज्रयान के कालचक्र तंत्र में कहा गया है",
+      "description": "《时轮金刚》按密宗典籍语境暂作时轮续，尚未核对具体引文版本。",
+      "evidence": "REF-JG18-001A第83行",
+      "status": "open"
+    },
+    {
+      "cue": "134",
+      "type": "经名",
+      "source": "《涅槃经》当中也是这样说的",
+      "draft_translation": "महापरिनिर्वाण सूत्र में भी यही कहा गया है",
+      "description": "沿用《涅槃经》既有提案。第129条在讲记另有引经名，第134条是口述另举一经，未混为同一出处。",
+      "evidence": "REF-JG18-001A第83行及本课第128–134条",
+      "status": "open"
+    },
+    {
+      "cue": "177",
+      "type": "术语",
+      "source": "金刚波罗蜜多的智慧或者空性慧",
+      "draft_translation": "वज्रपारमिता की प्रज्ञा या शून्यता की प्रज्ञा प्राप्त हुई है",
+      "description": "原声确为金刚波罗蜜多的智慧，暂按口述直译，未自行补般若或扩写经名。",
+      "evidence": "原画00:06:28–00:06:36及REF-JG18-001A第85–87行",
+      "status": "open"
+    },
+    {
+      "cue": "180",
+      "type": "口述措辞",
+      "source": "佛法在世的时候",
+      "draft_translation": "जब संसार में बौद्ध धर्म विद्यमान था",
+      "description": "此处原声为佛法在世，与前文佛在世的用语有别，译文按原句保留。",
+      "evidence": "原画00:06:37–00:06:43及本课第139、154条",
+      "status": "open"
+    },
+    {
+      "cue": "193",
+      "type": "四相",
+      "source": "何以故 此人无我相 人相 众生相 寿者相",
+      "draft_translation": "ऐसा क्यों है? इस व्यक्ति में न आत्म लक्षण है न व्यक्ति लक्षण न प्राणी लक्षण न जीव लक्षण",
+      "description": "采用第11课校正版四相译法，第6课人相和众生相另用梵语。第226条以寿命解释寿者相。",
+      "evidence": "第11课校正版第20条及第6课第381、412条和REF-JG18-001A第91–101行",
+      "status": "open"
+    },
+    {
+      "cue": "266",
+      "type": "论证术语",
+      "source": "前面的问题作为立宗",
+      "draft_translation": "पहले प्रश्न में प्रतिज्ञा रखी जाती है",
+      "description": "第266–267条的立宗与根本因暂按论证中的命题与理由处理，请复核口播用语。",
+      "evidence": "本课第265–270条，未找到该句的逐字讲记",
+      "status": "open"
+    },
+    {
+      "cue": "284",
+      "type": "法义",
+      "source": "通过抉择人无我和法无我",
+      "draft_translation": "पुद्गल और धर्म दोनों के अनात्म होने का निश्चय कर लेने पर",
+      "description": "人无我、法无我按人和法二者皆无我表达，不将第193条的无我相切为无我。",
+      "evidence": "REF-JG18-001A第105–109行",
+      "status": "open"
+    },
+    {
+      "cue": "295",
+      "type": "引偈",
+      "source": "诸法世俗生 生于无自性",
+      "draft_translation": "सभी धर्म संवृति में उत्पन्न होते हैं और निःस्वभाव ही उत्पन्न होते हैं",
+      "description": "《楞伽经》依主表长经名简称，偈颂按世俗生而无自性处理，未据梵本逐字校勘。",
+      "evidence": "REF-JG18-001A第109行和主表《大乘入楞伽经》无有自性",
+      "status": "open"
+    },
+    {
+      "cue": "375",
+      "type": "偈语",
+      "source": "而且一尘刹有尘数佛",
+      "draft_translation": "एक धूलिकण जितने लोक में भी धूलिकणों जितने बुद्ध हैं",
+      "description": "一尘刹暂按微尘大小的世界理解，尘数佛保留以尘计数的比喻。",
+      "evidence": "REF-JG18-001A第125行",
+      "status": "open"
+    },
+    {
+      "cue": "383",
+      "type": "器物",
+      "source": "然后用烟袋锅在上面敲",
+      "draft_translation": "और उस पर अपनी तंबाकू वाली पाइप की कटोरी ठोंकने लगे",
+      "description": "烟袋锅取烟斗的斗钵义，避免译成整根烟杆。请复核印地语口语称谓。",
+      "evidence": "REF-JG18-001A第127行及本课第395条",
+      "status": "open"
+    },
+    {
+      "cue": "386",
+      "type": "戒名",
+      "source": "连皈依戒都没有了",
+      "draft_translation": "आपका शरण शील भी भंग हो गया",
+      "description": "皈依戒暂用皈依与戒的组合。第387条的密乘戒沿用主表，需留意听众能否辨别其与日常“时间”的同形词。",
+      "evidence": "主表皈依、菩萨戒、密乘戒及REF-JG18-001A第127行",
+      "status": "open"
+    },
+    {
+      "cue": "412",
+      "type": "法义",
+      "source": "远离一切戏论就是法性",
+      "draft_translation": "सभी प्रपंचों से परे होना ही धर्मता है",
+      "description": "法性暂作धर्मता，离戏按第400–404条理解为远离戏论，区别于普通的争议。",
+      "evidence": "REF-JG18-001A第131–133行及F第二十二品",
+      "status": "open"
+    }
+  ],
+  "notes": ""
+}
