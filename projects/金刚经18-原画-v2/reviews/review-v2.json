@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-29T10:37:43+00:00",
+  "source_sha256": "ca28f4ba85ef4811297eb622077d6ca0af2db28bf3ce88062fdf0fa708cedcea",
+  "glossary_sha256": "ea7b8c6a7f88c26d23f5112453ac0b29ef2edcf3ecdf39720df18954e23d034d",
+  "candidate_sha256": "b73006cb97a5d96f0662a0d389f2acdbd8ffd5c93158948b48104773cd4f10ea",
+  "context_sha256": "a102781a52c28b4a372781a70cb49d9c662bc590b185069c52815e78cc6f0717",
+  "reviewer": "Claude（AI；校对意见由用户逐条确认）",
+  "reviewed_at": "2026-12-29T18:37:43+08:00",
+  "checks": {
+    "meaning": false,
+    "terminology": false,
+    "reference_consistency": false,
+    "hindi_language": true,
+    "numbers_and_names": false,
+    "readability": true,
+    "source_integrity": true
+  },
+  "issues": [
+    {
+      "id": "A1",
+      "cue": "90",
+      "status": "resolved",
+      "description": "补译“示现”；用户同意"
+    },
+    {
+      "id": "A2",
+      "cue": "266、267",
+      "status": "resolved",
+      "description": "“问题”由提问改为论点；用户同意"
+    },
+    {
+      "id": "A3",
+      "cue": "292",
+      "status": "resolved",
+      "description": "补译“假立”；用户同意"
+    },
+    {
+      "id": "A4",
+      "cue": "313、314",
+      "status": "resolved",
+      "description": "“最究竟来说”改为 परम दृष्टि से；用户同意"
+    },
+    {
+      "id": "A5",
+      "cue": "49",
+      "status": "resolved",
+      "description": "“稀有”与 51、55 统一为 दुर्लभ；用户同意"
+    },
+    {
+      "id": "B1",
+      "cue": "346、347",
+      "status": "resolved",
+      "description": "用 धर्मराज चिन्तामणि；用户批“法王如意宝就行，后续可以沿用法王如意宝”，主表不动"
+    },
+    {
+      "id": "B2",
+      "cue": "387",
+      "status": "resolved",
+      "description": "补译“密乘”，用 समय शील；用户同意"
+    },
+    {
+      "id": "B3",
+      "cue": "176、187、191、334",
+      "status": "resolved",
+      "description": "“相续”用 मन；用户同意，主表不动"
+    },
+    {
+      "id": "B4",
+      "cue": "180",
+      "status": "resolved",
+      "description": "改为佛在世；用户批“同意，中文也改”，v2 源字幕已更正。翻译记录载原声为“佛法在世”"
+    },
+    {
+      "id": "B5",
+      "cue": "107",
+      "status": "resolved",
+      "description": "补“末法”使数字相合；用户同意，中文照旧"
+    },
+    {
+      "id": "B6",
+      "cue": "47",
+      "status": "resolved",
+      "description": "按用户意见改为“昨天我们讲到，须菩提说”"
+    },
+    {
+      "id": "B7",
+      "cue": "228",
+      "status": "resolved",
+      "description": "改为长寿佛心咒；用户同意，长寿佛入主表"
+    },
+    {
+      "id": "B8",
+      "cue": "375",
+      "status": "resolved",
+      "description": "改为一粒微尘中有尘数佛；用户同意"
+    },
+    {
+      "id": "B9",
+      "cue": "383",
+      "status": "resolved",
+      "description": "烟袋锅改 चिलम；用户同意，不入主表"
+    },
+    {
+      "id": "B10",
+      "cue": "366",
+      "status": "resolved",
+      "description": "改为跑进大殿；用户同意"
+    },
+    {
+      "id": "B11",
+      "cue": "97、103",
+      "status": "resolved",
+      "description": "佛涅槃统一为 परिनिर्वाण；用户同意"
+    },
+    {
+      "id": "B12",
+      "cue": "237、315、319、320、358、397、403",
+      "status": "resolved",
+      "description": "用户决定维持现译"
+    },
+    {
+      "id": "C1",
+      "cue": "25",
+      "status": "open",
+      "description": "果法期；用户未批，维持现译"
+    },
+    {
+      "id": "C2",
+      "cue": "30",
+      "status": "resolved",
+      "description": "独觉经用户确认入主表"
+    },
+    {
+      "id": "C3",
+      "cue": "78–80",
+      "status": "resolved",
+      "description": "解悟经用户确认入主表，译法维持"
+    },
+    {
+      "id": "C4",
+      "cue": "99",
+      "status": "open",
+      "description": "末法起算两说；用户未批，照讲者原话"
+    },
+    {
+      "id": "C5",
+      "cue": "117、134",
+      "status": "open",
+      "description": "《时轮金刚》《涅槃经》译名；用户未批，维持现译"
+    },
+    {
+      "id": "C6",
+      "cue": "177",
+      "status": "open",
+      "description": "金刚波罗蜜多直译；用户未批，维持现译"
+    },
+    {
+      "id": "C7",
+      "cue": "193–312",
+      "status": "resolved",
+      "description": "四相 5 条经用户确认入主表"
+    },
+    {
+      "id": "C8",
+      "cue": "284",
+      "status": "open",
+      "description": "人法二无我；用户未批，维持现译"
+    },
+    {
+      "id": "C9",
+      "cue": "295",
+      "status": "open",
+      "description": "《楞伽经》偈未对梵本；用户未批，维持现译（经名已入主表）"
+    },
+    {
+      "id": "C10",
+      "cue": "386、412",
+      "status": "open",
+      "description": "法性经用户确认入主表；皈依戒用户未批，维持现译"
+    },
+    {
+      "id": "C11",
+      "cue": "3、47",
+      "status": "open",
+      "description": "प्रज्ञाचक्षु 亦为盲人敬称，语境不致误会；用户未批，维持现译"
+    },
+    {
+      "id": "C12",
+      "cue": "见 proposals.csv",
+      "status": "open",
+      "description": "12 条已入主表；其余候选未批，保持 proposed"
+    }
+  ],
+  "notes": "第2版：新建 v2 项目，中文更正 1 处（180），印地语按用户意见改 23 条。check 通过 418/418，compare_versions 确认其余印地语不变。校对者为 AI，无独立人工佛学审定，未听原音。"
+}

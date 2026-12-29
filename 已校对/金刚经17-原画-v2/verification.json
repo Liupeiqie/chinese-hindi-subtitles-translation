@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "source_cues": 424,
+  "candidate_cues": 424,
+  "errors": [],
+  "checked_at": "2026-12-22T08:59:08+00:00",
+  "source_sha256": "3092dffa0ddc43ecfa2ce9eb4b757f753ea8a32d73812739c24542f5449ebfe1",
+  "glossary_sha256": "e8a3cde2d5d713f7ea9bc553ed4e89c0af9e63b529d12054a8854bbe6aca4ee0",
+  "candidate_sha256": "a418f7e62c96aa9c9dd6d19dba770c80e0f1bacb5d81e2b45c87aedddc9ab663",
+  "context_sha256": "10f2b9fe282d60b4482dc9ba440bc5acc646a4fe9fe85c0b24c537923e41b31d"
+}

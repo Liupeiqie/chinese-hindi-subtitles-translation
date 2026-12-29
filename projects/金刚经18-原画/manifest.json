@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "name": "金刚经18-原画",
+  "created_at": "2026-12-29T18:03:44+08:00",
+  "source_language": "zh",
+  "target_language": "hi",
+  "layout": "hi-then-zh",
+  "chinese_layout": "single-line",
+  "source_sha256": "a3fb667345be0e1109a7dc6aa4f7ae38efd4b73bad23cf80b631ca385ef86163",
+  "glossary_sha256": "7bfcfc8e7cc1a5d41739979b6dd0a90660e1112663bdc04c2b95f16f742ec07e",
+  "references": [
+    {
+      "name": "catalog.csv",
+      "path": "references/92b6149fdfe7568b55fe1a429b9be22b2f5c96ea921431653a9cd2bbe2618505_catalog.csv",
+      "sha256": "92b6149fdfe7568b55fe1a429b9be22b2f5c96ea921431653a9cd2bbe2618505"
+    },
+    {
+      "name": "REF-JG18-001.md",
+      "path": "references/a54df8982a512f9f730a1684237f15fcdc6cc641ad24f73329f17501a1324412_REF-JG18-001.md",
+      "sha256": "a54df8982a512f9f730a1684237f15fcdc6cc641ad24f73329f17501a1324412"
+    }
+  ],
+  "translation_workflow": "translation-only-v1"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-14T11:26:03+00:00",
+  "source_sha256": "b752e5147f1b1401ad44019954c636a5a4d20c706033a4181cfabe71d21642ea",
+  "glossary_sha256": "c6125835d6c36cd54afc6247e95f4fb1660113a34655b67882ca1192b23b6a8a",
+  "candidate_sha256": "96a62b833931eb5ce0a0b38b4199100558e36e594087a28d746437320df79976",
+  "context_sha256": "9c7a27c9df73788dda8675345320b57e53b738a620b9885a4fbd7246d289e719",
+  "reviewer": "Claude（AI；校对意见由用户逐条确认）",
+  "reviewed_at": "2026-12-14T19:30:00+08:00",
+  "checks": {
+    "meaning": true,
+    "terminology": false,
+    "reference_consistency": true,
+    "hindi_language": true,
+    "numbers_and_names": true,
+    "readability": false,
+    "source_integrity": true
+  },
+  "issues": [
+    {
+      "id": "A1",
+      "cue": "730",
+      "status": "resolved",
+      "description": "原译“对利养和世间八法的纠缠减少”为增译；用户同意，改为 मेरा लाभ-सत्कार कम हुआ और मेरे अष्टलोकधर्म भी कम हुए"
+    },
+    {
+      "id": "A2",
+      "cue": "1226",
+      "status": "resolved",
+      "description": "漏“当……时”；用户同意，补 जब，与1227的 तो 成句"
+    },
+    {
+      "id": "B1",
+      "cue": "523",
+      "status": "resolved",
+      "description": "“表弟”原译 ममेरे भाई（舅家表弟）缺依据；用户同意改为 रिश्ते में मेरे छोटे भाई"
+    },
+    {
+      "id": "B2",
+      "cue": "919",
+      "status": "resolved",
+      "description": "《往生论》原译 पुनर्जन्म शास्त्र 易误解为一般转世；用户批“可加往生净土”并确认改主表为 शुद्ध बुद्धक्षेत्र में जन्म शास्त्र，已 sync-inputs"
+    },
+    {
+      "id": "B3",
+      "cue": "952",
+      "status": "resolved",
+      "description": "《博士访谈录》原译 डॉक्टर साक्षात्कार 易误解为医生；用户确认字幕与主表改为 पीएचडी विद्वानों से साक्षात्कार"
+    },
+    {
+      "id": "B4",
+      "cue": "608、610、612、613、649",
+      "status": "resolved",
+      "description": "“智商”本课 बुद्धिलब्धि 与第2课 बौद्धिक क्षमता 不一致；用户决定维持现译"
+    },
+    {
+      "id": "B5",
+      "cue": "939",
+      "status": "resolved",
+      "description": "厦门 श्यामन 改为通行写法 शियामेन；用户确认入主表"
+    },
+    {
+      "id": "B6",
+      "cue": "960",
+      "status": "resolved",
+      "description": "法王本课首次出现，按用户意见用全名 धर्मराज चिन्तामणि जिग्मे फुन्त्सोक；1262“某某大法王”泛指，不改"
+    },
+    {
+      "id": "B7",
+      "cue": "1056、1059、1062、1074、1081、1098",
+      "status": "resolved",
+      "description": "“塞翁”用户同意维持本课 सीमांत का वृद्ध；第2课第1132条待以后修订时统一（本轮未改第2课）"
+    },
+    {
+      "id": "C1",
+      "cue": "657、688、695",
+      "status": "open",
+      "description": "《格言联璧》通行印地语题名待审；用户未批，维持现译"
+    },
+    {
+      "id": "C2",
+      "cue": "714—716",
+      "status": "resolved",
+      "description": "《大庄严论经》及译者：用户批“尊重字幕”，维持现译"
+    },
+    {
+      "id": "C3",
+      "cue": "745",
+      "status": "resolved",
+      "description": "《格言宝藏论》是否改用 सक्या सुभाषित：用户决定不改"
+    },
+    {
+      "id": "C4",
+      "cue": "119",
+      "status": "resolved",
+      "description": "口语不完整“疾病面前不怎么样做”：用户决定不改（未听音）"
+    },
+    {
+      "id": "C5",
+      "cue": "384",
+      "status": "resolved",
+      "description": "“遮止也没有必要”疑口误：用户决定不改（未听音）"
+    },
+    {
+      "id": "C6",
+      "cue": "768、773",
+      "status": "resolved",
+      "description": "“咕噜木”：用户确认就是藏语的“钱”，现译 गुलुमु 并在768补 पैसे，语境清楚，维持"
+    },
+    {
+      "id": "C7",
+      "cue": "295、331、379、391、419、658、967、1083、1200、1239、1252、1264",
+      "status": "open",
+      "description": "阅读速度超过6词/秒（按空格分词，未看画面）；用户未批，维持现译"
+    },
+    {
+      "id": "C8",
+      "cue": "见 proposals.csv",
+      "status": "open",
+      "description": "本课术语候选：厦门已入主表；其余13条用户未批，保持 pending"
+    }
+  ],
+  "notes": "第2版：按第一轮校对报告（reviews/proofreading-report-v1.md）用户意见只改印地语7条（523、730、919、939、952、960、1226）。主表经用户确认改《往生论》《博士访谈录》2条、增厦门1条，已 sync-inputs。check 通过（1365/1365），compare_versions 确认只有印地语行变化。C1、C7、C8 保持 open。校对者为 AI，无独立人工佛学审定，未听原音。"
+}

@@ -2,6 +2,7 @@
 
 - 使用中文与用户交流。本仓库专门处理中文 SRT → 印地语—中文双语 SRT。
 - 先读 README.md、项目 manifest.json、项目术语表及参考资料，再开始工作。中央术语主表位于 terminology/glossary.csv，中央资料登记位于 references/catalog.csv。
+- **成品用途（2026-12-22 用户说明）**：译文不是给原中文视频加的印地语字幕，而是用来制作讲者用印地语说话的视频。译文要让观众感觉讲者真的在用印地语和他们交流；不考虑阅读速度，不为缩短时长删减内容。具体要求见 prompts/translate.md“成品用途与口吻”。
 - 翻译前完整读取 prompts/translate.md 及其引用的专业版 v5 原件；以 translate.md 说明的适用边界执行。用户要求中文原文不改，因此不采用 v5 的中文换行合并例外；术语表优先于提示词示例。
 - source/zh.srt 永不改写。项目术语及资料是冻结快照，禁止直接编辑；工作稿需要更新依据时使用 sync-inputs，已定稿项目则创建新版本。
 - 持续维护术语主表：新词、冲突或修订先记入 terminology/proposals.csv，核实后更新主表并记录 terminology/CHANGELOG.md，注明出处及受影响项目。修改 terminology/glossary.csv（新增、改动、删除词条）前必须先列出拟改条目并经用户明确确认；用户确认改字幕译文不等于同意入表。

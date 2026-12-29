@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-14T19:27:15+08:00",
+  "output": "已校对/苦乐道用03",
+  "candidate_sha256": "96a62b833931eb5ce0a0b38b4199100558e36e594087a28d746437320df79976",
+  "source_cues": 1365,
+  "candidate_cues": 1365,
+  "delivered_file": "苦乐道用_第03课_hi-zh_v2.srt",
+  "delivered_file_name_valid": true,
+  "draft_and_delivery_identical": true,
+  "report_candidate_matches": true,
+  "report_and_notes_copies_identical": true,
+  "preprocessed_source_unchanged": true,
+  "current_review_bound": true,
+  "current_readability_report_bound": true,
+  "proofreading_reports": [
+    "proofreading-report-v1.md"
+  ],
+  "proofreading_report_copies_identical": true,
+  "note": "第2版：按第一轮校对意见修订7条印地语，主表经用户确认改2增1；未定稿"
+}

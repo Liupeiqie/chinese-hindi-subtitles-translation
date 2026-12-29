@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-22T11:30:05+08:00",
+  "source_sha256": "a9c20af1214f5039142908a05cfc9a464f1fb64e89f0196ee4b769ee76b31269",
+  "glossary_sha256": "7bfcfc8e7cc1a5d41739979b6dd0a90660e1112663bdc04c2b95f16f742ec07e",
+  "candidate_sha256": "9f25e9de0c828e8e9995346f8c775fd811cf2772daea9a597cb14ab2f43d6dd6",
+  "context_sha256": "9fe9264b77ea88e811f45636b51f14157d808248566c0f32dc1f83c47baf5ef2",
+  "reviewer": "",
+  "reviewed_at": "",
+  "checks": {
+    "meaning": false,
+    "terminology": false,
+    "reference_consistency": false,
+    "hindi_language": false,
+    "numbers_and_names": false,
+    "readability": false,
+    "source_integrity": false
+  },
+  "issues": [
+    {
+      "cue": "33",
+      "type": "称谓",
+      "source": "到了中阴阎罗法王那里",
+      "draft_translation": "तो अंतराभव में वह धर्मराज यम के पास पहुँचा",
+      "description": "中阴与阎罗法王按处境和称谓分开，待核称名顺序。",
+      "evidence": "原稿33、41，第15课中阴已有候选译法。",
+      "status": "open"
+    },
+    {
+      "cue": "74",
+      "type": "书名",
+      "source": "这些公案在汉传佛教的《金刚经感应传》",
+      "draft_translation": "चीनी बौद्ध धर्म में वज्रसूत्र के प्रभाव की कथाएँ",
+      "description": "第74–75条两部汉籍按内容暂译书名，请核对有无通行印地语书名。",
+      "evidence": "原稿74–75，未找到可核实的印地语定译。",
+      "status": "open"
+    },
+    {
+      "cue": "81",
+      "type": "品名",
+      "source": "第十四品 离相寂灭",
+      "draft_translation": "चौदहवाँ अध्याय लक्षणों से मुक्ति और परम शांति",
+      "description": "离相寂灭采用释义，需复核与全系列品名体例是否一致。",
+      "evidence": "REF-JG17-001 A、B 第十四品。",
+      "status": "open"
+    },
+    {
+      "cue": "93",
+      "type": "专名",
+      "source": "南怀瑾说须菩提大声地哭了",
+      "draft_translation": "नान हुआइचिन का कहना है कि सुभूति ज़ोर ज़ोर से रो पड़े थे",
+      "description": "南怀瑾按中文姓名暂译，请核对系列用字。",
+      "evidence": "原稿93，讲记对照段未提此人。",
+      "status": "open"
+    },
+    {
+      "cue": "111",
+      "type": "术语",
+      "source": "我从昔来所得慧眼",
+      "draft_translation": "जब से मुझे प्रज्ञाचक्षु प्राप्त हुआ है",
+      "description": "慧眼暂用 प्रज्ञाचक्षु，注意与后文肉眼的对比。",
+      "evidence": "REF-JG17-001 A 第27–33行。",
+      "status": "open"
+    },
+    {
+      "cue": "118",
+      "type": "术语",
+      "source": "他从预流果开始就已经获得了慧眼",
+      "draft_translation": "उन्हें तो स्रोतापत्ति फल की प्राप्ति के समय ही प्रज्ञाचक्षु मिल गया था",
+      "description": "预流果暂作 स्रोतापत्ति फल，核对系列译法。",
+      "evidence": "REF-JG17-001 A 第31行。",
+      "status": "open"
+    },
+    {
+      "cue": "122",
+      "type": "经义",
+      "source": "信心清净 则生实相",
+      "draft_translation": "और उसकी श्रद्धा विशुद्ध हो तो उसे वास्तविक स्वरूप का बोध होगा",
+      "description": "实相用 वास्तविक स्वरूप，随讲解将生实相译为生起对实相的证悟。请连读373–409条复核否定范围。",
+      "evidence": "REF-JG17-001 A 第39–49、55–65行及 B 第129行。",
+      "status": "open"
+    },
+    {
+      "cue": "185",
+      "type": "拆字",
+      "source": "受 指领受经文的意义",
+      "draft_translation": "ग्रहण करने का मतलब है सूत्र का अर्थ हृदयंगम करना",
+      "description": "第185、189条分释受与持，采用领会和持守两层，需连同148条复核。",
+      "evidence": "REF-JG17-001 C 第147–151行及第16课用例。",
+      "status": "open"
+    },
+    {
+      "cue": "245",
+      "type": "原文疑误",
+      "source": "所以我们有时候可能也会留下",
+      "draft_translation": "इसीलिए कभी कभी हमारी आँखों से भी",
+      "description": "留下结合眼泪暂按流下处理，保留中文原字，待听音。",
+      "evidence": "第245–246条及 REF-JG17-001 A 第15、19行。",
+      "status": "open"
+    },
+    {
+      "cue": "281",
+      "type": "人名",
+      "source": "嘎玛拉西拉也是说",
+      "draft_translation": "कमलशील ने भी कहा है",
+      "description": "嘎玛拉西拉采用 कमलशील，未在字幕中增添头衔。请复核系列写法。",
+      "evidence": "索达吉堪布《中观庄严论讲解》第5课第25行明示即莲花戒论师。",
+      "status": "open"
+    },
+    {
+      "cue": "295",
+      "type": "经名",
+      "source": "现在翻译了《金刚功德经》",
+      "draft_translation": "अब मैंने वज्रसूत्र के पुण्य पर सूत्र का अनुवाद किया है",
+      "description": "沿用第13课《金刚功德经》的描述性译题，尚未确认规范印地语题名。",
+      "evidence": "第13课 v3 第1–5条及术语候选表。",
+      "status": "open"
+    },
+    {
+      "cue": "310",
+      "type": "术语",
+      "source": "只要把系解脱戴在身上",
+      "draft_translation": "कि मोक्ष दिलाने वाली उस वस्तु को शरीर पर बाँध भर लें",
+      "description": "系解脱暂依原话译为佩带能令解脱之物，不具体指定物件或经咒。",
+      "evidence": "原稿309–312，未查到本次所引教言的确切出处。",
+      "status": "open"
+    },
+    {
+      "cue": "361",
+      "type": "相邻同文",
+      "source": "现在世间上的很多人觉得",
+      "draft_translation": "आज दुनिया में बहुत से लोग सोचते हैं",
+      "description": "361与362相同，保留两次起句，请听音核实。",
+      "evidence": "原始 SRT 第361–362条，未核原声。",
+      "status": "open"
+    },
+    {
+      "cue": "370",
+      "type": "相邻同文",
+      "source": "成就了世间第一稀有的功德",
+      "draft_translation": "तभी संसार का सबसे दुर्लभ पुण्य अर्जित होता है",
+      "description": "370与371相同，按原条数保留两次，请听音核实。",
+      "evidence": "原始 SRT 第370–371条，未核原声。",
+      "status": "open"
+    },
+    {
+      "cue": "380",
+      "type": "人名",
+      "source": "炯尼夏智仁波切说",
+      "draft_translation": "च्योंगनी श्याची रिनपोछे ने कहा है",
+      "description": "沿用第16课炯尼夏智的音译及仁波切的表列译法，未查实藏文原名。",
+      "evidence": "第16课已校对 v2 及第13课术语候选。",
+      "status": "open"
+    },
+    {
+      "cue": "404",
+      "type": "术语",
+      "source": "远离八边的境界是真正的实相",
+      "draft_translation": "आठों अंतों से परे की अवस्था ही वास्तविक स्वरूप है",
+      "description": "八边按术语表组合词中八边部分处理，未增加四边或各边解释。",
+      "evidence": "术语表离八边离四边，原稿404。",
+      "status": "open"
+    },
+    {
+      "cue": "410",
+      "type": "篇名",
+      "source": "就像《智慧品》当中说的",
+      "draft_translation": "जैसा कि प्रज्ञा अध्याय में कहा गया है",
+      "description": "只译智慧品的简称，不将完整书名加进译句。",
+      "evidence": "REF-JG17-001 A 第63行，指《入行论·智慧品》。",
+      "status": "open"
+    },
+    {
+      "cue": "426",
+      "type": "相邻同文",
+      "source": "今天就讲到这里",
+      "draft_translation": "आज यहीं तक",
+      "description": "426与427同文且各约半秒，保留两次，配音前建议听音确认。",
+      "evidence": "原始 SRT 第426–427条，未核原声。",
+      "status": "open"
+    }
+  ],
+  "notes": ""
+}
